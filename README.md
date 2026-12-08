@@ -1,4 +1,4 @@
-# 三隐导航 (Sanyin Nav)
+# 三隐导航
 
 基于 **Vue 3 + Vite + Element Plus** 构建的个人网址导航系统（重构升级自 [WebStackPage](https://github.com/WebStackPage/WebStackPage.github.io)），支持三级分类、实时搜索、AI 书签整理、去重与失效扫描。
 
