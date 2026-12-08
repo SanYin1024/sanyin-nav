@@ -2,7 +2,7 @@
 
 基于 **Vue 3 + Vite + Element Plus** 构建的个人网址导航系统（重构升级自 [WebStackPage](https://github.com/WebStackPage/WebStackPage.github.io)），支持三级分类、实时搜索、AI 书签整理、去重与失效扫描。
 
-![三隐导航预览]<img width="1384" height="818" alt="image" src="https://github.com/user-attachments/assets/568f87f4-6026-4c64-8525-95be4a86fe06" />
+<img width="1384" height="818" alt="image" src="https://github.com/user-attachments/assets/568f87f4-6026-4c64-8525-95be4a86fe06" />
 
 
 ## 核心特性
