@@ -1,0 +1,5884 @@
+{
+  "menu": [
+    {
+      "id": "g-ai",
+      "title": "AI & LLM",
+      "icon": "linecons-lightbulb",
+      "children": [
+        {
+          "id": "g-ai-chat",
+          "title": "Chat & Coding",
+          "children": [
+            {
+              "id": "ai-chat",
+              "title": "AI Chat & Models",
+              "badge": "Hot"
+            },
+            {
+              "id": "ai-dev",
+              "title": "AI Coding & Agents",
+              "badge": ""
+            }
+          ]
+        },
+        {
+          "id": "g-ai-app",
+          "title": "Creation & Learning",
+          "children": [
+            {
+              "id": "ai-media",
+              "title": "Image & Audio AI",
+              "badge": ""
+            },
+            {
+              "id": "ai-learn",
+              "title": "AI Tutorials",
+              "badge": ""
+            },
+            {
+              "id": "ai-sci",
+              "title": "AI Research",
+              "badge": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-dev",
+      "title": "Development",
+      "icon": "linecons-diamond",
+      "children": [
+        {
+          "id": "g-dev-be",
+          "title": "Backend & Ops",
+          "children": [
+            {
+              "id": "dev-git",
+              "title": "GitHub & Open Source",
+              "badge": ""
+            },
+            {
+              "id": "dev-lang",
+              "title": "Languages & Docs",
+              "badge": ""
+            },
+            {
+              "id": "dev-ops",
+              "title": "Cloud & DevOps",
+              "badge": ""
+            }
+          ]
+        },
+        {
+          "id": "g-dev-fe",
+          "title": "Frontend & Mobile",
+          "children": [
+            {
+              "id": "dev-fe",
+              "title": "Web Frontend",
+              "badge": ""
+            },
+            {
+              "id": "dev-miniapp",
+              "title": "MiniApp & UniApp",
+              "badge": ""
+            }
+          ]
+        },
+        {
+          "id": "g-dev-sys",
+          "title": "System & Security",
+          "children": [
+            {
+              "id": "dev-mac",
+              "title": "macOS Guides",
+              "badge": ""
+            },
+            {
+              "id": "dev-sec",
+              "title": "Security & Reverse",
+              "badge": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-tools",
+      "title": "Tools & Resources",
+      "icon": "linecons-thumbs-up",
+      "children": [
+        {
+          "id": "g-tools-eff",
+          "title": "Online Tools",
+          "children": [
+            {
+              "id": "tool-util",
+              "title": "Utilities",
+              "badge": ""
+            },
+            {
+              "id": "tool-doc",
+              "title": "Docs & Converters",
+              "badge": ""
+            },
+            {
+              "id": "tool-mail",
+              "title": "Email & Domains",
+              "badge": ""
+            },
+            {
+              "id": "tool-nav",
+              "title": "Search & Nav",
+              "badge": ""
+            }
+          ]
+        },
+        {
+          "id": "g-tools-dl",
+          "title": "Downloads & Shop",
+          "children": [
+            {
+              "id": "tool-drive",
+              "title": "Drive & Software",
+              "badge": ""
+            },
+            {
+              "id": "tool-apk",
+              "title": "Android & APK",
+              "badge": ""
+            },
+            {
+              "id": "tool-card",
+              "title": "Cards & Deals",
+              "badge": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-media",
+      "title": "Design & Media",
+      "icon": "linecons-pencil",
+      "children": [
+        {
+          "id": "g-media-design",
+          "title": "Design & Assets",
+          "children": [
+            {
+              "id": "design-ui",
+              "title": "UI & UX Design",
+              "badge": ""
+            },
+            {
+              "id": "design-asset",
+              "title": "Wallpapers & Icons",
+              "badge": ""
+            }
+          ]
+        },
+        {
+          "id": "g-media-av",
+          "title": "Video & Media",
+          "children": [
+            {
+              "id": "media-self",
+              "title": "Social & Short Video",
+              "badge": ""
+            },
+            {
+              "id": "media-cms",
+              "title": "Video & CMS",
+              "badge": ""
+            }
+          ]
+        },
+        {
+          "id": "g-media-read",
+          "title": "Books & Courses",
+          "children": [
+            {
+              "id": "ebook-lib",
+              "title": "Ebooks & Library",
+              "badge": ""
+            },
+            {
+              "id": "ebook-edu",
+              "title": "Courses & Learning",
+              "badge": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-net",
+      "title": "Network & Community",
+      "icon": "linecons-globe",
+      "children": [
+        {
+          "id": "g-net-proxy",
+          "title": "Network & Proxy",
+          "children": [
+            {
+              "id": "net-ip",
+              "title": "IP & DNS Check",
+              "badge": ""
+            },
+            {
+              "id": "net-proxy",
+              "title": "Proxy & Nodes",
+              "badge": ""
+            }
+          ]
+        },
+        {
+          "id": "g-net-blog",
+          "title": "Blogs & Forums",
+          "children": [
+            {
+              "id": "blog-comm",
+              "title": "Communities & Social",
+              "badge": ""
+            },
+            {
+              "id": "blog-personal",
+              "title": "Blogs & Articles",
+              "badge": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-other",
+      "title": "Other",
+      "icon": "linecons-star",
+      "children": [
+        {
+          "id": "g-other-sub",
+          "title": "General",
+          "children": [
+            {
+              "id": "other-misc",
+              "title": "General Bookmarks",
+              "badge": ""
+            },
+            {
+              "id": "other-life",
+              "title": "Life & Services",
+              "badge": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai-chat",
+      "title": "AI Chat & Models",
+      "path": [
+        "AI & LLM",
+        "Chat & Coding",
+        "AI Chat & Models"
+      ],
+      "items": [
+        {
+          "name": "PriceAI | AI 低价卡网订阅与中转 API 比价雷达",
+          "url": "https://priceai.cc/",
+          "logo": "",
+          "desc": "priceai.cc"
+        },
+        {
+          "name": "ChatGPT Plus 哪个地区最便宜？各国官方价格对比 | PriceAI",
+          "url": "https://priceai.cc/official-prices/chatgpt__plus-monthly",
+          "logo": "",
+          "desc": "priceai.cc"
+        },
+        {
+          "name": "ClawX - 开源 AI 研究助手 | 7×24 自主数据监控与分析",
+          "url": "https://claw-x.com/",
+          "logo": "",
+          "desc": "claw-x.com"
+        },
+        {
+          "name": "minimax-m2.5 Model by Minimaxai | NVIDIA NIM",
+          "url": "https://build.nvidia.com/minimaxai/minimax-m2.5",
+          "logo": "",
+          "desc": "build.nvidia.com"
+        },
+        {
+          "name": "GPT Plus 代充漏洞技术解构：iOS 收据校验缺陷与灰产套利链路全拆解 | 孤飞的博客",
+          "url": "https://onefly.top/posts/chatgpt-plus-apple-receipt-grey-market-risk-2026.html",
+          "logo": "",
+          "desc": "onefly.top"
+        },
+        {
+          "name": "GPT Plus 代充漏洞揭秘 - 一张收据给无数账号开 Plus 的骚操作",
+          "url": "https://blog.caowo.de/posts/gpt-plus-receipt-vulnerability-2026/",
+          "logo": "",
+          "desc": "blog.caowo.de"
+        },
+        {
+          "name": "兑换 ChatGPT CDK",
+          "url": "https://receipt.nitro.xin/redeem/chatgpt",
+          "logo": "",
+          "desc": "receipt.nitro.xin"
+        },
+        {
+          "name": "ChromaGenius - AI Color Palette & Web Generator",
+          "url": "https://berryxia.trickle.host/",
+          "logo": "",
+          "desc": "berryxia.trickle.host"
+        },
+        {
+          "name": "花叔 Alchain — AI Native Coder | 花叔",
+          "url": "https://www.huasheng.ai/",
+          "logo": "",
+          "desc": "自媒体 · www.huasheng.ai"
+        },
+        {
+          "name": "样格｜公众号视觉模板提取",
+          "url": "https://wechat-style-extractor.godkey810.chatgpt.site/#top",
+          "logo": "",
+          "desc": "自媒体 · wechat-style-extractor.godkey810.chatgpt.site"
+        },
+        {
+          "name": "ChatGPT",
+          "url": "https://chat.openai.com/",
+          "logo": "",
+          "desc": "IT · chat.openai.com"
+        },
+        {
+          "name": "Ai导航 | 最新最前沿的ai产品",
+          "url": "https://www.ainavpro.com/",
+          "logo": "",
+          "desc": "AI · www.ainavpro.com"
+        },
+        {
+          "name": "AI应用导航网 | AI时代的导航网站😎👍",
+          "url": "https://www.aigc.wtf/",
+          "logo": "",
+          "desc": "AI · www.aigc.wtf"
+        },
+        {
+          "name": "AI导航网 - 精选AI人工智能工具，发现好用AI",
+          "url": "https://www.ainav.cn/",
+          "logo": "",
+          "desc": "AI · www.ainav.cn"
+        },
+        {
+          "name": "AI工具集导航 | 500+ AI工具导航大全，国内外AI工具集合网站",
+          "url": "https://ai-bot.cn/",
+          "logo": "",
+          "desc": "AI · ai-bot.cn"
+        },
+        {
+          "name": "AI导航-帮助您了解前沿AI工具并提升工作效率",
+          "url": "https://www.ai-dh.com/",
+          "logo": "",
+          "desc": "AI · www.ai-dh.com"
+        },
+        {
+          "name": "AI工具导航 - AI人工智能导航 - AMZ123",
+          "url": "https://www.amz123.com/ai",
+          "logo": "",
+          "desc": "AI · www.amz123.com"
+        },
+        {
+          "name": "AI之家 | AI工具导航_专业AI人工智能网站导航",
+          "url": "https://www.aizj.cc/",
+          "logo": "",
+          "desc": "AI · www.aizj.cc"
+        },
+        {
+          "name": "AIHunt | AI 工具导航",
+          "url": "https://www.aihunt.one/",
+          "logo": "",
+          "desc": "AI · www.aihunt.one"
+        },
+        {
+          "name": "哆哒AI导航-全球最新AI应用网址导航 | AI导航网站大全",
+          "url": "https://duoda123.com/",
+          "logo": "",
+          "desc": "AI · duoda123.com"
+        },
+        {
+          "name": "ai导航-飞猪ai导航,一起用ai工具集箱网站吧!它是你的人工智能研究所,为你收集国内外aigc软件服务网址导航",
+          "url": "https://feizhuke.com/",
+          "logo": "",
+          "desc": "AI · feizhuke.com"
+        },
+        {
+          "name": "全网最全的「人工智能·AI工具导航网站」盘点 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/608944516",
+          "logo": "",
+          "desc": "AI · zhuanlan.zhihu.com"
+        },
+        {
+          "name": "AI导航_AI工具导航_AIGC软件合集_AI汇",
+          "url": "https://www.aitool123.cc/",
+          "logo": "",
+          "desc": "AI · www.aitool123.cc"
+        },
+        {
+          "name": "【AI工具导航网站集合】超全！37个AI导航网站，汇集上千款AI工具产品_https_com_www",
+          "url": "https://www.sohu.com/a/678206622_121720289",
+          "logo": "",
+          "desc": "AI · www.sohu.com"
+        },
+        {
+          "name": "深度AI导航 | 国内外AI工具导航大全",
+          "url": "https://www.deepdhai.com/",
+          "logo": "",
+          "desc": "AI · www.deepdhai.com"
+        },
+        {
+          "name": "Deep-Live-Cam - 开源的 AI 实时换脸工具 | AI工具集",
+          "url": "https://ai-bot.cn/deep-live-cam/",
+          "logo": "",
+          "desc": "AI · ai-bot.cn"
+        },
+        {
+          "name": "ai人工智能,gpt人工智能,人工智能培训_映技派,专注ai人工智能!",
+          "url": "https://www.yjpoo.com/",
+          "logo": "",
+          "desc": "AI · www.yjpoo.com"
+        },
+        {
+          "name": "AIbase基地 - 让更多人看到未来 通往AGI之路",
+          "url": "https://www.aibase.com/zh/",
+          "logo": "",
+          "desc": "AI · www.aibase.com"
+        },
+        {
+          "name": "LiblibAI-哩布哩布AI - 中国领先的AI创作平台",
+          "url": "https://www.liblib.art/",
+          "logo": "",
+          "desc": "AI · www.liblib.art"
+        },
+        {
+          "name": "StableDiffusion模型安装",
+          "url": "https://www.yuque.com/a-chao/sd/nxcwfkw7vmfw8dz6",
+          "logo": "",
+          "desc": "AI · www.yuque.com"
+        },
+        {
+          "name": "AI之旅AI导航 | 只收集最实用AI网站和AI工具的AI导航网站",
+          "url": "https://www.aijourney.vip/",
+          "logo": "",
+          "desc": "AI · www.aijourney.vip"
+        },
+        {
+          "name": "大模型知识库|大模型训练|开箱即用的企业大模型应用平台|智能体开发|53AI",
+          "url": "https://www.53ai.com/",
+          "logo": "",
+          "desc": "AI · www.53ai.com"
+        },
+        {
+          "name": "最好的545个人工智能知识库AI工具 - Toolify",
+          "url": "https://www.toolify.ai/zh/category/ai-knowledge-base",
+          "logo": "",
+          "desc": "AI · www.toolify.ai"
+        },
+        {
+          "name": "AI 知识库 | AI神器大全",
+          "url": "https://aishenqi.net/tooltag/ai-zhishiku",
+          "logo": "",
+          "desc": "AI · aishenqi.net"
+        },
+        {
+          "name": "首页 · 魔搭社区",
+          "url": "https://www.modelscope.cn/home",
+          "logo": "",
+          "desc": "AI · www.modelscope.cn"
+        },
+        {
+          "name": "Civitai: The Home of Open-Source Generative AI",
+          "url": "https://civitai.com/",
+          "logo": "",
+          "desc": "AI · civitai.com"
+        },
+        {
+          "name": "olmOCR – Open-Source OCR for Accurate Document Conversion",
+          "url": "https://olmocr.allenai.org/",
+          "logo": "",
+          "desc": "AI · olmocr.allenai.org"
+        },
+        {
+          "name": "SVG Pattern Builder - Create and Customize Patterns Online",
+          "url": "https://svg.designcode.io/",
+          "logo": "",
+          "desc": "AI · svg.designcode.io"
+        },
+        {
+          "name": "AILongAI工具箱",
+          "url": "https://ai1.xin/",
+          "logo": "",
+          "desc": "AI · ai1.xin"
+        },
+        {
+          "name": "GPT源头供应的小店 - 链动小铺",
+          "url": "https://pay.ldxp.cn/shop/7N7BBCJX",
+          "logo": "",
+          "desc": "AI · pay.ldxp.cn"
+        },
+        {
+          "name": "一起用AI | AI副业搞钱套路集合站点",
+          "url": "https://17yongai.com/",
+          "logo": "",
+          "desc": "IT · 17yongai.com"
+        },
+        {
+          "name": "Kimi.ai - 帮你看更大的世界",
+          "url": "https://kimi.moonshot.cn/chat/cqq8lr6sdv12c2gdk9jg",
+          "logo": "",
+          "desc": "在线工具 · kimi.moonshot.cn"
+        },
+        {
+          "name": "ChatGPT",
+          "url": "https://chatgpt.com/c/6896184e-0d04-832b-b98a-5837e6d86dd3",
+          "logo": "",
+          "desc": "AI · chatgpt.com"
+        },
+        {
+          "name": "Google Gemini",
+          "url": "https://gemini.google.com/u/4/app?hl=zh&pageId=none",
+          "logo": "",
+          "desc": "AI · gemini.google.com"
+        },
+        {
+          "name": "Kimi - 更强大的 AI 助手",
+          "url": "https://www.kimi.com/",
+          "logo": "",
+          "desc": "AI · www.kimi.com"
+        },
+        {
+          "name": "豆包 - 字节跳动旗下 AI 智能助手",
+          "url": "https://www.doubao.com/chat/",
+          "logo": "",
+          "desc": "AI · www.doubao.com"
+        },
+        {
+          "name": "从 0 到 1 入门 AI 编程（永久更新版）",
+          "url": "https://yihui.flowus.cn/",
+          "logo": "",
+          "desc": "AI · yihui.flowus.cn"
+        },
+        {
+          "name": "歸藏的个人主页 - 即刻App",
+          "url": "https://m.okjike.com/users/0ae2afa7-9b10-4b3a-ab7e-15fbf847038d",
+          "logo": "",
+          "desc": "AI · m.okjike.com"
+        },
+        {
+          "name": "Napkin AI - The visual AI for business storytelling",
+          "url": "https://www.napkin.ai/",
+          "logo": "",
+          "desc": "AI · www.napkin.ai"
+        },
+        {
+          "name": "Stitch - Create",
+          "url": "https://stitch.withgoogle.com/create",
+          "logo": "",
+          "desc": "AI · stitch.withgoogle.com"
+        },
+        {
+          "name": "Grok",
+          "url": "https://grok.com/",
+          "logo": "",
+          "desc": "AI · grok.com"
+        },
+        {
+          "name": "Zread",
+          "url": "https://zread.ai/",
+          "logo": "",
+          "desc": "AI · zread.ai"
+        },
+        {
+          "name": "Chat with Multiple Frontier AI Models",
+          "url": "https://arena.ai/c/019cea02-a51d-71c2-8d4c-84fa52b9e381",
+          "logo": "",
+          "desc": "AI · arena.ai"
+        },
+        {
+          "name": "Aibijia — AI 订阅，一键比价",
+          "url": "https://aibijia.org/",
+          "logo": "",
+          "desc": "AI · aibijia.org"
+        },
+        {
+          "name": "仪表盘 - 小蓝AI服务站",
+          "url": "https://www.inroi.shop/dashboard",
+          "logo": "",
+          "desc": "AI · www.inroi.shop"
+        },
+        {
+          "name": "管理控制台 - Sub2API",
+          "url": "http://82.156.209.118:8080/admin/dashboard",
+          "logo": "",
+          "desc": "AI · 82.156.209.118:8080"
+        },
+        {
+          "name": "Lev8",
+          "url": "https://app.lev8.com/home",
+          "logo": "",
+          "desc": "AI · app.lev8.com"
+        },
+        {
+          "name": "仪表盘 - NIcoNIco",
+          "url": "https://yes.hubniconico.com/dashboard",
+          "logo": "",
+          "desc": "AI · yes.hubniconico.com"
+        },
+        {
+          "name": "Dola - 你的 AI 助手",
+          "url": "https://www.dola.com/chat/",
+          "logo": "",
+          "desc": "AI · www.dola.com"
+        },
+        {
+          "name": "购物 - 全网最低批发ai账号店铺",
+          "url": "https://zhanghao66.com/",
+          "logo": "",
+          "desc": "AI · zhanghao66.com"
+        },
+        {
+          "name": "模型训练 - HyperAI",
+          "url": "https://app.hyper.ai/console/qwx0srh1p3si/containers",
+          "logo": "",
+          "desc": "AI · app.hyper.ai"
+        },
+        {
+          "name": "让计算更简单 | OpenBayes 贝式计算",
+          "url": "https://openbayes.com/",
+          "logo": "",
+          "desc": "AI · openbayes.com"
+        },
+        {
+          "name": "购物 - 以太 AI服务订阅充值",
+          "url": "https://google7676.top/",
+          "logo": "",
+          "desc": "AI · google7676.top"
+        },
+        {
+          "name": "Home | Airtap",
+          "url": "https://airtap.ai/app",
+          "logo": "",
+          "desc": "AI · airtap.ai"
+        },
+        {
+          "name": "Muse",
+          "url": "https://muse.ai/",
+          "logo": "",
+          "desc": "AI · muse.ai"
+        },
+        {
+          "name": "概览 | Default Project | mosoo",
+          "url": "https://cloud.mosoo.ai/",
+          "logo": "",
+          "desc": "AI · cloud.mosoo.ai"
+        },
+        {
+          "name": "OpenPrice | AI订阅比价、卡网渠道与API中转站比价平台",
+          "url": "https://www.openprice.cc/",
+          "logo": "",
+          "desc": "AI · www.openprice.cc"
+        },
+        {
+          "name": "Home - 勿忘ai中转",
+          "url": "https://ai.vst666.cn/home",
+          "logo": "",
+          "desc": "AI · ai.vst666.cn"
+        },
+        {
+          "name": "AIGC知识库丨一站式人工智能知识库 · 语雀",
+          "url": "https://www.yuque.com/gptcn/gpt",
+          "logo": "",
+          "desc": "gpt · www.yuque.com"
+        }
+      ]
+    },
+    {
+      "id": "ai-dev",
+      "title": "AI Coding & Agents",
+      "path": [
+        "AI & LLM",
+        "Chat & Coding",
+        "AI Coding & Agents"
+      ],
+      "items": [
+        {
+          "name": "GitHub - ljagiello/ctf-skills: Agent skills for solving CTF challenges - web exploitation, binary pwn, crypto, reverse engineering, forensics, OSINT, and more · GitHub",
+          "url": "https://github.com/ljagiello/ctf-skills",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "GitHub - dimthink/PriceAI: AI 订阅卡网渠道比价工具：聚合100+卡网渠道包含 ChatGPT、Claude、Gemini、Grok 等多渠道报价，展示有货最低价、库存状态和原站购买链接。 · GitHub",
+          "url": "https://github.com/dimthink/PriceAI",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "拓跋鼠 on X: \"搞 REA 逆向，现在连绕过审查的提示词都不需要了！ Perplexity直接把 REA 做成了内置 Skill，还送 10000 积分免费额度！ 直接输入/reverse-engineer，告诉它要逆向哪个 App，它就全自动逆向分析直至重建一个能跑的版本，不用源码。 10月 31 日前，使用这个技能的任务免费，每人最高送 1 万 credits。 官方已经做了5 个演示，可以直接进去看看： • 类 Figma：https://t.co/lF9h1WBSHO • 表格：https://t.co/D38LWSMDGY • 图片编辑：https://t.co/X… / X",
+          "url": "https://x.com/qwerty__cs/status/2111471744422924307",
+          "logo": "",
+          "desc": "x.com"
+        },
+        {
+          "name": "草莓柚子✨Yuzu on X: \"REA 作者居然把逆向提示词直接公开了？！ 这卧槽有点猛啊🔥 不用自己啃逆向代码，直接把提示词丢给 Claude Code、Codex等AI 帮你干活。 安卓 APK、iPhone App、Windows EXE，甚至固件、闭源软件，都能拿来尝试分析。 提示词和使用方法放下面👇\" / X",
+          "url": "https://x.com/YuzuCMZ/status/2110619163257676075",
+          "logo": "",
+          "desc": "x.com"
+        },
+        {
+          "name": "AgentRouter 自动签到控制台",
+          "url": "http://100.110.51.14:18920/",
+          "logo": "",
+          "desc": "100.110.51.14:18920"
+        },
+        {
+          "name": "GitHub - open-webui/open-webui: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) · GitHub",
+          "url": "https://github.com/open-webui/open-webui",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "GitHub - xianyu110/awesome-gptimage2: GPT Image 2 是 OpenAI 的下一代 AI 图片模型——相较 GPT Image 1.5 实现重大飞跃，采用全新独立架构（非基于 GPT-4o）。近乎完美的文字渲染、卓越的世界知识、真实感输出品质，代表了 AI 图片生成的全新标准。 · GitHub",
+          "url": "https://github.com/xianyu110/awesome-gptimage2",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "GitHub - Tommy-old/b2b-buyer-discovery: 外贸获客工具 | AI 自动搜索海外买家、筛选潜在客户、提取邮箱电话、生成外贸开发信 | B2B客户开发 · cold email · GitHub",
+          "url": "https://github.com/Tommy-old/b2b-buyer-discovery",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "GitHub - chefroger/smart-trade-ai: AI assistant for international trade — 38 B2B skills (lead gen, OSINT, email, docs, compliance). End-to-end customer development pipeline. Runs locally. 外贸业务员 AI 助手。 · GitHub",
+          "url": "https://github.com/chefroger/smart-trade-ai",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "deepseek-harness-sdr-plugin/README.md at main · Xuxchloris/deepseek-harness-sdr-plugin · GitHub",
+          "url": "https://github.com/Xuxchloris/deepseek-harness-sdr-plugin/blob/main/README.md",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "OpenClaw 实战｜多 Agent 打通小红书：数据收集 + 笔记编写 + 自动发布一步到位 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2013921855044617584",
+          "logo": "",
+          "desc": "openclaw · zhuanlan.zhihu.com"
+        },
+        {
+          "name": "GitHub - Xiangyu-CAS/xiaohongshu-ops-skill: Openclaw 自动运营小红书，自动发布、回复、爆款复刻，基于浏览器自动化风险低 🎯 让AI帮你运营自媒体副业吧！ · GitHub",
+          "url": "https://github.com/Xiangyu-CAS/xiaohongshu-ops-skill?tab=readme-ov-file",
+          "logo": "",
+          "desc": "openclaw · github.com"
+        },
+        {
+          "name": "只要1分钟！电脑装满血龙虾，现在跟下载APP似的 – 量子位",
+          "url": "https://www.qbitai.com/2026/03/385097.html",
+          "logo": "",
+          "desc": "openclaw · www.qbitai.com"
+        },
+        {
+          "name": "OpenClaw 实战｜3 分钟配置网页抓取技能，自动收集竞品数据最近 OpenClaw 火出圈了，但很多人还不知道它 - 掘金",
+          "url": "https://juejin.cn/post/7613696502330408996",
+          "logo": "",
+          "desc": "openclaw · juejin.cn"
+        },
+        {
+          "name": "OpenClaw抓取网页教程_新浪新闻",
+          "url": "https://www.sina.cn/news/detail/5272719215297558.html",
+          "logo": "",
+          "desc": "openclaw · www.sina.cn"
+        },
+        {
+          "name": "兄弟们这个牛P啊写网络爬虫的时代结束了 Firecrawl Extract：只需文字提示，即可爬取任意网络数据它只需通过简单的自然语言提示，就能将整个网站转换为结构化数据，完全省去手动写脚本的麻烦。无论你需要的是一页内容，还是整个网站的信息，都可以轻松爬取。支持复杂数据提取，像从网页提取 ​_新浪新闻",
+          "url": "https://www.sina.cn/news/detail/5125210498138422.html",
+          "logo": "",
+          "desc": "openclaw · www.sina.cn"
+        },
+        {
+          "name": "Scrapling/docs/README_CN.md at main · D4Vinci/Scrapling · GitHub",
+          "url": "https://github.com/D4Vinci/Scrapling/blob/main/docs/README_CN.md",
+          "logo": "",
+          "desc": "openclaw · github.com"
+        },
+        {
+          "name": "The Agent Skills Directory",
+          "url": "https://skills.sh/",
+          "logo": "",
+          "desc": "skills.sh"
+        },
+        {
+          "name": "专为中国用户优化的Skills社区",
+          "url": "https://skillhub.tencent.com/",
+          "logo": "",
+          "desc": "skillhub.tencent.com"
+        },
+        {
+          "name": "Prompting best practices - Claude API Docs",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+          "logo": "",
+          "desc": "platform.claude.com"
+        },
+        {
+          "name": "Accio Work - Local-First Desktop AI Agent That Turns Ideas Into Profits",
+          "url": "https://www.accio.com/work/app?spm=a2700.accio-work-landing.0.0.7a38301852inJz&language=zh_CN&langRedirect=1",
+          "logo": "",
+          "desc": "跨境 · www.accio.com"
+        },
+        {
+          "name": "(8) Adrian Punk on X: \"我的封面是怎么做的？答案是这个 500+ Star 的 Skill\" / X",
+          "url": "https://x.com/AdrianPunk115/status/2087842954044149974",
+          "logo": "",
+          "desc": "自媒体 · x.com"
+        },
+        {
+          "name": "f/awesome-chatgpt-prompts: This repo includes ChatGPT prompt curation to use ChatGPT better.",
+          "url": "https://github.com/f/awesome-chatgpt-prompts",
+          "logo": "",
+          "desc": "AI · github.com"
+        },
+        {
+          "name": "GitHub - ai-vip/stable-diffusion-tutorial: 全网最全Stable Diffusion全套教程，从入门到进阶，耗时三个月制作",
+          "url": "https://github.com/ai-vip/stable-diffusion-tutorial",
+          "logo": "",
+          "desc": "AI · github.com"
+        },
+        {
+          "name": "前端自给自足UI设计稿（Claude AI 版本） | Justin3go",
+          "url": "https://justin3go.com/posts/2025/03/03-front-end-self-sufficient-ui-design-claude-ai-version",
+          "logo": "",
+          "desc": "AI · justin3go.com"
+        },
+        {
+          "name": "MCP Servers",
+          "url": "https://mcp.so/",
+          "logo": "",
+          "desc": "AI · mcp.so"
+        },
+        {
+          "name": "Pi Agent 原理与实现",
+          "url": "https://how-pi-agent-works.vercel.app/",
+          "logo": "",
+          "desc": "AI · how-pi-agent-works.vercel.app"
+        },
+        {
+          "name": "Claude",
+          "url": "https://claude.ai/chats",
+          "logo": "",
+          "desc": "IT · claude.ai"
+        },
+        {
+          "name": "简简单单让Copilot Chat用上GPT-4！ - 掘金",
+          "url": "https://juejin.cn/post/7295948894328520713",
+          "logo": "",
+          "desc": "IT · juejin.cn"
+        },
+        {
+          "name": "Microsoft Copilot: 你的 AI 助手",
+          "url": "https://copilot.microsoft.com/chats/zKbLsdMBhA7765RafY2JU",
+          "logo": "",
+          "desc": "IT · copilot.microsoft.com"
+        },
+        {
+          "name": "Skill商店_OpenClaw Skill技能下载_CocoLoop更安全的Skill市场",
+          "url": "https://hub.cocoloop.cn/",
+          "logo": "",
+          "desc": "IT · hub.cocoloop.cn"
+        },
+        {
+          "name": "Microsoft Copilot: 你的 AI 助手",
+          "url": "https://copilot.microsoft.com/chats/utfvcbXZ9nR52W6K4pd2h",
+          "logo": "",
+          "desc": "AI · copilot.microsoft.com"
+        },
+        {
+          "name": "Z.ai - Free AI Chatbot & Agent powered by GLM-5 & GLM-4.7",
+          "url": "https://chat.z.ai/",
+          "logo": "",
+          "desc": "AI · chat.z.ai"
+        },
+        {
+          "name": "OpenClaw - OpenClaw",
+          "url": "https://docs.openclaw.ai/zh-CN",
+          "logo": "",
+          "desc": "AI · docs.openclaw.ai"
+        },
+        {
+          "name": "OpenAI Codex 中文教程与实战指南 | CodexGuide",
+          "url": "https://codexguide.ai/",
+          "logo": "",
+          "desc": "AI · codexguide.ai"
+        },
+        {
+          "name": "技能目录 · Atlasnote.ai",
+          "url": "https://atlasnote.ai/zh-CN/skills",
+          "logo": "",
+          "desc": "skill · atlasnote.ai"
+        },
+        {
+          "name": "Agent Router",
+          "url": "https://agentrouter.org/console",
+          "logo": "",
+          "desc": "AI · agentrouter.org"
+        },
+        {
+          "name": "AI订阅产品目录｜ChatGPT、Claude、Gemini · AI订阅价格雷达",
+          "url": "https://airadar.vip/",
+          "logo": "",
+          "desc": "AI · airadar.vip"
+        },
+        {
+          "name": "AgentRouter 签到日志面板",
+          "url": "http://127.0.0.1:8899/",
+          "logo": "",
+          "desc": "AI · 127.0.0.1:8899"
+        },
+        {
+          "name": "AI 订阅价格对比｜订阅费定价 · 卡网比价雷达 · ChatGPT / Claude 底价",
+          "url": "https://aiapiprice.com/",
+          "logo": "",
+          "desc": "AI · aiapiprice.com"
+        },
+        {
+          "name": "aehyok/blog: 记录ChatGPT、AI 等,每天Coding工作中，生活中，读到，看到，听到的内容",
+          "url": "https://github.com/aehyok/blog",
+          "logo": "",
+          "desc": "gpt · github.com"
+        },
+        {
+          "name": "Devv AI",
+          "url": "https://devv.ai/zh",
+          "logo": "",
+          "desc": "developer · devv.ai"
+        }
+      ]
+    },
+    {
+      "id": "ai-media",
+      "title": "Image & Audio AI",
+      "path": [
+        "AI & LLM",
+        "Creation & Learning",
+        "Image & Audio AI"
+      ],
+      "items": [
+        {
+          "name": "12GB 显卡就能跑！DeepSeek-V4.1-Flash-1017 无审查版 AI 大模型本地部署教程｜图片识别、1M上下文 - X超哥博客",
+          "url": "https://www.xgdn.com/114.html",
+          "logo": "",
+          "desc": "www.xgdn.com"
+        },
+        {
+          "name": "GPT Image Playground",
+          "url": "https://gpt-image-playground.cooksleep.dev/",
+          "logo": "",
+          "desc": "gpt-image-playground.cooksleep.dev"
+        },
+        {
+          "name": "GPT Image Playground",
+          "url": "https://img.hackpro.tech/",
+          "logo": "",
+          "desc": "img.hackpro.tech"
+        },
+        {
+          "name": "GPT Image Playground",
+          "url": "http://img.hackpro.tech/",
+          "logo": "",
+          "desc": "img.hackpro.tech"
+        },
+        {
+          "name": "淘号么-Google Voice账号购买,Google Voice账号出售与批发,Gv号码,谷歌账号购买,Gmail邮箱出售与批发,谷歌语音靓号,ChatGPT等自助购买平台",
+          "url": "https://taohao.me/",
+          "logo": "",
+          "desc": "发卡网 · taohao.me"
+        },
+        {
+          "name": "AI 导航站 | 收录了国内外2000+优质AI工具，人工智能工具和模型，整理了AI对话聊天、AI绘画设计、AI视频制作、AI写作办公、AI编程开发等各类工具，还包括最新的AI资讯、AI绘画教程、AI工具技巧等实用内容。在这里，AI领域的专家和初学者都能轻松找到心仪的AI工具和学习资源。",
+          "url": "https://www.naviai.cn/",
+          "logo": "",
+          "desc": "AI · www.naviai.cn"
+        },
+        {
+          "name": "AI导航 - 优设AI导航 - 专业AIGC网站导航",
+          "url": "https://hao.uisdc.com/ai/",
+          "logo": "",
+          "desc": "AI · hao.uisdc.com"
+        },
+        {
+          "name": "图钉AI导航网 | 收录优质AI人工智能项目，与你一起遇见未来！",
+          "url": "https://ai.tboxn.com/",
+          "logo": "",
+          "desc": "AI · ai.tboxn.com"
+        },
+        {
+          "name": "AI导航猫-AI导航网_AI工具箱_AI网站大全_AI绘画网站",
+          "url": "https://www.h1z1tmc.com/",
+          "logo": "",
+          "desc": "AI · www.h1z1tmc.com"
+        },
+        {
+          "name": "PromptHero - Search prompts for Stable Diffusion, ChatGPT & Midjourney",
+          "url": "https://prompthero.com/",
+          "logo": "",
+          "desc": "AI · prompthero.com"
+        },
+        {
+          "name": "天工AI-搜索、对话、写作、文档分析、画画、做PPT的全能AI助手",
+          "url": "https://www.tiangong.cn/",
+          "logo": "",
+          "desc": "AI · www.tiangong.cn"
+        },
+        {
+          "name": "网络探索者 – 自由职业者的副业项目探索之路",
+          "url": "https://www.nettsz.com/",
+          "logo": "",
+          "desc": "AI · www.nettsz.com"
+        },
+        {
+          "name": "ChatTTS音色精选",
+          "url": "https://ixo96gpj4vq.feishu.cn/wiki/SjiZwNSuUin9fukZh23cIMBOnge",
+          "logo": "",
+          "desc": "AI · ixo96gpj4vq.feishu.cn"
+        },
+        {
+          "name": "pyVideoTrans官网-开源免费的视频翻译配音软件",
+          "url": "https://pyvideotrans.com/",
+          "logo": "",
+          "desc": "AI · pyvideotrans.com"
+        },
+        {
+          "name": "AI编程社区",
+          "url": "https://aicoding.csdn.net/",
+          "logo": "",
+          "desc": "AI · aicoding.csdn.net"
+        },
+        {
+          "name": "Latent Consistency (SDXL & SDv1.5) | Text to Image | AI Playground | fal.ai",
+          "url": "https://fal.ai/models/fal-ai/lcm/playground",
+          "logo": "",
+          "desc": "AI · fal.ai"
+        },
+        {
+          "name": "AI 图片水印去除器 – 免费在线擦除与标志清除工具",
+          "url": "https://www.watermarkremover.io/zh/upload",
+          "logo": "",
+          "desc": "在线工具 · www.watermarkremover.io"
+        },
+        {
+          "name": "Nano Banana Pro提示词图库 | AI图片提示词案例 | OpenNana",
+          "url": "https://opennana.com/awesome-prompt-gallery",
+          "logo": "",
+          "desc": "AI · opennana.com"
+        },
+        {
+          "name": "GPT Image Playground",
+          "url": "https://gpt-image-playground-pearl-mu.vercel.app/",
+          "logo": "",
+          "desc": "gpt-image-playground-pearl-mu.vercel.app"
+        }
+      ]
+    },
+    {
+      "id": "ai-learn",
+      "title": "AI Tutorials",
+      "path": [
+        "AI & LLM",
+        "Creation & Learning",
+        "AI Tutorials"
+      ],
+      "items": [
+        {
+          "name": "ChatGPT Prompts Library | PromptVine",
+          "url": "https://promptvine.com/",
+          "logo": "",
+          "desc": "AI · promptvine.com"
+        },
+        {
+          "name": "XiaoHu.AI学院",
+          "url": "https://xiaohu.ai/",
+          "logo": "",
+          "desc": "AI · xiaohu.ai"
+        },
+        {
+          "name": "‬⁤‍‌﻿‌⁡⁡⁢‬‍⁡‌‍​⁡‌‍⁡⁣‌‬‌‍﻿​⁤​​⁡‌﻿⁣﻿⁡‬⁡​﻿﻿‍‬⁣‍⁤​​﻿⁣AI产品榜·赛道总榜TOP20 - 飞书云文档",
+          "url": "https://dnipkggqxh.feishu.cn/wiki/T3DQwpukKiF2kbkE91KcJ8tbnze",
+          "logo": "",
+          "desc": "AI · dnipkggqxh.feishu.cn"
+        },
+        {
+          "name": "Docs",
+          "url": "https://datawhaler.feishu.cn/wiki/X9AVwtmvyi87bIkYpi2cNGlIn3v",
+          "logo": "",
+          "desc": "AI · datawhaler.feishu.cn"
+        },
+        {
+          "name": "Docs",
+          "url": "https://ssw9noe1h6.feishu.cn/wiki/wikcnuCVQB9PQ8BxUygJ6WXo0xc",
+          "logo": "",
+          "desc": "AI · ssw9noe1h6.feishu.cn"
+        },
+        {
+          "name": "AI吧 - AI工作学习教程，人工智能未来已来",
+          "url": "https://www.ai8.net/",
+          "logo": "",
+          "desc": "AI · www.ai8.net"
+        },
+        {
+          "name": "首页-HUIBEI - 您的一站式学习交流平台 hui-bei.com",
+          "url": "https://www.hui-bei.com/portal.php",
+          "logo": "",
+          "desc": "AI · www.hui-bei.com"
+        },
+        {
+          "name": "AI研习社 - 飞书云文档",
+          "url": "https://aiyanxishe.feishu.cn/wiki/wikcnu3kSXr75E50w8PFefhJMYf",
+          "logo": "",
+          "desc": "AI · aiyanxishe.feishu.cn"
+        },
+        {
+          "name": "PromptUp - Create, Store and Share AI Prompts",
+          "url": "https://promptup.net/",
+          "logo": "",
+          "desc": "AI · promptup.net"
+        },
+        {
+          "name": "提示词.com (ChatGPT 提示词 Prompts) | 提示词.com (ChatGPT 提示词)",
+          "url": "https://xn--o0uq09burn.com/",
+          "logo": "",
+          "desc": "IT · xn--o0uq09burn.com"
+        },
+        {
+          "name": "AI 解读一切 - 飞书云文档",
+          "url": "https://xiangyangqiaomu.feishu.cn/wiki/ARuIw82egiBz81kBcuYcIVdYnRf?fromScene=spaceOverview",
+          "logo": "",
+          "desc": "博客 · xiangyangqiaomu.feishu.cn"
+        },
+        {
+          "name": "ChatGPT 引导语 | ChatGPT 引导语",
+          "url": "https://prompts.fresns.cn/",
+          "logo": "",
+          "desc": "gpt · prompts.fresns.cn"
+        },
+        {
+          "name": "Open Prompt",
+          "url": "https://openprompt.co/",
+          "logo": "",
+          "desc": "gpt · openprompt.co"
+        },
+        {
+          "name": "Hello from Learn Prompt | Learn Prompt",
+          "url": "https://www.learnprompt.pro/",
+          "logo": "",
+          "desc": "gpt · www.learnprompt.pro"
+        },
+        {
+          "name": "学AI来匠人 | 匠人学院 - 全球华人学 AI 第一站 · 8万+考证题·600+导师",
+          "url": "https://jiangren.com.au/",
+          "logo": "",
+          "desc": "ai学习 · jiangren.com.au"
+        },
+        {
+          "name": "know-as-ui · 可视化知识集合",
+          "url": "https://dev.limbo101.win/",
+          "logo": "",
+          "desc": "ai学习 · dev.limbo101.win"
+        }
+      ]
+    },
+    {
+      "id": "ai-sci",
+      "title": "AI Research",
+      "path": [
+        "AI & LLM",
+        "Creation & Learning",
+        "AI Research"
+      ],
+      "items": [
+        {
+          "name": "Yuan1z0825/nature-skills: 符合nature论文学术表达和科研绘图的Skill",
+          "url": "https://github.com/Yuan1z0825/nature-skills#11-%E5%88%9B%E5%A7%8B%E4%BA%BA%E4%BB%8B%E7%BB%8D",
+          "logo": "",
+          "desc": "AI · github.com"
+        },
+        {
+          "name": "Yuan1z0825/nature-skills: 符合nature论文学术表达和科研绘图的Skill",
+          "url": "https://github.com/Yuan1z0825/nature-skills",
+          "logo": "",
+          "desc": "sci · github.com"
+        }
+      ]
+    },
+    {
+      "id": "dev-git",
+      "title": "GitHub & Open Source",
+      "path": [
+        "Development",
+        "Backend & Ops",
+        "GitHub & Open Source"
+      ],
+      "items": [
+        {
+          "name": "GitHub - MengTL4/AutoYuketang · GitHub",
+          "url": "https://github.com/MengTL4/AutoYuketang",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "gitweekly/C2.md at main · killvxk/gitweekly · GitHub",
+          "url": "https://github.com/killvxk/gitweekly/blob/main/C2.md",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "GitHub - Neet-Nestor/Telegram-Media-Downloader: A script allowing you to download images and videos from Telegram web even if the group restricts downloading.",
+          "url": "https://github.com/neet-nestor/telegram-media-downloader?tab=readme-ov-file",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "GitHub - Lowlp86/awesome-waimao-kaifa-kehu: 外贸找客户 / 获客工具与资源大全：海关数据、邮箱挖掘、领英、EDM、独立站获客（持续整理） · GitHub",
+          "url": "https://github.com/Lowlp86/awesome-waimao-kaifa-kehu",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "GitHub - grbnb/xp_module: 备份午夜神大佬分享的应用集 【下面是Gitee仓库链接】https://gitee.com/grbnb/xp_module.git",
+          "url": "https://github.com/grbnb/xp_module",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "GitHub - freestylefly/openclaw-wechat: 让 OpenClaw稳定的连上你的个人微信 · GitHub",
+          "url": "https://github.com/freestylefly/openclaw-wechat?tab=readme-ov-file#%E4%B8%AD%E6%96%87",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "GitHub - spoto-team/openclaw-ubuntu-guide: Ubuntu 虚拟机安装 OpenClaw 完整教程 · GitHub",
+          "url": "https://github.com/spoto-team/openclaw-ubuntu-guide",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "萤火科技/萤火商城V2.0",
+          "url": "https://gitee.com/xany/yoshop2.0",
+          "logo": "",
+          "desc": "gitee.com"
+        },
+        {
+          "name": "chris8611 (chris8611) / Repositories · GitHub",
+          "url": "https://github.com/chris8611?tab=repositories",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "GitHub - orzcls/ai-compiler-rules-collection: ai-compiler-rules-collection",
+          "url": "https://github.com/orzcls/ai-compiler-rules-collection?tab=readme-ov-file",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "GitHub - iamseancheney/python_for_data_analysis_2nd_chinese_version: 《利用Python进行数据分析·第2版》",
+          "url": "https://github.com/iamseancheney/python_for_data_analysis_2nd_chinese_version",
+          "logo": "",
+          "desc": "python · github.com"
+        },
+        {
+          "name": "工作台 - Gitee.com",
+          "url": "https://gitee.com/",
+          "logo": "",
+          "desc": "IT · gitee.com"
+        },
+        {
+          "name": "Home · Tencent/weui Wiki",
+          "url": "https://github.com/Tencent/weui/wiki",
+          "logo": "",
+          "desc": "IT · github.com"
+        }
+      ]
+    },
+    {
+      "id": "dev-lang",
+      "title": "Languages & Docs",
+      "path": [
+        "Development",
+        "Backend & Ops",
+        "Languages & Docs"
+      ],
+      "items": [
+        {
+          "name": "Python Cookbook",
+          "url": "https://python3-cookbook.readthedocs.io/zh_CN/latest/index.html#",
+          "logo": "",
+          "desc": "python · python3-cookbook.readthedocs.io"
+        },
+        {
+          "name": "Python.org",
+          "url": "https://www.python.org/",
+          "logo": "",
+          "desc": "python · www.python.org"
+        },
+        {
+          "name": "W3Schools Online Web Tutorials",
+          "url": "https://www.w3schools.com/default.asp",
+          "logo": "",
+          "desc": "IT · www.w3schools.com"
+        },
+        {
+          "name": "微信开放文档",
+          "url": "https://developers.weixin.qq.com/miniprogram/dev/framework/",
+          "logo": "",
+          "desc": "IT · developers.weixin.qq.com"
+        },
+        {
+          "name": "码小课",
+          "url": "https://www.maxiaoke.com/",
+          "logo": "",
+          "desc": "IT · www.maxiaoke.com"
+        },
+        {
+          "name": "网道 - 互联网开发文档",
+          "url": "https://wangdoc.com/",
+          "logo": "",
+          "desc": "IT · wangdoc.com"
+        },
+        {
+          "name": "JavaScript 的基本语法 - JavaScript 教程 - 网道",
+          "url": "https://wangdoc.com/javascript/basic/grammar",
+          "logo": "",
+          "desc": "IT · wangdoc.com"
+        },
+        {
+          "name": "dazidazi-在线打字练习网站-提高打字速度-打字测试-标准指法",
+          "url": "https://dazidazi.com/",
+          "logo": "",
+          "desc": "IT · dazidazi.com"
+        },
+        {
+          "name": "Chrome浏览器插件下载,chrome谷歌商店插件crx应用推荐与下载-扩展迷",
+          "url": "https://extfans.com/",
+          "logo": "",
+          "desc": "IT · extfans.com"
+        },
+        {
+          "name": "PY4E - Python for Everybody",
+          "url": "https://www.py4e.com/",
+          "logo": "",
+          "desc": "IT · www.py4e.com"
+        },
+        {
+          "name": "W3Schools Online Web Tutorials",
+          "url": "https://www.w3schools.com/",
+          "logo": "",
+          "desc": "IT · www.w3schools.com"
+        },
+        {
+          "name": "Python论坛 - 国内最好的Python中文社区：Python论坛|Python教程|Django教程|Python框架",
+          "url": "https://bbs.pythontab.com/",
+          "logo": "",
+          "desc": "IT · bbs.pythontab.com"
+        },
+        {
+          "name": "Python 技术论坛 | 高品质的 Python 开发者社区",
+          "url": "https://learnku.com/python",
+          "logo": "",
+          "desc": "IT · learnku.com"
+        },
+        {
+          "name": "在线手册中心 - 最全的在线手册文档 - Python手册|Flask手册|Scrapy手册|Django手册",
+          "url": "https://docs.pythontab.com/",
+          "logo": "",
+          "desc": "IT · docs.pythontab.com"
+        },
+        {
+          "name": "OSCHINA - 中文开源技术交流社区",
+          "url": "https://www.oschina.net/",
+          "logo": "",
+          "desc": "IT · www.oschina.net"
+        },
+        {
+          "name": "编程中国 - 中国最大的编程网站",
+          "url": "https://www.bccn.net/",
+          "logo": "",
+          "desc": "IT · www.bccn.net"
+        },
+        {
+          "name": "菜鸟教程 - 学的不仅是技术，更是梦想！",
+          "url": "https://www.runoob.com/",
+          "logo": "",
+          "desc": "IT · www.runoob.com"
+        },
+        {
+          "name": "免费学习编程 - Python、JavaScript、Java、Git 等",
+          "url": "https://www.freecodecamp.org/chinese/learn/",
+          "logo": "",
+          "desc": "IT · www.freecodecamp.org"
+        },
+        {
+          "name": "倍易付 虚拟信用卡 Vvacard",
+          "url": "https://www.vvacard.com/index/user/account.html#",
+          "logo": "",
+          "desc": "IT · www.vvacard.com"
+        },
+        {
+          "name": "2-1 菜单-轮播图布局和轮播图组件使用-我要自学网",
+          "url": "https://www.51zxw.net/Show.aspx?cid=828&id=93203",
+          "logo": "",
+          "desc": "IT · www.51zxw.net"
+        },
+        {
+          "name": "SegmentFault 思否",
+          "url": "https://segmentfault.com/",
+          "logo": "",
+          "desc": "IT · segmentfault.com"
+        },
+        {
+          "name": "freeCodeCamp 中文编程教程：Python、JavaScript、Java、Git 等",
+          "url": "https://www.freecodecamp.org/chinese/news",
+          "logo": "",
+          "desc": "IT · www.freecodecamp.org"
+        },
+        {
+          "name": "中国大学MOOC",
+          "url": "https://www.icourse163.org/",
+          "logo": "",
+          "desc": "IT · www.icourse163.org"
+        },
+        {
+          "name": "SMS-Activate是在线接受短信的虚拟号码服务",
+          "url": "https://sms-activate.org/cn",
+          "logo": "",
+          "desc": "IT · sms-activate.org"
+        },
+        {
+          "name": "倍易付 虚拟信用卡 Vvacard",
+          "url": "https://www.vvacard.com/index/home/index.html#",
+          "logo": "",
+          "desc": "IT · www.vvacard.com"
+        },
+        {
+          "name": "👋 欢迎 | Learning Prompt",
+          "url": "https://learningprompt.wiki/zh-Hans/docs",
+          "logo": "",
+          "desc": "IT · learningprompt.wiki"
+        },
+        {
+          "name": "Markdown 官方教程",
+          "url": "https://markdown.com.cn/",
+          "logo": "",
+          "desc": "IT · markdown.com.cn"
+        },
+        {
+          "name": "全球主机交流论坛 - Powered by Discuz!",
+          "url": "https://hostloc.com/",
+          "logo": "",
+          "desc": "IT · hostloc.com"
+        },
+        {
+          "name": "如何正确复制CSDN文章到自己的博客_如何复制csdn页面-CSDN博客",
+          "url": "https://blog.csdn.net/xiaopangcame/article/details/133945696",
+          "logo": "",
+          "desc": "IT · blog.csdn.net"
+        },
+        {
+          "name": "P.X.C- 好好学数学",
+          "url": "https://www.au92.com/",
+          "logo": "",
+          "desc": "IT · www.au92.com"
+        },
+        {
+          "name": "DevPress官方社区",
+          "url": "https://devpress.csdn.net/",
+          "logo": "",
+          "desc": "IT · devpress.csdn.net"
+        },
+        {
+          "name": "OpenMV | 星瞳科技",
+          "url": "https://singtown.com/openmv/",
+          "logo": "",
+          "desc": "IT · singtown.com"
+        },
+        {
+          "name": "企业网管入行说明 | 《企业信息建设运维实战》",
+          "url": "https://hoochanlon.github.io/helpdesk-guide/",
+          "logo": "",
+          "desc": "IT · hoochanlon.github.io"
+        },
+        {
+          "name": "太极创客 – Arduino, ESP8266物联网的应用、开发和学习资料",
+          "url": "http://www.taichi-maker.com/",
+          "logo": "",
+          "desc": "IT · www.taichi-maker.com"
+        },
+        {
+          "name": "程序员盒子 - 分享交流、探索学习，新一代技术社区！",
+          "url": "https://www.coderutil.com/",
+          "logo": "",
+          "desc": "IT · www.coderutil.com"
+        },
+        {
+          "name": "Jay的资源库 | 互联网资源集大成者",
+          "url": "https://www.lovejay.top/",
+          "logo": "",
+          "desc": "IT · www.lovejay.top"
+        },
+        {
+          "name": "接口大全-免费API,收集所有免费的API",
+          "url": "https://www.free-api.com/",
+          "logo": "",
+          "desc": "IT · www.free-api.com"
+        },
+        {
+          "name": "犬小哈教程 - 用心书写每一篇图文教程！",
+          "url": "https://www.quanxiaoha.com/",
+          "logo": "",
+          "desc": "IT · www.quanxiaoha.com"
+        },
+        {
+          "name": "少数派 - 高效工作，品质生活",
+          "url": "https://sspai.com/",
+          "logo": "",
+          "desc": "IT · sspai.com"
+        },
+        {
+          "name": "神秘模块详细教程 | XiReiki",
+          "url": "https://xrhexo.netlify.app/posts/1542838017/index.html#%E6%A8%A1%E5%9D%97%E8%AE%BE%E7%BD%AE",
+          "logo": "",
+          "desc": "IT · xrhexo.netlify.app"
+        },
+        {
+          "name": "Android studio中文汉化详细教程_android studio汉化-CSDN博客",
+          "url": "https://blog.csdn.net/qq_37131111/article/details/131492844",
+          "logo": "",
+          "desc": "IT · blog.csdn.net"
+        },
+        {
+          "name": "网络空间测绘，网络空间安全搜索引擎，网络空间搜索引擎，安全态势感知 - FOFA网络空间测绘系统",
+          "url": "https://fofa.info/",
+          "logo": "",
+          "desc": "IT · fofa.info"
+        },
+        {
+          "name": "首页 | mgithub",
+          "url": "https://shop.mgithub.tech/",
+          "logo": "",
+          "desc": "IT · shop.mgithub.tech"
+        },
+        {
+          "name": "EMQX Platform 控制台",
+          "url": "https://cloud.emqx.com/console/deployments/o7b080b9/overview",
+          "logo": "",
+          "desc": "IT · cloud.emqx.com"
+        },
+        {
+          "name": "CS 61A Spring 2024",
+          "url": "https://cs61a.org/",
+          "logo": "",
+          "desc": "IT · cs61a.org"
+        },
+        {
+          "name": "大模型理论基础",
+          "url": "https://datawhalechina.github.io/so-large-lm/#/",
+          "logo": "",
+          "desc": "IT · datawhalechina.github.io"
+        },
+        {
+          "name": "在线文本编辑器",
+          "url": "http://www.toolxq.com/front/tools/editor/wangEditor",
+          "logo": "",
+          "desc": "IT · www.toolxq.com"
+        },
+        {
+          "name": "Typing Practice for Programmers | typing.io",
+          "url": "https://typing.io/",
+          "logo": "",
+          "desc": "IT · typing.io"
+        },
+        {
+          "name": "程序员如何提高编程时打字速度的5个Tips - 易先讯 - 博客园",
+          "url": "https://www.cnblogs.com/gongxianjin/p/17111838.html",
+          "logo": "",
+          "desc": "IT · www.cnblogs.com"
+        },
+        {
+          "name": "Python Program Typing Practice | SpeedCoder",
+          "url": "https://www.speedcoder.net/lessons/py/1/",
+          "logo": "",
+          "desc": "IT · www.speedcoder.net"
+        },
+        {
+          "name": "产品经理的人工智能学习库 - easyAI",
+          "url": "https://easyai.tech/",
+          "logo": "",
+          "desc": "IT · easyai.tech"
+        },
+        {
+          "name": "沉默王二",
+          "url": "https://www.itwanger.com/",
+          "logo": "",
+          "desc": "IT · www.itwanger.com"
+        },
+        {
+          "name": "1000UserGuide",
+          "url": "https://1000userguide.com/#/",
+          "logo": "",
+          "desc": "IT · 1000userguide.com"
+        },
+        {
+          "name": "ABABTOOLS——发现有趣、有用的东西",
+          "url": "https://ababtools.com/",
+          "logo": "",
+          "desc": "IT · ababtools.com"
+        },
+        {
+          "name": "InfoQ - 促进软件开发及相关领域知识与创新的传播-极客邦",
+          "url": "https://www.infoq.cn/",
+          "logo": "",
+          "desc": "IT · www.infoq.cn"
+        },
+        {
+          "name": "MSDN,我告诉你(中文站)",
+          "url": "https://www.wogaosuni.com/",
+          "logo": "",
+          "desc": "IT · www.wogaosuni.com"
+        },
+        {
+          "name": "Java学习笔记网",
+          "url": "https://www.javaxxbj.com/?login=from_csdn",
+          "logo": "",
+          "desc": "IT · www.javaxxbj.com"
+        },
+        {
+          "name": "GitCode 开源社区",
+          "url": "https://gitcode.csdn.net/",
+          "logo": "",
+          "desc": "IT · gitcode.csdn.net"
+        },
+        {
+          "name": "极术社区 - 连接开发者与智能计算生态",
+          "url": "https://aijishu.com/",
+          "logo": "",
+          "desc": "IT · aijishu.com"
+        },
+        {
+          "name": "电子工程世界-创新电子设计之原-专业的电子工程门户",
+          "url": "https://www.eeworld.com.cn/",
+          "logo": "",
+          "desc": "IT · www.eeworld.com.cn"
+        },
+        {
+          "name": "技术版块",
+          "url": "https://www.nodeseek.com/categories/tech",
+          "logo": "",
+          "desc": "IT · www.nodeseek.com"
+        },
+        {
+          "name": "Spring Boot 最全面的入门教程 - spring 中文网",
+          "url": "https://springdoc.cn/spring-boot-start/",
+          "logo": "",
+          "desc": "IT · springdoc.cn"
+        },
+        {
+          "name": "JAVA-TUTORIAL",
+          "url": "https://dunwu.github.io/java-tutorial/",
+          "logo": "",
+          "desc": "java · dunwu.github.io"
+        },
+        {
+          "name": "Spring Boot 教程汇总",
+          "url": "https://www.springboot.wiki/#blog",
+          "logo": "",
+          "desc": "java · www.springboot.wiki"
+        },
+        {
+          "name": "关于本书 · Kotlin 官方文档 中文版",
+          "url": "https://book.kotlincn.net/",
+          "logo": "",
+          "desc": "java · book.kotlincn.net"
+        },
+        {
+          "name": "w3schools 在线教程 - 免费开发设计教程网",
+          "url": "https://www.w3ccoo.com/",
+          "logo": "",
+          "desc": "IT · www.w3ccoo.com"
+        },
+        {
+          "name": "智能硬件爱好者必须关注的十大网站！-玩转智能家居-发烧友小组",
+          "url": "https://www.elecfans.com/group/topic/96.html",
+          "logo": "",
+          "desc": "IT · www.elecfans.com"
+        },
+        {
+          "name": "电子发烧友",
+          "url": "https://www.elecfans.com/",
+          "logo": "",
+          "desc": "IT · www.elecfans.com"
+        },
+        {
+          "name": "NXEZ – NXEZ 开源硬件",
+          "url": "https://www.nxez.com/",
+          "logo": "",
+          "desc": "IT · www.nxez.com"
+        },
+        {
+          "name": "获取二维码 - iPad协议",
+          "url": "https://apifox.com/apidoc/shared/081eee39-ccaa-4eec-9447-6fa029abb60b",
+          "logo": "",
+          "desc": "IT · apifox.com"
+        },
+        {
+          "name": "SQLPub",
+          "url": "https://sqlpub.com/dashboard/userDb",
+          "logo": "",
+          "desc": "IT · sqlpub.com"
+        },
+        {
+          "name": "Apifox - API 文档、调试、Mock、测试一体化协作平台。拥有接口文档管理、接口调试、Mock、自动化测试等功能，接口开发、测试、联调效率，提升 10 倍。最好用的接口文档管理工具，接口自动化测试工具。",
+          "url": "https://apifox.com/",
+          "logo": "",
+          "desc": "IT · apifox.com"
+        },
+        {
+          "name": "Paraflow",
+          "url": "https://paraflow.com/home",
+          "logo": "",
+          "desc": "IT · paraflow.com"
+        },
+        {
+          "name": "Material Design 3 - Google's latest open source design system",
+          "url": "https://m3.material.io/",
+          "logo": "",
+          "desc": "IT · m3.material.io"
+        },
+        {
+          "name": "DigitalPlat Domains",
+          "url": "https://dash.domain.digitalplat.org/dashboard",
+          "logo": "",
+          "desc": "IT · dash.domain.digitalplat.org"
+        },
+        {
+          "name": "前言 | OpenClaw 从入门到精通 | OpenClaw Guide",
+          "url": "https://yeasy.gitbook.io/openclaw_guide",
+          "logo": "",
+          "desc": "IT · yeasy.gitbook.io"
+        },
+        {
+          "name": "TG账号购买批发网-提供Telegram账号购买 | tghao.com-电报账号购买｜飞机账号购买｜各个国家的TG账号购买",
+          "url": "https://tghao.com/",
+          "logo": "",
+          "desc": "IT · tghao.com"
+        },
+        {
+          "name": "临时号码 - 全球180+国家/地区、800+网站/APP临时手机号码",
+          "url": "https://www.linshihaoma.com/",
+          "logo": "",
+          "desc": "IT · www.linshihaoma.com"
+        },
+        {
+          "name": "DeerFlow",
+          "url": "http://localhost:2026/workspace/chats/a19aa24c-2071-4838-8b9b-0de3f7223f02",
+          "logo": "",
+          "desc": "IT · localhost:2026"
+        },
+        {
+          "name": "Developer Dashboard — DEVS.LI",
+          "url": "https://devs.li/dashboard",
+          "logo": "",
+          "desc": "IT · devs.li"
+        },
+        {
+          "name": "计算机教育中缺失的一课 · the missing semester of your cs education",
+          "url": "https://missing-semester-cn.github.io/",
+          "logo": "",
+          "desc": "developer · missing-semester-cn.github.io"
+        },
+        {
+          "name": "烂大街的ESP8266究竟该怎么玩？",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5MzUxMTAwMg==&mid=2649785590&idx=2&sn=1a25fa92fff7415c4dfe899dbccfdacd&chksm=be91c7c389e64ed561dba806a9c2e8022b4f8d052b90afd0a18774f791d406b1ccf9c411b66a&scene=27",
+          "logo": "",
+          "desc": "developer · mp.weixin.qq.com"
+        },
+        {
+          "name": "力扣（LeetCode）官网 - 全球极客挚爱的技术成长平台",
+          "url": "https://leetcode.cn/",
+          "logo": "",
+          "desc": "developer · leetcode.cn"
+        },
+        {
+          "name": "秒建炫酷的开源项目文档，这款工具用起来够优雅！ - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/494269087?utm_id=0",
+          "logo": "",
+          "desc": "developer · zhuanlan.zhihu.com"
+        },
+        {
+          "name": "详解px,dp,pt,sp,ppi,dpi及屏幕适配 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/267325087?utm_id=0",
+          "logo": "",
+          "desc": "developer · zhuanlan.zhihu.com"
+        },
+        {
+          "name": "项目主页 | mall学习教程",
+          "url": "https://www.macrozheng.com/",
+          "logo": "",
+          "desc": "developer · www.macrozheng.com"
+        },
+        {
+          "name": "网站开发教程大全 - 在线手册 - 参考手册 - 手册网",
+          "url": "https://www.shouce.ren/",
+          "logo": "",
+          "desc": "developer · www.shouce.ren"
+        },
+        {
+          "name": "Python Cookbook 3rd Edition Documentation — python3-cookbook 3.0.0 文档",
+          "url": "https://python3-cookbook.readthedocs.io/zh-cn/latest/index.html",
+          "logo": "",
+          "desc": "developer · python3-cookbook.readthedocs.io"
+        },
+        {
+          "name": "盛千服务平台",
+          "url": "https://www.shengqianfuwu.com/jdpt/manage/index#",
+          "logo": "",
+          "desc": "developer · www.shengqianfuwu.com"
+        }
+      ]
+    },
+    {
+      "id": "dev-ops",
+      "title": "Cloud & DevOps",
+      "path": [
+        "Development",
+        "Backend & Ops",
+        "Cloud & DevOps"
+      ],
+      "items": [
+        {
+          "name": "All - Activity - tomm - LINUX DO",
+          "url": "https://linux.do/u/tomm/activity",
+          "logo": "",
+          "desc": "linuxdo · linux.do"
+        },
+        {
+          "name": "All - Activity - cunshao - LINUX DO",
+          "url": "https://linux.do/u/cunshao/activity",
+          "logo": "",
+          "desc": "linuxdo · linux.do"
+        },
+        {
+          "name": "All - Activity - yezi - LINUX DO",
+          "url": "https://linux.do/u/yezi/activity",
+          "logo": "",
+          "desc": "linuxdo · linux.do"
+        },
+        {
+          "name": "两步配完 Cloudflare 优选，加速中国大陆访问 - Develop - LINUX DO",
+          "url": "https://linux.do/t/topic/3292511",
+          "logo": "",
+          "desc": "linux.do"
+        },
+        {
+          "name": "LINUX DO - 新的理想型社区",
+          "url": "https://linux.do/",
+          "logo": "",
+          "desc": "linux.do"
+        },
+        {
+          "name": "已整合！持续更新，300+破解软件库！开源软件库、绿化软件库等全网免费软件库分享，无重复，全有效。 - 资源荟萃 - LINUX DO",
+          "url": "https://linux.do/t/topic/49853",
+          "logo": "",
+          "desc": "linux.do"
+        },
+        {
+          "name": "腾讯云开发者社区-腾讯云",
+          "url": "https://cloud.tencent.com/developer",
+          "logo": "",
+          "desc": "IT · cloud.tencent.com"
+        },
+        {
+          "name": "干货分享：CuteHttpFileServer/ chfs文档共享服务器安装和配置教程-腾讯云开发者社区-腾讯云",
+          "url": "https://cloud.tencent.com/developer/article/2130107",
+          "logo": "",
+          "desc": "IT · cloud.tencent.com"
+        },
+        {
+          "name": "Linux命令简明手册",
+          "url": "https://wker.com/linux-command/index.html#a",
+          "logo": "",
+          "desc": "IT · wker.com"
+        },
+        {
+          "name": "Linux命令大全(手册) – 真正好用的Linux命令在线查询网站",
+          "url": "https://www.linuxcool.com/",
+          "logo": "",
+          "desc": "IT · www.linuxcool.com"
+        },
+        {
+          "name": "Ubuntu中文",
+          "url": "https://wiki.ubuntu.org.cn/%E9%A6%96%E9%A1%B5",
+          "logo": "",
+          "desc": "developer · wiki.ubuntu.org.cn"
+        }
+      ]
+    },
+    {
+      "id": "dev-fe",
+      "title": "Web Frontend",
+      "path": [
+        "Development",
+        "Frontend & Mobile",
+        "Web Frontend"
+      ],
+      "items": [
+        {
+          "name": "192.168.21.172:3000/index.html",
+          "url": "http://192.168.21.172:3000/index.html",
+          "logo": "",
+          "desc": "192.168.21.172:3000"
+        },
+        {
+          "name": "192.168.21.160:8000/index.html",
+          "url": "http://192.168.21.160:8000/index.html",
+          "logo": "",
+          "desc": "192.168.21.160:8000"
+        },
+        {
+          "name": "使用 HTML 组织网站内容 - 学习 Web 开发 | MDN",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Learn/HTML",
+          "logo": "",
+          "desc": "IT · developer.mozilla.org"
+        },
+        {
+          "name": "w3school 在线教程",
+          "url": "https://www.w3school.com.cn/index.html",
+          "logo": "",
+          "desc": "前端 · www.w3school.com.cn"
+        },
+        {
+          "name": "绿叶学习网 - 给你初恋般的感觉",
+          "url": "http://www.lvyestudy.com/",
+          "logo": "",
+          "desc": "前端 · www.lvyestudy.com"
+        },
+        {
+          "name": "Bulma: 基于Flexbox的免费、开源、现代化的CSS框架 | Bulma中文网",
+          "url": "https://bulma.zcopy.site/",
+          "logo": "",
+          "desc": "前端 · bulma.zcopy.site"
+        },
+        {
+          "name": "主页 | vuepress-theme-hope",
+          "url": "https://theme-hope.vuejs.press/zh/",
+          "logo": "",
+          "desc": "前端 · theme-hope.vuejs.press"
+        },
+        {
+          "name": "LearnData 开源笔记 | LearnData 开源笔记",
+          "url": "https://newzone.top/",
+          "logo": "",
+          "desc": "前端 · newzone.top"
+        },
+        {
+          "name": "MDN Web Docs",
+          "url": "https://developer.mozilla.org/zh-CN/",
+          "logo": "",
+          "desc": "前端 · developer.mozilla.org"
+        },
+        {
+          "name": "【夏木樂精選】 10個實用的CSS 前端框架相關資源 | 網頁設計資源彙整 by 夏木樂",
+          "url": "https://resources.simular.co/type/css-framework.html",
+          "logo": "",
+          "desc": "前端 · resources.simular.co"
+        },
+        {
+          "name": "夏木樂網頁設計．品牌網站設計與客製化開發專家 | 突破極限，開拓全新視野",
+          "url": "https://simular.co/",
+          "logo": "",
+          "desc": "前端 · simular.co"
+        },
+        {
+          "name": "CSS：层叠样式表 | MDN",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/CSS",
+          "logo": "",
+          "desc": "IT · developer.mozilla.org"
+        },
+        {
+          "name": "Bootstrap v3 中文文档 · Bootstrap 是最受欢迎的 HTML、CSS 和 JavaScript 框架，用于开发响应式布局、移动设备优先的 WEB 项目。 | Bootstrap 中文网",
+          "url": "https://v3.bootcss.com/",
+          "logo": "",
+          "desc": "IT · v3.bootcss.com"
+        },
+        {
+          "name": "前言 | 千古前端图文教程",
+          "url": "https://web.qianguyihao.com/",
+          "logo": "",
+          "desc": "IT · web.qianguyihao.com"
+        },
+        {
+          "name": "首页 - Vue Element Admin",
+          "url": "https://panjiachen.github.io/vue-element-admin/#/dashboard",
+          "logo": "",
+          "desc": "IT · panjiachen.github.io"
+        },
+        {
+          "name": "后台管理系统前端UI框架推荐 - 后台管理系统 - 基塔后台系统",
+          "url": "https://jeata.com/articles/ui/YVVDk6AOpcofCEVM.html",
+          "logo": "",
+          "desc": "IT · jeata.com"
+        },
+        {
+          "name": "React Icon（图标）组件 - Material-UI",
+          "url": "https://v4.mui.com/zh/components/icons/",
+          "logo": "",
+          "desc": "IT · v4.mui.com"
+        },
+        {
+          "name": "95 Beautiful CSS box-shadow examples - CSS Scan",
+          "url": "https://getcssscan.com/css-box-shadow-examples",
+          "logo": "",
+          "desc": "IT · getcssscan.com"
+        },
+        {
+          "name": "Layui - Vue 前端 UI 框架",
+          "url": "https://www.layui-vue.com/zh-CN/index",
+          "logo": "",
+          "desc": "IT · www.layui-vue.com"
+        },
+        {
+          "name": "HTML颜色代码",
+          "url": "https://encycolorpedia.cn/html",
+          "logo": "",
+          "desc": "在线工具 · encycolorpedia.cn"
+        },
+        {
+          "name": "在线制作CSS玻璃形态",
+          "url": "https://www.lingdaima.com/glass/",
+          "logo": "",
+          "desc": "在线工具 · www.lingdaima.com"
+        },
+        {
+          "name": "93 Beautiful CSS box-shadow examples - CSS Scan",
+          "url": "https://getcssscan.com/css-box-shadow-examples?ref=producthunt",
+          "logo": "",
+          "desc": "在线工具 · getcssscan.com"
+        },
+        {
+          "name": "Bellevue College – Bellevue College",
+          "url": "https://www.bellevuecollege.edu/",
+          "logo": "",
+          "desc": "community college · www.bellevuecollege.edu"
+        },
+        {
+          "name": "Vector Icons and Stickers - PNG, SVG, EPS, PSD and CSS",
+          "url": "https://www.flaticon.com/",
+          "logo": "",
+          "desc": "UI · www.flaticon.com"
+        },
+        {
+          "name": "2023最新V2rayU使用教程配置从入门到精通",
+          "url": "https://v2rayu.org/",
+          "logo": "",
+          "desc": "web · v2rayu.org"
+        },
+        {
+          "name": "恩山无线论坛",
+          "url": "https://www.right.com.cn/forum/index.php?mobile=no",
+          "logo": "",
+          "desc": "web · www.right.com.cn"
+        },
+        {
+          "name": "cf ip优选",
+          "url": "https://stock.hostmonit.com/CloudFlareYes",
+          "logo": "",
+          "desc": "web · stock.hostmonit.com"
+        },
+        {
+          "name": "技术头条_弱电行业网",
+          "url": "https://m.rdhyw.com/news/",
+          "logo": "",
+          "desc": "web · m.rdhyw.com"
+        },
+        {
+          "name": "中国国际机场",
+          "url": "https://web.cilink.fyi/#/login",
+          "logo": "",
+          "desc": "web · web.cilink.fyi"
+        },
+        {
+          "name": "Tor获得最新网桥ip及设置方法 - 美博园",
+          "url": "https://allinfa.com/tor-links.html",
+          "logo": "",
+          "desc": "web · allinfa.com"
+        },
+        {
+          "name": "USB技术社区",
+          "url": "http://www.eepw.com.cn/tech/s/k/USB",
+          "logo": "",
+          "desc": "web · www.eepw.com.cn"
+        },
+        {
+          "name": "XDA | The future is computing",
+          "url": "https://www.xda-developers.com/",
+          "logo": "",
+          "desc": "web · www.xda-developers.com"
+        },
+        {
+          "name": "快速上手 | vuepress-theme-hope",
+          "url": "https://theme-hope.vuejs.press/zh/get-started/",
+          "logo": "",
+          "desc": "developer · theme-hope.vuejs.press"
+        },
+        {
+          "name": "VuePress-theme-hope2 搭建个人网站，保姆级教程，包含自动部署、评论、搜索等功能-51CTO.COM",
+          "url": "https://www.51cto.com/article/761976.html",
+          "logo": "",
+          "desc": "developer · www.51cto.com"
+        }
+      ]
+    },
+    {
+      "id": "dev-miniapp",
+      "title": "MiniApp & UniApp",
+      "path": [
+        "Development",
+        "Frontend & Mobile",
+        "MiniApp & UniApp"
+      ],
+      "items": [
+        {
+          "name": "GitHub - hillghost86/OpenClawWeChat: 个人微信接入openclaw的插件，实现通过微信小程序与openclaw之间进行会话通讯。直接通过微信小程序ClawChat与OpenClaw进行对话，让OpenClaw做你让他做的事情。并且可以随时随地获得OpenClaw的回复。 · GitHub",
+          "url": "https://github.com/hillghost86/OpenClawWeChat",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "小程序服务大师",
+          "url": "https://xadmin.qingfengkeji.vip/xcxgl/h5/?1=#/",
+          "logo": "",
+          "desc": "xadmin.qingfengkeji.vip"
+        },
+        {
+          "name": "WePY Document",
+          "url": "https://wepyjs.github.io/wepy-docs/2.x/#/",
+          "logo": "",
+          "desc": "微信小程序 · wepyjs.github.io"
+        },
+        {
+          "name": "小程序引入vant-Weapp保姆级教程及安装过程的问题解决 - 掘金",
+          "url": "https://juejin.cn/post/7011742207073845278#heading-12",
+          "logo": "",
+          "desc": "微信小程序 · juejin.cn"
+        },
+        {
+          "name": "快速上手 - Vant Weapp",
+          "url": "https://youzan.github.io/vant-weapp/#/quickstart",
+          "logo": "",
+          "desc": "微信小程序 · youzan.github.io"
+        },
+        {
+          "name": "WeUI教程/第三方扩展及其他UI框架对比 - osc_2snvc4af的个人空间 - OSCHINA - 中文开源技术交流社区",
+          "url": "https://my.oschina.net/u/4300698/blog/3382356",
+          "logo": "",
+          "desc": "微信小程序 · my.oschina.net"
+        },
+        {
+          "name": "首页 | 云开发 CloudBase - 一站式后端云服务",
+          "url": "https://docs.cloudbase.net/",
+          "logo": "",
+          "desc": "微信小程序 · docs.cloudbase.net"
+        },
+        {
+          "name": "云开发训练营说明_微信云开发学习指南 | 云开发CloudBase - 一站式后端云服务",
+          "url": "https://www.cloudbase.net/community/guides/handbook/index.html",
+          "logo": "",
+          "desc": "微信小程序 · www.cloudbase.net"
+        },
+        {
+          "name": "云开发学习指南 | 云开发CloudBase - Serverless 云原生一体化产品方案",
+          "url": "https://www.cloudbase.net/community/guides.html",
+          "logo": "",
+          "desc": "微信小程序 · www.cloudbase.net"
+        },
+        {
+          "name": "微信小程序添加地址的三种实现方式 —— 省市区联动选择器、地图选点、智能识别地址 - 掘金",
+          "url": "https://juejin.cn/post/6979432031961022478",
+          "logo": "",
+          "desc": "微信小程序 · juejin.cn"
+        },
+        {
+          "name": "【精选】微信小程序之实现封装一个富文本编辑器 Editor 的完整流程【附demo源码】欢迎点赞收藏_小程序富文本editor源码在哪?-CSDN博客",
+          "url": "https://blog.csdn.net/XH_jing/article/details/115509316",
+          "logo": "",
+          "desc": "微信小程序 · blog.csdn.net"
+        },
+        {
+          "name": "小程序开发训练营 | HackWork技术工坊",
+          "url": "https://hackwork.org/docs/tcb/intro",
+          "logo": "",
+          "desc": "微信小程序 · hackwork.org"
+        },
+        {
+          "name": "微信小程序：表单页面开发说明_cu-form-group_三尾鱼网络科技的博客-CSDN博客",
+          "url": "https://blog.csdn.net/yhn1992/article/details/113089891",
+          "logo": "",
+          "desc": "微信小程序 · blog.csdn.net"
+        },
+        {
+          "name": "WeUI组件库简介 | wechat-miniprogram / weui",
+          "url": "https://wechat-miniprogram.github.io/weui/docs/#weui%E7%BB%84%E4%BB%B6%E5%BA%93%E7%AE%80%E4%BB%8B",
+          "logo": "",
+          "desc": "微信小程序 · wechat-miniprogram.github.io"
+        },
+        {
+          "name": "【小程序】第一次使用微信editor富文本编辑器（2023年10月更新） - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/660205478",
+          "logo": "",
+          "desc": "微信小程序 · zhuanlan.zhihu.com"
+        },
+        {
+          "name": "微信小程序离线引入 iconfont 字体图标-阿里云开发者社区",
+          "url": "https://developer.aliyun.com/article/1262403",
+          "logo": "",
+          "desc": "微信小程序 · developer.aliyun.com"
+        },
+        {
+          "name": "weui表单 button使用教程,小程序Weui在线教程|计算机毕业设计,计算机毕业论文开题报告,毕设作品网",
+          "url": "http://www.2d5.net/pc_jiaocheng_tushu_index.php?/33/1057.html#miao",
+          "logo": "",
+          "desc": "微信小程序 · www.2d5.net"
+        },
+        {
+          "name": "css的快捷输入 - 哔哩哔哩",
+          "url": "https://www.bilibili.com/read/cv5700692/",
+          "logo": "",
+          "desc": "微信小程序 · www.bilibili.com"
+        },
+        {
+          "name": "微信小程序报错“Component is not found in path”的解决方法-CSDN博客",
+          "url": "https://blog.csdn.net/unxeer/article/details/137966299",
+          "logo": "",
+          "desc": "微信小程序 · blog.csdn.net"
+        },
+        {
+          "name": "快速掌握微信小程序 tab 切换的实现技巧（可滑动切换）_小程序底部tab栏切换-CSDN博客",
+          "url": "https://blog.csdn.net/Shids_/article/details/124635859",
+          "logo": "",
+          "desc": "IT · blog.csdn.net"
+        },
+        {
+          "name": "微信小程序实战之scroll-view的n种用法 - 掘金",
+          "url": "https://juejin.cn/post/6969386663197818910",
+          "logo": "",
+          "desc": "IT · juejin.cn"
+        },
+        {
+          "name": "(26 封私信) 氛围感编程，说干就干教你用AI手搓一个微信带货小程序 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1935720315834589511",
+          "logo": "",
+          "desc": "IT · zhuanlan.zhihu.com"
+        },
+        {
+          "name": "分享一个自用的微信小程序原型生成的Prompt - 开发调优 - LINUX DO",
+          "url": "https://linux.do/t/topic/800982",
+          "logo": "",
+          "desc": "IT · linux.do"
+        },
+        {
+          "name": "极致了数据 - 微信公众号API接口文章素材小程序实时数据查询采集分析工具",
+          "url": "https://www.dajiala.com/main/",
+          "logo": "",
+          "desc": "在线工具 · www.dajiala.com"
+        },
+        {
+          "name": "小程序云开发学习小册 | HackWork技术工坊",
+          "url": "https://hackwork.org/docs/tcb/intro/",
+          "logo": "",
+          "desc": "电子书 · hackwork.org"
+        },
+        {
+          "name": "GitHub - justjavac/awesome-wechat-weapp: 微信小程序开发资源汇总 :100:",
+          "url": "https://github.com/justjavac/awesome-wechat-weapp",
+          "logo": "",
+          "desc": "developer · github.com"
+        },
+        {
+          "name": "uniCloud和微信小程序云开发、支付宝小程序云开发有何区别？ | uni-app官网",
+          "url": "https://zh.uniapp.dcloud.io/uniCloud/faq.html",
+          "logo": "",
+          "desc": "developer · zh.uniapp.dcloud.io"
+        }
+      ]
+    },
+    {
+      "id": "dev-mac",
+      "title": "macOS Guides",
+      "path": [
+        "Development",
+        "System & Security",
+        "macOS Guides"
+      ],
+      "items": [
+        {
+          "name": "Proxyman - Best HTTP Debugging Proxy for macOS, iOS, Android, Windows & Linux",
+          "url": "https://proxyman.com/",
+          "logo": "",
+          "desc": "proxyman.com"
+        },
+        {
+          "name": "Mac使用技巧大整合：基础篇+进阶篇 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/89987302",
+          "logo": "",
+          "desc": "macOS教程 · zhuanlan.zhihu.com"
+        },
+        {
+          "name": "苹果电脑教程|超全苹果电脑入门指南，教你如何把MacBook物尽其用，看完小白变大神-北美省钱快报 Dealmoon.com 攻略",
+          "url": "https://www.dealmoon.com/guide/765094",
+          "logo": "",
+          "desc": "macOS教程 · www.dealmoon.com"
+        },
+        {
+          "name": "应用 - 精品MAC应用分享",
+          "url": "https://xclient.info/s/2/",
+          "logo": "",
+          "desc": "macOS教程 · xclient.info"
+        },
+        {
+          "name": "Mac安装Homebrew的正确姿势 - 简书",
+          "url": "https://www.jianshu.com/p/e0471aa6672d",
+          "logo": "",
+          "desc": "macOS教程 · www.jianshu.com"
+        },
+        {
+          "name": "Mac&Win software share",
+          "url": "http://ltbb.ysepan.com/",
+          "logo": "",
+          "desc": "macOS教程 · ltbb.ysepan.com"
+        },
+        {
+          "name": "MAC下载吧 - MAC精品软件和macOS镜像下载以及mac教程分享",
+          "url": "https://macxzb.com/",
+          "logo": "",
+          "desc": "macOS教程 · macxzb.com"
+        },
+        {
+          "name": "Mac毒 - Mac软件下载网站（奶酪网）",
+          "url": "https://www.macdo.cn/",
+          "logo": "",
+          "desc": "macOS教程 · www.macdo.cn"
+        },
+        {
+          "name": "Mac电脑教程：macOS10.14以上系统如何设置1位数密码_mac book 允许设置短密码_喵小姐的鱼的博客-CSDN博客",
+          "url": "https://blog.csdn.net/m0_46528371/article/details/109118454#:~:text=%E5%9C%A8Mac%E7%94%B5%E8%84%91%E4%B8%8A%E8%AE%BE%E7%BD%AE%E5%BC%80%E6%9C%BA%E5%AF%86%E7%A0%81%E5%90%8E%E4%B8%8D%E4%BB%85%E5%8F%AF%E4%BB%A5%E4%BF%9D%E8%AF%81%E6%88%91%E4%BB%AC%E7%9A%84%E7%94%B5%E8%84%91%E5%AE%89%E5%85%A8%EF%BC%8C%E8%BF%98%E8%83%BD%E4%BF%9D%E6%8A%A4%E6%88%91%E4%BB%AC%E7%9A%84%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%EF%BC%8C%E4%BD%86%E6%98%AF%E6%9C%89%E7%9A%84%E5%B0%8F%E4%BC%99%E4%BC%B4%E6%8B%85%E5%BF%83%E5%BF%98%E8%AE%B0%E5%BC%80%E6%9C%BA%E5%AF%86%E7%A0%81%EF%BC%8C%E4%BB%8A%E5%A4%A9%E5%B0%8F%E7%BC%96%E5%B0%B1%E6%95%99%E5%A4%A7%E5%AE%B6%E4%B8%80%E7%A7%8D%E6%96%B9%E6%B3%95%EF%BC%8C%E5%A6%82%E4%BD%95%E4%B8%BAmacOS10.14%E4%BB%A5%E4%B8%8A%E7%B3%BB%E7%BB%9F%E8%AE%BE%E7%BD%AE1%E4%BD%8D%E6%95%B0%E5%AF%86%E7%A0%81%EF%BC%8C%E6%97%A2%E4%BF%9D%E8%AF%81%E4%BA%86%E5%AE%89%E5%85%A8%E9%9A%90%E7%A7%81%EF%BC%8C%E4%B9%9F%E4%B8%8D%E7%94%A8%E6%8B%85%E5%BF%83%E5%BF%98%E8%AE%B0%E5%AF%86%E7%A0%81%EF%BC%8C%E6%9C%89%E9%9C%80%E8%A6%81%E7%9A%84%E6%9C%8B%E5%8F%8B%E5%8D%83%E4%B8%87%E4%B8%8D%E8%A6%81%E9%94%99%E8%BF%87%E5%93%A6%EF%BC%81%201%E3%80%81%E6%89%93%E5%BC%80%E7%BB%88%E7%AB%AF%EF%BC%8C%E8%BE%93%E5%85%A5%E5%A6%82%E4%B8%8B%E5%91%BD%E4%BB%A4%EF%BC%9A%20pwpolicy%20-clearaccountpolicies%20%E8%AF%A5%E5%91%BD%E4%BB%A4%E7%9A%84%E6%84%8F%E6%80%9D%E6%98%AF%E5%85%81%E8%AE%B8macOS%2010.14%E8%AE%BE%E7%BD%AE%E4%BB%BB%E6%84%8F%E4%BD%8D%E6%95%B0%E7%9A%84%E5%AF%86%E7%A0%81%E3%80%82%202%E3%80%81%E8%BE%93%E5%85%A5%E5%BC%80%E6%9C%BA%E5%AF%86%E7%A0%81%EF%BC%8C%E7%84%B6%E5%90%8E%E7%82%B9%E5%87%BB%20%E5%9B%9E%E8%BD%A6%E9%94%AE,account%20policies%20%E4%BB%A3%E8%A1%A8%E6%88%90%E5%8A%9F%EF%BC%8C%E5%90%A6%E5%88%99%E8%AF%B7%E6%A3%80%E6%9F%A5%E5%AF%86%E7%A0%81%E6%98%AF%E5%90%A6%E8%BE%93%E5%85%A5%E6%AD%A3%E7%A1%AE%E3%80%82%203%E3%80%81%E6%89%93%E5%BC%80%20%E7%B3%BB%E7%BB%9F%E5%81%8F%E5%A5%BD%E8%AE%BE%E7%BD%AE%20-%20%E7%94%A8%E6%88%B7%E4%B8%8E%E7%BE%A4%E7%BB%84%20%E3%80%82",
+          "logo": "",
+          "desc": "macOS教程 · blog.csdn.net"
+        },
+        {
+          "name": "App news and reviews, best software downloads and discovery - Softonic",
+          "url": "https://en.softonic.com/",
+          "logo": "",
+          "desc": "macOS教程 · en.softonic.com"
+        },
+        {
+          "name": "Haxmac | Cracked Mac Apps Store",
+          "url": "https://haxmac.cc/",
+          "logo": "",
+          "desc": "macOS教程 · haxmac.cc"
+        },
+        {
+          "name": "macOS 10.13及以上版本安装允许任何来源没了怎么开启？ - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/51328476",
+          "logo": "",
+          "desc": "macOS教程 · zhuanlan.zhihu.com"
+        },
+        {
+          "name": "Mac软件-mac软件下载-mac软件大全-MacZ",
+          "url": "https://www.macz.com/",
+          "logo": "",
+          "desc": "macOS教程 · www.macz.com"
+        },
+        {
+          "name": "FileHorse.com / Free Software Download for Mac",
+          "url": "https://mac.filehorse.com/",
+          "logo": "",
+          "desc": "macOS教程 · mac.filehorse.com"
+        },
+        {
+          "name": "macOS - 给Terminal终端命令行配置网络代理的方法",
+          "url": "https://www.hangge.com/blog/cache/detail_3138.html",
+          "logo": "",
+          "desc": "macOS教程 · www.hangge.com"
+        },
+        {
+          "name": "MacBook上更新hosts文件并使其立刻生效_mac修改hosts立即生效-CSDN博客",
+          "url": "https://blog.csdn.net/dongdong9223/article/details/117063878",
+          "logo": "",
+          "desc": "macOS教程 · blog.csdn.net"
+        },
+        {
+          "name": "如何添加修改hosts文件？几种修改方法让你简单方便管理 - 易破解",
+          "url": "https://www.ypojie.com/4152.html",
+          "logo": "",
+          "desc": "macOS教程 · www.ypojie.com"
+        },
+        {
+          "name": "Mac系统下，小白如何vim修改hosts文件（破解小能手）。 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/47540480",
+          "logo": "",
+          "desc": "macOS教程 · zhuanlan.zhihu.com"
+        },
+        {
+          "name": "Mac软件 - 名英网络文化传播中心 - 金凯",
+          "url": "https://www.mhero.com/",
+          "logo": "",
+          "desc": "macOS教程 · www.mhero.com"
+        },
+        {
+          "name": "永久免费 在线PS 无需注册 PS破解版 PS.ooo PS网页版",
+          "url": "https://ps.ooo/",
+          "logo": "",
+          "desc": "macOS教程 · ps.ooo"
+        },
+        {
+          "name": "玄烨品果 – 苹果玩机乐园",
+          "url": "https://dkxuanye.cn/",
+          "logo": "",
+          "desc": "macOS教程 · dkxuanye.cn"
+        },
+        {
+          "name": "软件SOS_玩机手册，软件安装管家_软件激活工具下载",
+          "url": "https://www.rjsos.com/",
+          "logo": "",
+          "desc": "macOS教程 · www.rjsos.com"
+        },
+        {
+          "name": "Mac大学-Mac教程|Pages教程|Numbers教程|应用推荐",
+          "url": "https://www.macdaxue.com/",
+          "logo": "",
+          "desc": "macOS教程 · www.macdaxue.com"
+        },
+        {
+          "name": "走客-最全Mac资源、游戏汇聚地",
+          "url": "https://5v13.com/",
+          "logo": "",
+          "desc": "macOS教程 · 5v13.com"
+        },
+        {
+          "name": "Mac萌新网|最全的Mac/Win/Linux软件,科学软件,化学软件下载,软件首发站",
+          "url": "https://www.macxin.com/",
+          "logo": "",
+          "desc": "macOS教程 · www.macxin.com"
+        },
+        {
+          "name": "Microsoft Office LTSC 2021/2024/Office 365 系列全家桶破解激活教程/官方激活工具(安全无毒) | MacKed - 专注于mac软件分享与下载",
+          "url": "https://macked.app/microsoft-office-crack-activation-tutorial",
+          "logo": "",
+          "desc": "macOS教程 · macked.app"
+        },
+        {
+          "name": "MacWk - 精品mac软件下载",
+          "url": "https://macwk.com.cn/",
+          "logo": "",
+          "desc": "macOS教程 · macwk.com.cn"
+        },
+        {
+          "name": "Axure RP10/11 原版激活码激活教程 | 龟仙人笔记公众号",
+          "url": "https://qiujunya.com/article/2024/8/14/311.html",
+          "logo": "",
+          "desc": "macOS教程 · qiujunya.com"
+        },
+        {
+          "name": "龟仙人笔记 | 龟仙人笔记公众号",
+          "url": "https://qiujunya.com/",
+          "logo": "",
+          "desc": "macOS教程 · qiujunya.com"
+        },
+        {
+          "name": "MacKed - 专注于mac软件分享与下载",
+          "url": "https://macked.app/",
+          "logo": "",
+          "desc": "macOS教程 · macked.app"
+        },
+        {
+          "name": "麦氪搜-我们致力于让您的Mac更有价值 ！- 分享你喜欢的MAC软件 ！",
+          "url": "https://www.imacso.com/",
+          "logo": "",
+          "desc": "macOS教程 · www.imacso.com"
+        },
+        {
+          "name": "手机版登陆选择",
+          "url": "http://ltbb.ysepan.com/dlzy.aspx?ym=0&dlmc=ltbb&pd=0&url=http://ltbb.ysepan.com/default.aspx",
+          "logo": "",
+          "desc": "mac · ltbb.ysepan.com"
+        },
+        {
+          "name": "最新macos话题 - 小众软件官方论坛",
+          "url": "https://meta.appinn.net/tag/macos",
+          "logo": "",
+          "desc": "mac · meta.appinn.net"
+        },
+        {
+          "name": "马可菠萝 - 分享你喜欢的MAC应用",
+          "url": "https://www.macbl.com/",
+          "logo": "",
+          "desc": "mac · www.macbl.com"
+        },
+        {
+          "name": "知您网(zhiniw.com) - 专业Mac软件&游戏破解下载免费",
+          "url": "https://www.zhiniw.com/",
+          "logo": "",
+          "desc": "mac · www.zhiniw.com"
+        },
+        {
+          "name": "Mac8k-Mac宝藏资源免费分享",
+          "url": "https://www.mac8k.com/",
+          "logo": "",
+          "desc": "mac · www.mac8k.com"
+        },
+        {
+          "name": "CH340 Drivers for Windows, Mac and Linux",
+          "url": "https://sparks.gogo.co.nz/ch340.html",
+          "logo": "",
+          "desc": "developer · sparks.gogo.co.nz"
+        }
+      ]
+    },
+    {
+      "id": "dev-sec",
+      "title": "Security & Reverse",
+      "path": [
+        "Development",
+        "System & Security",
+        "Security & Reverse"
+      ],
+      "items": [
+        {
+          "name": "Reverse Engineering: How to Get Anything for FREE With Most Dangerous Repo & Opus 5.5 (Full Course) | codila (@0xCodila) on X",
+          "url": "https://x.com/0xCodila/article/2109623431763292649",
+          "logo": "",
+          "desc": "x.com"
+        },
+        {
+          "name": "Magisk 绕过中国农业银行 Root 检测 | zhou2008's blog",
+          "url": "https://zhou2008.cn/2026/07/17/Magisk-%E7%BB%95%E8%BF%87%E4%B8%AD%E5%9B%BD%E5%86%9C%E4%B8%9A%E9%93%B6%E8%A1%8C-Root-%E6%A3%80%E6%B5%8B/",
+          "logo": "",
+          "desc": "zhou2008.cn"
+        },
+        {
+          "name": "Block Ads! Adblock test",
+          "url": "https://blockads.fivefilters.org/",
+          "logo": "",
+          "desc": "blockads.fivefilters.org"
+        },
+        {
+          "name": "GitHub - geegeegogogo/CuiRi: 一款红队专用免杀木马生成器，基于shellcode生成绕过所有杀软的木马。 · GitHub",
+          "url": "https://github.com/geegeegogogo/CuiRi",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "小米澎湃 HyperOS3.0 内置反诈组件逆向分析 • ChrisLi-Tech",
+          "url": "https://tech.chrisli.me/posts/hyperos-antifraud/",
+          "logo": "",
+          "desc": "tech.chrisli.me"
+        },
+        {
+          "name": "RootES 官方网站",
+          "url": "https://rootes.top/",
+          "logo": "",
+          "desc": "rootes.top"
+        },
+        {
+          "name": "我想去掉adb授权提示，但我实在搞不懂资料 | 柚坛社区",
+          "url": "https://www.uotan.cn/threads/adb.2889/",
+          "logo": "",
+          "desc": "IT · www.uotan.cn"
+        },
+        {
+          "name": "计算机专业学习路线 | HackWay技术学习路线",
+          "url": "https://hackway.org/",
+          "logo": "",
+          "desc": "hackway · hackway.org"
+        },
+        {
+          "name": "CS自学指南",
+          "url": "https://csdiy.wiki/",
+          "logo": "",
+          "desc": "hackway · csdiy.wiki"
+        },
+        {
+          "name": "笨鸟教程 - 程序员AI编程教程",
+          "url": "https://www.javatiku.cn/",
+          "logo": "",
+          "desc": "hackway · www.javatiku.cn"
+        },
+        {
+          "name": "编程指北",
+          "url": "https://csguide.cn/",
+          "logo": "",
+          "desc": "hackway · csguide.cn"
+        },
+        {
+          "name": "JAVA | 码农参上",
+          "url": "https://trunks2008.github.io/",
+          "logo": "",
+          "desc": "hackway · trunks2008.github.io"
+        },
+        {
+          "name": "Speedtest by Ookla - The Global Broadband Speed Test",
+          "url": "https://www.speedtest.net/run",
+          "logo": "",
+          "desc": "在线工具 · www.speedtest.net"
+        },
+        {
+          "name": "Internet Speed Test | Check Broadband Speed | Google Fiber",
+          "url": "https://fiber.google.com/speedtest/",
+          "logo": "",
+          "desc": "在线工具 · fiber.google.com"
+        },
+        {
+          "name": "城通网盘解析器",
+          "url": "https://ctfile.qinlili.bid/",
+          "logo": "",
+          "desc": "在线工具 · ctfile.qinlili.bid"
+        },
+        {
+          "name": "adb安装教程（mac环境） - 简书",
+          "url": "https://www.jianshu.com/p/7e8eff459c58",
+          "logo": "",
+          "desc": "macOS教程 · www.jianshu.com"
+        },
+        {
+          "name": "Magisk Documentation | Magisk",
+          "url": "https://topjohnwu.github.io/Magisk/",
+          "logo": "",
+          "desc": "macOS教程 · topjohnwu.github.io"
+        },
+        {
+          "name": "世界顶级黑客技术社区最新名单",
+          "url": "https://baijiahao.baidu.com/s?id=1589940567512710628&wfr=spider&for=pc&searchword=%E9%BB%91%E5%AE%A2%E8%AE%BA%E5%9D%9B",
+          "logo": "",
+          "desc": "hack · baijiahao.baidu.com"
+        },
+        {
+          "name": "目前国内氛围比较好的黑客论坛社区有哪些？-CSDN博客",
+          "url": "https://blog.csdn.net/weixin_51725318/article/details/130618498",
+          "logo": "",
+          "desc": "hack · blog.csdn.net"
+        },
+        {
+          "name": "可以学习黑客知识的论坛有哪些？ - 思而听 知而行 的回答 - 知乎",
+          "url": "https://www.zhihu.com/question/414695580/answer/1420003042?utm_id=0",
+          "logo": "",
+          "desc": "hack · www.zhihu.com"
+        },
+        {
+          "name": "Shodan Search Engine",
+          "url": "https://www.shodan.io/",
+          "logo": "",
+          "desc": "hack · www.shodan.io"
+        },
+        {
+          "name": "黑客网站大全！都在这了！速看被删就没了_黑客论坛-CSDN博客",
+          "url": "https://blog.csdn.net/libaiup/article/details/134943583",
+          "logo": "",
+          "desc": "hack · blog.csdn.net"
+        },
+        {
+          "name": "目前国内氛围比较好的黑客论坛社区有哪些？ - 图灵网安 的回答 - 知乎",
+          "url": "https://www.zhihu.com/question/20560121/answer/270461325?utm_id=0",
+          "logo": "",
+          "desc": "hack · www.zhihu.com"
+        },
+        {
+          "name": "俄罗斯的黑客论坛有哪些推荐？ - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/31135774?utm_id=0",
+          "logo": "",
+          "desc": "hack · zhuanlan.zhihu.com"
+        },
+        {
+          "name": "[小技巧]绕过家庭宽带80端口被封限制 , 访问网站再也不用加端口号了.-斐讯无线路由器以及其它斐迅网络设备-恩山无线论坛 - 手机版 - Powered by Discuz!",
+          "url": "https://www.right.com.cn/forum/thread-3429885-1-1.html",
+          "logo": "",
+          "desc": "web · www.right.com.cn"
+        },
+        {
+          "name": "root下手机adb借助机器人无人值守下远程控制手机绕过adb授权",
+          "url": "https://zhuanlan.zhihu.com/p/656700610",
+          "logo": "",
+          "desc": "developer · zhuanlan.zhihu.com"
+        },
+        {
+          "name": "ADB Shell - Android ADB Commands Manual",
+          "url": "https://adbshell.com/",
+          "logo": "",
+          "desc": "developer · adbshell.com"
+        }
+      ]
+    },
+    {
+      "id": "tool-util",
+      "title": "Utilities",
+      "path": [
+        "Tools & Resources",
+        "Online Tools",
+        "Utilities"
+      ],
+      "items": [
+        {
+          "name": "使用西里尔字母键盘",
+          "url": "https://www.russiantools.com/zh-cn/type-in-cyrillic-russian",
+          "logo": "",
+          "desc": "www.russiantools.com"
+        },
+        {
+          "name": "browser.lexmount.com/dashboard",
+          "url": "https://browser.lexmount.com/dashboard",
+          "logo": "",
+          "desc": "云浏览器 · browser.lexmount.com"
+        },
+        {
+          "name": "在线接收短信验证码",
+          "url": "https://yunjiema.net/",
+          "logo": "",
+          "desc": "在线工具 · yunjiema.net"
+        },
+        {
+          "name": "iP地址查询",
+          "url": "https://www.ip138.com/",
+          "logo": "",
+          "desc": "在线工具 · www.ip138.com"
+        },
+        {
+          "name": "IPIP.NET",
+          "url": "https://www.ipip.net/",
+          "logo": "",
+          "desc": "在线工具 · www.ipip.net"
+        },
+        {
+          "name": "美国地址生成器",
+          "url": "https://www.meiguodizhi.com/",
+          "logo": "",
+          "desc": "在线工具 · www.meiguodizhi.com"
+        },
+        {
+          "name": "Subscription Converter",
+          "url": "https://sub-web.wcc.best/",
+          "logo": "",
+          "desc": "在线工具 · sub-web.wcc.best"
+        },
+        {
+          "name": "国内国外邮编查询",
+          "url": "https://www.nowmsg.com/index.asp",
+          "logo": "",
+          "desc": "在线工具 · www.nowmsg.com"
+        },
+        {
+          "name": "SoCloud SubConverter",
+          "url": "https://subcsub.com/",
+          "logo": "",
+          "desc": "在线工具 · subcsub.com"
+        },
+        {
+          "name": "在线打字测试（dazi.kukuw.com）",
+          "url": "https://dazi.kukuw.com/",
+          "logo": "",
+          "desc": "在线工具 · dazi.kukuw.com"
+        },
+        {
+          "name": "JS在线运行工具，Javascript 代码在线运行",
+          "url": "https://www.sojson.com/runjs.html",
+          "logo": "",
+          "desc": "在线工具 · www.sojson.com"
+        },
+        {
+          "name": "配色卡_色彩搭配_配色工具_色彩组合",
+          "url": "https://peiseka.com/",
+          "logo": "",
+          "desc": "在线工具 · peiseka.com"
+        },
+        {
+          "name": "Picshack.net — Upload and share your images.",
+          "url": "https://picshack.net/",
+          "logo": "",
+          "desc": "在线工具 · picshack.net"
+        },
+        {
+          "name": "点图拾取坐标-地图开放平台|腾讯位置服务",
+          "url": "https://lbs.qq.com/getPoint/",
+          "logo": "",
+          "desc": "在线工具 · lbs.qq.com"
+        },
+        {
+          "name": "WebRTC Leak Test - BrowserLeaks",
+          "url": "https://browserleaks.com/webrtc",
+          "logo": "",
+          "desc": "在线工具 · browserleaks.com"
+        },
+        {
+          "name": "jQuery插件库-收集最全最新最好的jQuery插件",
+          "url": "https://www.jq22.com/",
+          "logo": "",
+          "desc": "在线工具 · www.jq22.com"
+        },
+        {
+          "name": "Online UUID Generator Tool",
+          "url": "https://www.uuidgenerator.net/version1",
+          "logo": "",
+          "desc": "在线工具 · www.uuidgenerator.net"
+        },
+        {
+          "name": "IP Address Lookup / IPv4 / IPv6 - IP.GS",
+          "url": "https://ip.gs/",
+          "logo": "",
+          "desc": "在线工具 · ip.gs"
+        },
+        {
+          "name": "The trusted source for IP address data, leading IP data provider - IPinfo.io",
+          "url": "https://ipinfo.io/",
+          "logo": "",
+          "desc": "在线工具 · ipinfo.io"
+        },
+        {
+          "name": "Subscription Converter",
+          "url": "https://subconverse.chrisa.workers.dev/",
+          "logo": "",
+          "desc": "在线工具 · subconverse.chrisa.workers.dev"
+        },
+        {
+          "name": "JSON在线 | JSON解析格式化—SO JSON在线工具",
+          "url": "https://www.sojson.com/",
+          "logo": "",
+          "desc": "在线工具 · www.sojson.com"
+        },
+        {
+          "name": "在线文本去重复分隔工具_蛙蛙工具",
+          "url": "https://www.iamwawa.cn/quchong.html",
+          "logo": "",
+          "desc": "在线工具 · www.iamwawa.cn"
+        },
+        {
+          "name": "高精度IP地址查询|查IP|IP地址查询|IP定位|精确定位|百度高精度IP-www.chaipip.com",
+          "url": "https://chaipip.com/index.html",
+          "logo": "",
+          "desc": "在线工具 · chaipip.com"
+        },
+        {
+          "name": "Hexcol.com - Color codes",
+          "url": "https://hexcol.com/",
+          "logo": "",
+          "desc": "在线工具 · hexcol.com"
+        },
+        {
+          "name": "調色盤產生器 | Adobe Color",
+          "url": "https://color.adobe.com/zh/",
+          "logo": "",
+          "desc": "在线工具 · color.adobe.com"
+        },
+        {
+          "name": "2FA工具",
+          "url": "https://2fa.run/",
+          "logo": "",
+          "desc": "在线工具 · 2fa.run"
+        },
+        {
+          "name": "QQ空间关闭申请",
+          "url": "https://imgcache.qq.com/qzone/web/qzone_submit_close.html",
+          "logo": "",
+          "desc": "在线工具 · imgcache.qq.com"
+        },
+        {
+          "name": "小站点评（xzdp.com）互联网创新产品分享与点评网站",
+          "url": "https://www.xzdp.com/",
+          "logo": "",
+          "desc": "在线工具 · www.xzdp.com"
+        },
+        {
+          "name": "Gradient Colors Collection Palette - CoolHue 2.0",
+          "url": "https://webkul.github.io/coolhue/",
+          "logo": "",
+          "desc": "在线工具 · webkul.github.io"
+        },
+        {
+          "name": "UU在线工具 - 便捷实用的工具集合站",
+          "url": "https://uutool.cn/",
+          "logo": "",
+          "desc": "在线工具 · uutool.cn"
+        },
+        {
+          "name": "180款常用渐变色 - bejson在线工具",
+          "url": "https://www.bejson.com/ui/gradient/",
+          "logo": "",
+          "desc": "在线工具 · www.bejson.com"
+        },
+        {
+          "name": "我的工具-程序员编程开发必备",
+          "url": "https://tooltt.com/#tooltt-code",
+          "logo": "",
+          "desc": "在线工具 · tooltt.com"
+        },
+        {
+          "name": "文件传输小工具-草料二维码",
+          "url": "https://2w.ma/",
+          "logo": "",
+          "desc": "在线工具 · 2w.ma"
+        },
+        {
+          "name": "微信文件传输助手网页版",
+          "url": "https://szfilehelper.weixin.qq.com/",
+          "logo": "",
+          "desc": "在线工具 · szfilehelper.weixin.qq.com"
+        },
+        {
+          "name": "sms-activite",
+          "url": "https://sms-activate.org/",
+          "logo": "",
+          "desc": "在线工具 · sms-activate.org"
+        },
+        {
+          "name": "淘宝宝贝类目查询,可以查看任意宝贝所属类目,也可以分析同行竞争店铺的类目分布,销量占比,以及主营类目 - 淘大象卖家工具箱",
+          "url": "https://taodaxiang.com/category",
+          "logo": "",
+          "desc": "在线工具 · taodaxiang.com"
+        },
+        {
+          "name": "文本比较！——查找两个文本文件之间的差异",
+          "url": "https://text-compare.com/zh-hans/",
+          "logo": "",
+          "desc": "在线工具 · text-compare.com"
+        },
+        {
+          "name": "蜻蜓工具 - 好用免费的在线工具站 | 个人技术的分享",
+          "url": "https://33tool.com/",
+          "logo": "",
+          "desc": "在线工具 · 33tool.com"
+        },
+        {
+          "name": "CDN加速图床-路过图床-国内图床-Hello图床 -免费图片生成连接外链工具 - 天美云网络工作室",
+          "url": "https://cdnjson.com/",
+          "logo": "",
+          "desc": "在线工具 · cdnjson.com"
+        },
+        {
+          "name": "Privacy | 个人数据泄漏检测",
+          "url": "https://privacy.aiuys.com/",
+          "logo": "",
+          "desc": "在线工具 · privacy.aiuys.com"
+        },
+        {
+          "name": "Bulk Credit Card Generator Tool Free | CardGenerator.org",
+          "url": "https://cardgenerator.org/bulk-credit-card-generator",
+          "logo": "",
+          "desc": "在线工具 · cardgenerator.org"
+        },
+        {
+          "name": "组件 | Element",
+          "url": "https://element.eleme.io/#/zh-CN/component/color",
+          "logo": "",
+          "desc": "在线工具 · element.eleme.io"
+        },
+        {
+          "name": "ZType – Typing Game - Type to Shoot",
+          "url": "https://zty.pe/",
+          "logo": "",
+          "desc": "在线工具 · zty.pe"
+        },
+        {
+          "name": "炸了么 - 网站测速,HTTP测速,PING检测,TCPPING检测,CDN测速,多地区网站测速,网络拨测工具",
+          "url": "https://zhale.me/",
+          "logo": "",
+          "desc": "在线工具 · zhale.me"
+        },
+        {
+          "name": "在线文本编辑器 - Coding.Tools",
+          "url": "https://coding.tools/cn/text-editor",
+          "logo": "",
+          "desc": "在线工具 · coding.tools"
+        },
+        {
+          "name": "端口扫描 - 站长工具",
+          "url": "https://mtool.chinaz.com/port",
+          "logo": "",
+          "desc": "在线工具 · mtool.chinaz.com"
+        },
+        {
+          "name": "免费微信公众号下载",
+          "url": "https://changfengbox.top/wechat",
+          "logo": "",
+          "desc": "在线工具 · changfengbox.top"
+        },
+        {
+          "name": "亚数信息-SSL/TLS安全评估报告",
+          "url": "https://myssl.com/",
+          "logo": "",
+          "desc": "在线工具 · myssl.com"
+        },
+        {
+          "name": "证书链下载／证书链修复",
+          "url": "https://myssl.com/chain_download.html",
+          "logo": "",
+          "desc": "在线工具 · myssl.com"
+        },
+        {
+          "name": "开发者云实验_云实验KooLabs_在线实验_上云实践_云计算实验_AI实验_华为云官方实验平台-华为云",
+          "url": "https://lab.huaweicloud.com/experiment-detail_3673?utm_source=ICTXY",
+          "logo": "",
+          "desc": "在线工具 · lab.huaweicloud.com"
+        },
+        {
+          "name": "时月东方 · 东方术数",
+          "url": "https://sydf.cc/#/tools",
+          "logo": "",
+          "desc": "在线工具 · sydf.cc"
+        },
+        {
+          "name": "免费MP3转链接工具 - 在线音频托管生成外链",
+          "url": "https://www.image2url.com/zh/mp3-to-link",
+          "logo": "",
+          "desc": "在线工具 · www.image2url.com"
+        },
+        {
+          "name": "我的互传空间 - 轻松传",
+          "url": "https://easychuan.cn/myspace",
+          "logo": "",
+          "desc": "传文件 · easychuan.cn"
+        },
+        {
+          "name": "测速网 - 专业测网速, 网速测试, 宽带提速, 游戏测速, 直播测速, 5G测速, 物联网监测 - SpeedTest.cn",
+          "url": "https://myplugin.speedtest.cn/#/",
+          "logo": "",
+          "desc": "online tool · myplugin.speedtest.cn"
+        },
+        {
+          "name": "地理定位 IP 地址的位置 | 地理定位",
+          "url": "https://www.geolocation.com/zh_cn?ip=118.141.127.15#ipresult",
+          "logo": "",
+          "desc": "online tool · www.geolocation.com"
+        },
+        {
+          "name": "欢迎使用 Colaboratory - Colab",
+          "url": "https://colab.research.google.com/#scrollTo=Wf5KrEb6vrkR",
+          "logo": "",
+          "desc": "online tool · colab.research.google.com"
+        },
+        {
+          "name": "有信云短信-在线短信接收-Receive SMS",
+          "url": "https://www.zusms.com/",
+          "logo": "",
+          "desc": "online tool · www.zusms.com"
+        },
+        {
+          "name": "在线ping_tcp延迟测试_持续ping_禁ping_tcping_在线tcping_端口延迟测试",
+          "url": "https://www.itdog.cn/tcping/",
+          "logo": "",
+          "desc": "online tool · www.itdog.cn"
+        },
+        {
+          "name": "Dashboard – Vercel",
+          "url": "https://vercel.com/dashboard",
+          "logo": "",
+          "desc": "developer · vercel.com"
+        }
+      ]
+    },
+    {
+      "id": "tool-doc",
+      "title": "Docs & Converters",
+      "path": [
+        "Tools & Resources",
+        "Online Tools",
+        "Docs & Converters"
+      ],
+      "items": [
+        {
+          "name": "在线高精度手写文字识别 - 在线超级转换工具",
+          "url": "https://ocr.wdku.net/index_handwriting",
+          "logo": "",
+          "desc": "ocr.wdku.net"
+        },
+        {
+          "name": "字幕组高效施工workflow——剪映+VSCode+Python+Obisidian实现字幕识别+听辨+校正 - 少数派",
+          "url": "https://sspai.com/post/90691",
+          "logo": "",
+          "desc": "IT · sspai.com"
+        },
+        {
+          "name": "Build optimized websites quickly, focus on your content | Docusaurus",
+          "url": "https://docusaurus.io/zh-CN/",
+          "logo": "",
+          "desc": "文档工具 · docusaurus.io"
+        },
+        {
+          "name": "Xterminal - 更好用的开发工具，但不止于(SSH/控制台/More)",
+          "url": "https://www.terminal.icu/",
+          "logo": "",
+          "desc": "文档工具 · www.terminal.icu"
+        },
+        {
+          "name": "NotionChina",
+          "url": "https://notionchina.co/",
+          "logo": "",
+          "desc": "notion · notionchina.co"
+        },
+        {
+          "name": "获取手机逻辑像素和px、pt、em转换公式-程序思维",
+          "url": "http://www.lucklnk.com/godaddy/details/aid/687756614#",
+          "logo": "",
+          "desc": "developer · www.lucklnk.com"
+        }
+      ]
+    },
+    {
+      "id": "tool-mail",
+      "title": "Email & Domains",
+      "path": [
+        "Tools & Resources",
+        "Online Tools",
+        "Email & Domains"
+      ],
+      "items": [
+        {
+          "name": "宝塔118Linux面板",
+          "url": "https://118.25.122.156:14866/home",
+          "logo": "",
+          "desc": "118.25.122.156:14866"
+        },
+        {
+          "name": "宝塔Linux面板",
+          "url": "https://100.110.51.14:37996/",
+          "logo": "",
+          "desc": "100.110.51.14:37996"
+        },
+        {
+          "name": "temp.tf — free temporary email, disposable inbox & temp mail service",
+          "url": "https://temp.tf/",
+          "logo": "",
+          "desc": "temp.tf"
+        },
+        {
+          "name": "邮箱管理",
+          "url": "https://mail.az0.cn/",
+          "logo": "",
+          "desc": "mail.az0.cn"
+        },
+        {
+          "name": "宝塔Linux面板",
+          "url": "http://115.190.143.172:8888/home",
+          "logo": "",
+          "desc": "115.190.143.172:8888"
+        },
+        {
+          "name": "腾讯云宝塔Linux面板",
+          "url": "https://175.178.90.229:27336/home?license=True",
+          "logo": "",
+          "desc": "175.178.90.229:27336"
+        },
+        {
+          "name": "Temp Mail - Free Edu / .COM Temporary Mails",
+          "url": "https://etempmail.com/",
+          "logo": "",
+          "desc": "etempmail.com"
+        },
+        {
+          "name": "宝塔Linux面板",
+          "url": "https://118.25.122.156:14866/",
+          "logo": "",
+          "desc": "118.25.122.156:14866"
+        },
+        {
+          "name": "MailToYou - Temporary EDU Email | Free Disposable Email | MailToYou",
+          "url": "https://m2u.io/en",
+          "logo": "",
+          "desc": "m2u.io"
+        },
+        {
+          "name": "转发邮件 - Temp Mail",
+          "url": "https://temp-mail.io/zh",
+          "logo": "",
+          "desc": "temp-mail.io"
+        },
+        {
+          "name": "宝塔Linux面板",
+          "url": "https://net.hackpro.tech:1234/home",
+          "logo": "",
+          "desc": "net.hackpro.tech:1234"
+        },
+        {
+          "name": "首页 | EDU专卖店",
+          "url": "https://www.edu-mail.net/",
+          "logo": "",
+          "desc": "www.edu-mail.net"
+        },
+        {
+          "name": "寶塔 Linux 面版 11.2.0 開心版 - 2025年10月29日 - 宝塔讨论专区 - 异次元 - 手机版 - Powered by Discuz!",
+          "url": "https://bt.sb/bbs/forum.php?mod=viewthread&tid=25968&extra=page%3D1&mobile=2",
+          "logo": "",
+          "desc": "bt.sb"
+        },
+        {
+          "name": "宝塔Linux面板",
+          "url": "http://103.121.93.65:8888/home",
+          "logo": "",
+          "desc": "103.121.93.65:8888"
+        },
+        {
+          "name": "收件箱 (103) - 8611qq@gmail.com - Gmail",
+          "url": "https://mail.google.com/mail/u/0/#inbox",
+          "logo": "",
+          "desc": "email · mail.google.com"
+        },
+        {
+          "name": "Outlook",
+          "url": "https://outlook.live.com/mail/0/",
+          "logo": "",
+          "desc": "email · outlook.live.com"
+        },
+        {
+          "name": "Cloudflare IP Batch Test Tool",
+          "url": "http://ip.flares.cloud/",
+          "logo": "",
+          "desc": "在线工具 · ip.flares.cloud"
+        },
+        {
+          "name": "域名管理-内容分发网络 - 控制台",
+          "url": "https://console.cloud.tencent.com/cdn/domains",
+          "logo": "",
+          "desc": "console.cloud.tencent.com"
+        },
+        {
+          "name": "DNS | 记录 | hackpro.tech | 8611qq@gmail.com's Account | Cloudflare",
+          "url": "https://dash.cloudflare.com/2dca481b0f4f516cc65c12b5c17f0e23/hackpro.tech/dns/records",
+          "logo": "",
+          "desc": "dash.cloudflare.com"
+        },
+        {
+          "name": "Email完美邮箱",
+          "url": "https://mail.email.cn/mail/#/home",
+          "logo": "",
+          "desc": "mail.email.cn"
+        }
+      ]
+    },
+    {
+      "id": "tool-nav",
+      "title": "Search & Nav",
+      "path": [
+        "Tools & Resources",
+        "Online Tools",
+        "Search & Nav"
+      ],
+      "items": [
+        {
+          "name": "FUUN.FUN - 奇趣网站收藏家",
+          "url": "https://fuun.fun/",
+          "logo": "",
+          "desc": "fuun.fun"
+        },
+        {
+          "name": "阿川工具库 - 全能资源导航",
+          "url": "https://www.aiachuan.com/",
+          "logo": "",
+          "desc": "www.aiachuan.com"
+        },
+        {
+          "name": "WebStack.cc - 设计师网址导航",
+          "url": "https://webstack.cc/cn/index.html",
+          "logo": "",
+          "desc": "博客 · webstack.cc"
+        },
+        {
+          "name": "聚神铺导航-精选全网超好用的资源网站",
+          "url": "https://www.jspoo.com/",
+          "logo": "",
+          "desc": "www.jspoo.com"
+        },
+        {
+          "name": "程序员导航",
+          "url": "http://cxysite.com/",
+          "logo": "",
+          "desc": "IT · cxysite.com"
+        },
+        {
+          "name": "程序员导航网 | 码农必备工具网址大全",
+          "url": "https://hao.panziye.com/",
+          "logo": "",
+          "desc": "IT · hao.panziye.com"
+        },
+        {
+          "name": "个人技术分享-程序员导航cxy521",
+          "url": "http://www.cxy521.com/",
+          "logo": "",
+          "desc": "IT · www.cxy521.com"
+        },
+        {
+          "name": "主页 - 编程导航",
+          "url": "https://www.code-nav.cn/",
+          "logo": "",
+          "desc": "IT · www.code-nav.cn"
+        },
+        {
+          "name": "极客导航",
+          "url": "https://www.jikedaohang.com/",
+          "logo": "",
+          "desc": "IT · www.jikedaohang.com"
+        },
+        {
+          "name": "图欧学习资源导航 - 终身学习者的导航站",
+          "url": "https://tuostudy.upnb.top/",
+          "logo": "",
+          "desc": "IT · tuostudy.upnb.top"
+        },
+        {
+          "name": "爱达杂货铺 | 收集那些有用的东西|爱达导航",
+          "url": "https://adzhp.xyz/",
+          "logo": "",
+          "desc": "IT · adzhp.xyz"
+        },
+        {
+          "name": "搜小二导航 -职业导航,办公导航,AI导航,资源搜索学习创业者导航",
+          "url": "https://www.soux2.com/",
+          "logo": "",
+          "desc": "IT · www.soux2.com"
+        },
+        {
+          "name": "程序员宝盒-专属程序员的一站式导航",
+          "url": "https://www.baoboxs.com/#/",
+          "logo": "",
+          "desc": "IT · www.baoboxs.com"
+        },
+        {
+          "name": "程序员网址导航 | 程序员必备实用网址导航",
+          "url": "https://nav.vpssw.com/",
+          "logo": "",
+          "desc": "IT · nav.vpssw.com"
+        },
+        {
+          "name": "青学人导航 | 青年学生工作者的导航",
+          "url": "https://qxrdh.cn/",
+          "logo": "",
+          "desc": "IT · qxrdh.cn"
+        },
+        {
+          "name": "Python学习导航 --人生苦短，我用Python",
+          "url": "https://www.python1989.com/",
+          "logo": "",
+          "desc": "IT · www.python1989.com"
+        },
+        {
+          "name": "MJJ发卡导航 | mjjfaka.net | 最全的互联网虚拟物品集合地",
+          "url": "https://mjjfaka.net/",
+          "logo": "",
+          "desc": "IT · mjjfaka.net"
+        },
+        {
+          "name": "AiBard123| ai工具网址导航,ai最新产品",
+          "url": "https://aibard123.com/",
+          "logo": "",
+          "desc": "IT · aibard123.com"
+        },
+        {
+          "name": "AIHub | AI导航 - 全球最新优质AI工具发现和学习平台",
+          "url": "https://www.aihub.cn/",
+          "logo": "",
+          "desc": "IT · www.aihub.cn"
+        },
+        {
+          "name": "百度",
+          "url": "https://www.baidu.com/",
+          "logo": "",
+          "desc": "搜索引擎 · www.baidu.com"
+        },
+        {
+          "name": "必应",
+          "url": "https://www.bing.com/",
+          "logo": "",
+          "desc": "搜索引擎 · www.bing.com"
+        },
+        {
+          "name": "Google 学术搜索",
+          "url": "https://scholar.google.com/",
+          "logo": "",
+          "desc": "搜索引擎 · scholar.google.com"
+        },
+        {
+          "name": "秘塔AI搜索",
+          "url": "https://metaso.cn/",
+          "logo": "",
+          "desc": "搜索引擎 · metaso.cn"
+        },
+        {
+          "name": "维基百科",
+          "url": "https://zh.wikipedia.org/wiki/Wikipedia:%E9%A6%96%E9%A1%B5",
+          "logo": "",
+          "desc": "搜索引擎 · zh.wikipedia.org"
+        },
+        {
+          "name": "开发者搜索-Beta-让技术搜索更简单高效",
+          "url": "https://kaifa.baidu.com/",
+          "logo": "",
+          "desc": "搜索引擎 · kaifa.baidu.com"
+        },
+        {
+          "name": "设计导航 - 精选最好的设计网站大全",
+          "url": "https://hao.shejidaren.com/",
+          "logo": "",
+          "desc": "在线工具 · hao.shejidaren.com"
+        },
+        {
+          "name": "局域网小助手",
+          "url": "http://127.0.0.1:8787/",
+          "logo": "",
+          "desc": "书签栏 · 127.0.0.1:8787"
+        },
+        {
+          "name": "奶酪清单（2024-11-01） - 奔跑中的奶酪",
+          "url": "https://www.runningcheese.com/aaa",
+          "logo": "",
+          "desc": "navigate · www.runningcheese.com"
+        },
+        {
+          "name": "飞行社",
+          "url": "https://www.feishu.cn/community/mobile",
+          "logo": "",
+          "desc": "navigate · www.feishu.cn"
+        },
+        {
+          "name": "神秘的热心网友 - 收集免费实用有趣的东西，做最好的资源导航",
+          "url": "https://imyshare.com/",
+          "logo": "",
+          "desc": "navigate · imyshare.com"
+        },
+        {
+          "name": "我的学习信息记录 | 库房369--互联网资源库房",
+          "url": "https://kf369.cn/",
+          "logo": "",
+          "desc": "navigate · kf369.cn"
+        },
+        {
+          "name": "喜欢书签 - 找网站更简单",
+          "url": "https://www.likebookmark.com/",
+          "logo": "",
+          "desc": "navigate · www.likebookmark.com"
+        },
+        {
+          "name": "站长工具 - 站长之家",
+          "url": "https://mtool.chinaz.com/",
+          "logo": "",
+          "desc": "navigate · mtool.chinaz.com"
+        },
+        {
+          "name": "MFSC123.COM - 找免费商用素材从这里开始",
+          "url": "https://www.mfsc123.com/",
+          "logo": "",
+          "desc": "navigate · www.mfsc123.com"
+        },
+        {
+          "name": "Tbox导航 | 只收录优质在线工具的导航网站",
+          "url": "https://www.tboxn.com/",
+          "logo": "",
+          "desc": "navigate · www.tboxn.com"
+        },
+        {
+          "name": "学吧导航 | 四十万学习爱好者都在用的学霸导航网站",
+          "url": "https://www.xue8nav.com/",
+          "logo": "",
+          "desc": "navigate · www.xue8nav.com"
+        },
+        {
+          "name": "终极导航-优质网站网址导航大全",
+          "url": "https://www.zjnav.com/",
+          "logo": "",
+          "desc": "navigate · www.zjnav.com"
+        },
+        {
+          "name": "开发者导航 - 陌上花开，可缓缓归矣。",
+          "url": "https://codernav.com/",
+          "logo": "",
+          "desc": "navigate · codernav.com"
+        }
+      ]
+    },
+    {
+      "id": "tool-drive",
+      "title": "Drive & Software",
+      "path": [
+        "Tools & Resources",
+        "Downloads & Shop",
+        "Drive & Software"
+      ],
+      "items": [
+        {
+          "name": "Latest 资源荟萃/网盘资源 topics - LINUX DO",
+          "url": "https://linux.do/c/resource/cloud-asset/94",
+          "logo": "",
+          "desc": "linuxdo · linux.do"
+        },
+        {
+          "name": "吾名软件库 - 专注收集免费资源，分享优质绿色软件资源网！",
+          "url": "https://www.5mku.com/",
+          "logo": "",
+          "desc": "www.5mku.com"
+        },
+        {
+          "name": "Gimhoy网盘 | pan.Gimhoy.com",
+          "url": "https://pan.gimhoy.com/manage",
+          "logo": "",
+          "desc": "IT · pan.gimhoy.com"
+        },
+        {
+          "name": "阿里和夸克｜网盘资源仓",
+          "url": "https://docs.qq.com/doc/DSGlXU1h6V05ITVhF",
+          "logo": "",
+          "desc": "drive · docs.qq.com"
+        },
+        {
+          "name": "网盘搜索-百度云搜索引擎-盘58",
+          "url": "http://www.pan58.com/",
+          "logo": "",
+          "desc": "drive · www.pan58.com"
+        },
+        {
+          "name": "学子备战墙 – 初高中学习资源交流平台",
+          "url": "https://www.xzbzq.com/",
+          "logo": "",
+          "desc": "drive · www.xzbzq.com"
+        },
+        {
+          "name": "主页 | 神族九帝alist",
+          "url": "https://alist.shenzjd.com/",
+          "logo": "",
+          "desc": "drive · alist.shenzjd.com"
+        },
+        {
+          "name": "秋叶资源网-更新内容最快最全的软件下载基地~",
+          "url": "https://www.qybhl.com/",
+          "logo": "",
+          "desc": "www.qybhl.com"
+        }
+      ]
+    },
+    {
+      "id": "tool-apk",
+      "title": "Android & APK",
+      "path": [
+        "Tools & Resources",
+        "Downloads & Shop",
+        "Android & APK"
+      ],
+      "items": [
+        {
+          "name": "AN1 - Premium Mods for Android Lovers",
+          "url": "https://an1.ca/",
+          "logo": "",
+          "desc": "an1.ca"
+        },
+        {
+          "name": "APKTodo - Download Free MOD APK Games & Apps For Android",
+          "url": "https://apktodo.io/",
+          "logo": "",
+          "desc": "apktodo.io"
+        },
+        {
+          "name": "TekMods – Download grátis de APK Mod Jogos e APP Android 2025",
+          "url": "https://tekmods.com/",
+          "logo": "",
+          "desc": "apk · tekmods.com"
+        },
+        {
+          "name": "MODYOLO - Free MOD APK Game & Premium APP for Android",
+          "url": "https://modyolo.com/",
+          "logo": "",
+          "desc": "apk · modyolo.com"
+        },
+        {
+          "name": "GETMODSAPK.COM - Modded APKs & Premium Android Apps",
+          "url": "https://getmodsapk.com/",
+          "logo": "",
+          "desc": "apk · getmodsapk.com"
+        },
+        {
+          "name": "#1 The Best Downloader for MOD APK files - APKdone",
+          "url": "https://apkdone.com/",
+          "logo": "",
+          "desc": "apk · apkdone.com"
+        },
+        {
+          "name": "Download Snapseed APK for Android - Free - latest version",
+          "url": "https://snapseed.en.softonic.com/android/download",
+          "logo": "",
+          "desc": "apk · snapseed.en.softonic.com"
+        },
+        {
+          "name": "APKMODGET - LATEST APPS AND GAMES FREE FOR ANDROID",
+          "url": "https://apkmodget.com/",
+          "logo": "",
+          "desc": "apk · apkmodget.com"
+        },
+        {
+          "name": "Download MOD APK Apps for Android - Free, Safe, and Fast",
+          "url": "https://apktodo.io/apps/",
+          "logo": "",
+          "desc": "apk · apktodo.io"
+        },
+        {
+          "name": "LITEAPKS - #1 MOD APK for Android",
+          "url": "https://liteapks.com/",
+          "logo": "",
+          "desc": "apk · liteapks.com"
+        },
+        {
+          "name": "MOD Premium APK Apps for Android · Latest Update",
+          "url": "https://apkdone.com/app/",
+          "logo": "",
+          "desc": "apk · apkdone.com"
+        },
+        {
+          "name": "MODDED-1.COM - Best MOD APK App Store!",
+          "url": "https://modded-1.com/",
+          "logo": "",
+          "desc": "apk · modded-1.com"
+        },
+        {
+          "name": "MODCOMBO - Download Mod APK Games & Apps Premium for Android",
+          "url": "https://modcombo.com/",
+          "logo": "",
+          "desc": "apk · modcombo.com"
+        },
+        {
+          "name": "⚡ APKCombo - #1 APK Downloader",
+          "url": "https://apkcombo.com/zh/",
+          "logo": "",
+          "desc": "apk · apkcombo.com"
+        },
+        {
+          "name": "423Down",
+          "url": "https://www.423down.com/",
+          "logo": "",
+          "desc": "apk · www.423down.com"
+        },
+        {
+          "name": "枫音应用 - 专注分享免费、绿色、无毒无广的实用软件！",
+          "url": "https://www.fy6b.com/",
+          "logo": "",
+          "desc": "apk · www.fy6b.com"
+        },
+        {
+          "name": "克隆窝 | 助互联网玩家寻找每一条道路",
+          "url": "https://www.uy5.net/",
+          "logo": "",
+          "desc": "apk · www.uy5.net"
+        },
+        {
+          "name": "蓝点网 - 给你感兴趣的内容",
+          "url": "https://www.landiannews.com/",
+          "logo": "",
+          "desc": "apk · www.landiannews.com"
+        },
+        {
+          "name": "蓝鲨应用库 - 让您在互联网的海洋里自由的遨游！属于您的蓝鲨软件空间！",
+          "url": "https://www.lsapk.com/",
+          "logo": "",
+          "desc": "apk · www.lsapk.com"
+        },
+        {
+          "name": "梨子乐分享-专注提供你所需要的软件",
+          "url": "https://lzlfx.com/",
+          "logo": "",
+          "desc": "apk · lzlfx.com"
+        },
+        {
+          "name": "绿软小站 - 分享绿色软件、免费软件、最新资讯！",
+          "url": "https://www.gndown.com/",
+          "logo": "",
+          "desc": "apk · www.gndown.com"
+        },
+        {
+          "name": "芊芊精典 | 优质互联网资源分享与交流！",
+          "url": "https://myqqjd.com/",
+          "logo": "",
+          "desc": "apk · myqqjd.com"
+        },
+        {
+          "name": "小兵下载站 – 专注精品软件和良心系统十七年",
+          "url": "https://www.7xiazai.com/",
+          "logo": "",
+          "desc": "apk · www.7xiazai.com"
+        },
+        {
+          "name": "在APKPure使用免费在线APK下载器下载APK到安卓",
+          "url": "https://m.apkpure.com/cn/",
+          "logo": "",
+          "desc": "apk · m.apkpure.com"
+        },
+        {
+          "name": "ahhhhfs - A姐分享",
+          "url": "https://www.ahhhhfs.com/",
+          "logo": "",
+          "desc": "apk · www.ahhhhfs.com"
+        },
+        {
+          "name": "APKMirror - Free APK Downloads - Free and safe Android APK downloads",
+          "url": "https://www.apkmirror.com/",
+          "logo": "",
+          "desc": "apk · www.apkmirror.com"
+        },
+        {
+          "name": "APKMODY - Download MOD APK Games & Premium Apps for Android",
+          "url": "https://apkmody.io/",
+          "logo": "",
+          "desc": "apk · apkmody.io"
+        },
+        {
+          "name": "Crystal Dew World [en] -",
+          "url": "https://crystalmark.info/en/",
+          "logo": "",
+          "desc": "apk · crystalmark.info"
+        },
+        {
+          "name": "MOD APK Games, Apps Free for Android - GameDVA",
+          "url": "https://gamedva.com/",
+          "logo": "",
+          "desc": "apk · gamedva.com"
+        },
+        {
+          "name": "MODXDA - MOD APK & Premium Apps/Games Download for Android",
+          "url": "https://modxda.com/",
+          "logo": "",
+          "desc": "apk · modxda.com"
+        }
+      ]
+    },
+    {
+      "id": "tool-card",
+      "title": "Cards & Deals",
+      "path": [
+        "Tools & Resources",
+        "Downloads & Shop",
+        "Cards & Deals"
+      ],
+      "items": [
+        {
+          "name": "麦当劳AI源头直供 对接马 MDLCARD - 16688",
+          "url": "https://www.16688.com.cn/shop/MDLCARD",
+          "logo": "",
+          "desc": "www.16688.com.cn"
+        },
+        {
+          "name": "工作台 - 16688",
+          "url": "https://www.16688.com.cn/merchant#/home",
+          "logo": "",
+          "desc": "www.16688.com.cn"
+        },
+        {
+          "name": "首页 | 杂货小店",
+          "url": "https://xxxyan.cc/",
+          "logo": "",
+          "desc": "发卡网 · xxxyan.cc"
+        },
+        {
+          "name": "MisaCard",
+          "url": "https://shop.misacard.com/?cid=-10",
+          "logo": "",
+          "desc": "shop.misacard.com"
+        },
+        {
+          "name": "shop.51lizi.com",
+          "url": "https://shop.51lizi.com/",
+          "logo": "",
+          "desc": "shop.51lizi.com"
+        }
+      ]
+    },
+    {
+      "id": "design-ui",
+      "title": "UI & UX Design",
+      "path": [
+        "Design & Media",
+        "Design & Assets",
+        "UI & UX Design"
+      ],
+      "items": [
+        {
+          "name": "Pixso官网 - 新一代UI设计工具，替代Sketch，Figma，支持在线实时协作",
+          "url": "https://pixso.cn/",
+          "logo": "",
+          "desc": "pixso.cn"
+        },
+        {
+          "name": "Kigen - Figma Design System Generator",
+          "url": "https://kigen.design/",
+          "logo": "",
+          "desc": "kigen.design"
+        },
+        {
+          "name": "设计达人 | 爱设计，爱分享。",
+          "url": "https://www.shejidaren.com/",
+          "logo": "",
+          "desc": "UI · www.shejidaren.com"
+        },
+        {
+          "name": "你想要的Figma汉化教程，简易版来了！",
+          "url": "https://pixso.cn/designskills/figma-chinese-course/",
+          "logo": "",
+          "desc": "UI · pixso.cn"
+        },
+        {
+          "name": "Figma 学习路径 - 基础介绍,中文教程 - Figma 中文社区",
+          "url": "https://www.figma.cool/learning-paths",
+          "logo": "",
+          "desc": "UI · www.figma.cool"
+        },
+        {
+          "name": "安装 - Naive UI",
+          "url": "https://www.naiveui.com/zh-CN/os-theme/docs/installation",
+          "logo": "",
+          "desc": "UI · www.naiveui.com"
+        },
+        {
+          "name": "Eagle 資源社群 - 免費設計資源、靈感下載",
+          "url": "https://community-tw.eagle.cool/",
+          "logo": "",
+          "desc": "UI · community-tw.eagle.cool"
+        }
+      ]
+    },
+    {
+      "id": "design-asset",
+      "title": "Wallpapers & Icons",
+      "path": [
+        "Design & Media",
+        "Design & Assets",
+        "Wallpapers & Icons"
+      ],
+      "items": [
+        {
+          "name": "iconfont-阿里巴巴矢量图标库",
+          "url": "https://www.iconfont.cn/",
+          "logo": "",
+          "desc": "UI · www.iconfont.cn"
+        },
+        {
+          "name": "新图网-免费png图片背景素材ppt模板-新图网官网",
+          "url": "https://ixintu.com/",
+          "logo": "",
+          "desc": "UI · ixintu.com"
+        },
+        {
+          "name": "标记狮社区—UI设计免费素材资源UI教程分享平台",
+          "url": "https://ui.marklion.cn/",
+          "logo": "",
+          "desc": "UI · ui.marklion.cn"
+        },
+        {
+          "name": "Beautiful Free Images & Pictures | Unsplash",
+          "url": "https://unsplash.com/",
+          "logo": "",
+          "desc": "素材 · unsplash.com"
+        },
+        {
+          "name": "OurSketch-提供Sketch软件素材|插件|教程的Sketch中文网",
+          "url": "https://oursketch.com/",
+          "logo": "",
+          "desc": "UI · oursketch.com"
+        },
+        {
+          "name": "ps教程自学网 - photoshop教程、ps教程、ps图文教程、photoshop、ps",
+          "url": "https://www.16xx8.com/",
+          "logo": "",
+          "desc": "ps · www.16xx8.com"
+        },
+        {
+          "name": "Heroicons",
+          "url": "https://heroicons.com/solid",
+          "logo": "",
+          "desc": "IT · heroicons.com"
+        },
+        {
+          "name": "Phosphor Icons",
+          "url": "https://phosphoricons.com/?size=40",
+          "logo": "",
+          "desc": "IT · phosphoricons.com"
+        },
+        {
+          "name": "免费矢量图标——下载1,474,700个图标（SVG、PNG）",
+          "url": "https://igoutu.cn/icons",
+          "logo": "",
+          "desc": "icon · igoutu.cn"
+        },
+        {
+          "name": "ps photoshop editor - photoshop image editor",
+          "url": "https://ps.ittools.cc/editor/",
+          "logo": "",
+          "desc": "在线工具 · ps.ittools.cc"
+        },
+        {
+          "name": "免费的桌面壁纸，图片和高清背景图片| Wallspic",
+          "url": "https://wallspic.com/cn",
+          "logo": "",
+          "desc": "壁纸 · wallspic.com"
+        },
+        {
+          "name": "120+ 4K 秋季 壁纸 | 背景",
+          "url": "https://wall.alphacoders.com/by_sub_category.php?id=168620&name=%E7%A7%8B%E5%AD%A3+%E5%A3%81%E7%BA%B8&filter=4K+Ultra+HD&lang=Chinese",
+          "logo": "",
+          "desc": "壁纸 · wall.alphacoders.com"
+        },
+        {
+          "name": "免费正版高清图片素材库 超过4.1百万张优质图片和视频素材可供免费使用和下载 - Pixabay - Pixabay",
+          "url": "https://pixabay.com/zh/",
+          "logo": "",
+          "desc": "壁纸 · pixabay.com"
+        },
+        {
+          "name": "iconfont-阿里巴巴矢量图标库",
+          "url": "https://www.iconfont.cn/?spm=a313x.home_index.i3.d4d0a486a.58a33a8151Cg3w",
+          "logo": "",
+          "desc": "UI · www.iconfont.cn"
+        },
+        {
+          "name": "FLATICON-免费矢量图标_笔点网址导航",
+          "url": "https://www.bidianer.com/site/85556",
+          "logo": "",
+          "desc": "UI · www.bidianer.com"
+        },
+        {
+          "name": "独家揭秘！教你从Flaticon和Iconfinder批量下载免费图标！",
+          "url": "https://zhuanlan.zhihu.com/p/380722327",
+          "logo": "",
+          "desc": "UI · zhuanlan.zhihu.com"
+        },
+        {
+          "name": "网站推荐|7个高质量Icon图标资源网站 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/434666282?utm_id=0",
+          "logo": "",
+          "desc": "UI · zhuanlan.zhihu.com"
+        },
+        {
+          "name": "Photoshop|文字教程|大师之路 Unify tutorial Text",
+          "url": "http://99ut.blueidea.com/text/photoshop/basic/index.html",
+          "logo": "",
+          "desc": "developer · 99ut.blueidea.com"
+        }
+      ]
+    },
+    {
+      "id": "media-self",
+      "title": "Social & Short Video",
+      "path": [
+        "Design & Media",
+        "Video & Media",
+        "Social & Short Video"
+      ],
+      "items": [
+        {
+          "name": "Tiktok视频无水印下载器 - TikWM",
+          "url": "https://www.tikwm.com/zh-Hans/",
+          "logo": "",
+          "desc": "www.tikwm.com"
+        },
+        {
+          "name": "黑马自媒体导航 | 短视频自媒体运营素材网址导航网",
+          "url": "https://hmwww.cn/",
+          "logo": "",
+          "desc": "hmwww.cn"
+        },
+        {
+          "name": "HackerTube",
+          "url": "https://hackertube.org/",
+          "logo": "",
+          "desc": "hackertube.org"
+        },
+        {
+          "name": "GitHub - guohuiyuan/go-music-dl: 一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1074285005 · GitHub",
+          "url": "https://github.com/guohuiyuan/go-music-dl",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "LazyCover 懒人封面 - 程序员/自媒体必备的极简封面生成器 | LazySo",
+          "url": "https://cover.lazyso.com/",
+          "logo": "",
+          "desc": "cover.lazyso.com"
+        },
+        {
+          "name": "主页 - 飞书云文档",
+          "url": "https://p0iggtw6fc.feishu.cn/drive/home/",
+          "logo": "",
+          "desc": "自媒体 · p0iggtw6fc.feishu.cn"
+        },
+        {
+          "name": "notion",
+          "url": "https://www.notion.so/",
+          "logo": "",
+          "desc": "自媒体 · www.notion.so"
+        },
+        {
+          "name": "知识星球 | 深度连接铁杆粉丝，运营高品质社群，知识变现的工具",
+          "url": "https://wx.zsxq.com/dweb2/index/group/15552545485212",
+          "logo": "",
+          "desc": "自媒体 · wx.zsxq.com"
+        },
+        {
+          "name": "Markdown | 让排版变 Nice",
+          "url": "https://editor.mdnice.com/",
+          "logo": "",
+          "desc": "自媒体 · editor.mdnice.com"
+        },
+        {
+          "name": "公众号",
+          "url": "https://mp.weixin.qq.com/cgi-bin/appmsg?t=media/appmsg_edit_v2&action=edit&isNew=1&type=77&createType=0&token=575179891&lang=zh_CN×tamp=1724949008297",
+          "logo": "",
+          "desc": "自媒体 · mp.weixin.qq.com"
+        },
+        {
+          "name": "主页 - 飞书云文档",
+          "url": "https://larkcommunity.feishu.cn/drive/home/",
+          "logo": "",
+          "desc": "自媒体 · larkcommunity.feishu.cn"
+        },
+        {
+          "name": "新榜——新媒体，找新榜",
+          "url": "https://newrank.cn/",
+          "logo": "",
+          "desc": "自媒体 · newrank.cn"
+        },
+        {
+          "name": "次幂数据 - 公众号数据分析平台",
+          "url": "https://www.cimidata.com/",
+          "logo": "",
+          "desc": "自媒体 · www.cimidata.com"
+        },
+        {
+          "name": "Rico MD - 公众号 Markdown 编辑器",
+          "url": "https://wx.hackpro.tech/",
+          "logo": "",
+          "desc": "自媒体 · wx.hackpro.tech"
+        },
+        {
+          "name": "易店（鱼店助手) - 商品管理",
+          "url": "https://ed.weeeg.com/ekadmin/product/product_list",
+          "logo": "",
+          "desc": "自媒体 · ed.weeeg.com"
+        },
+        {
+          "name": "oil-oil/oil-subtitle: 本地视频中文字幕转录、校对、章节进度与烧录工作流",
+          "url": "https://github.com/oil-oil/oil-subtitle",
+          "logo": "",
+          "desc": "自媒体 · github.com"
+        },
+        {
+          "name": "编程导航 - 程序员一站式编程学习交流社区 | 零基础编程学习路线+企业级项目实战+学习交流",
+          "url": "https://www.codefather.cn/",
+          "logo": "",
+          "desc": "自媒体 · www.codefather.cn"
+        },
+        {
+          "name": "智子X",
+          "url": "https://zhizix.com/",
+          "logo": "",
+          "desc": "自媒体 · zhizix.com"
+        },
+        {
+          "name": "封面生成器 · Cover Maker",
+          "url": "https://eternityspring.github.io/article-tools/cover.html",
+          "logo": "",
+          "desc": "自媒体 · eternityspring.github.io"
+        },
+        {
+          "name": "微信公众平台",
+          "url": "https://mp.weixin.qq.com/debug/cgi-bin/sandboxinfo?action=showinfo&t=sandbox/index",
+          "logo": "",
+          "desc": "自媒体 · mp.weixin.qq.com"
+        },
+        {
+          "name": "视频号详情(包含评论与下载链接) - 个微",
+          "url": "https://www.apifox.cn/apidoc/shared/71b9855b-693c-48fc-858b-cde2c5afe5a8/api-34744242",
+          "logo": "",
+          "desc": "IT · www.apifox.cn"
+        },
+        {
+          "name": "缙哥哥-分享缙哥哥的中医药心得、武术笔记、趣闻杂谈、软件分享、无损音乐、视频短片、技术教程、摄影图片、旅游攻略、购物优惠。",
+          "url": "https://www.dujin.org/",
+          "logo": "",
+          "desc": "博客 · www.dujin.org"
+        },
+        {
+          "name": "万能视频图片解析下载 - SnapAny",
+          "url": "https://snapany.com/zh",
+          "logo": "",
+          "desc": "在线工具 · snapany.com"
+        },
+        {
+          "name": "x.com",
+          "url": "https://x.com/",
+          "logo": "",
+          "desc": "媒体 · x.com"
+        },
+        {
+          "name": "Reddit - Heart of the internet",
+          "url": "https://www.reddit.com/",
+          "logo": "",
+          "desc": "媒体 · www.reddit.com"
+        },
+        {
+          "name": "NodeSeek",
+          "url": "https://www.nodeseek.com/",
+          "logo": "",
+          "desc": "媒体 · www.nodeseek.com"
+        },
+        {
+          "name": "News Reader",
+          "url": "https://read.123455.xyz/",
+          "logo": "",
+          "desc": "媒体 · read.123455.xyz"
+        },
+        {
+          "name": "小众软件官方论坛 - 小众软件",
+          "url": "https://meta.appinn.net/",
+          "logo": "",
+          "desc": "媒体 · meta.appinn.net"
+        },
+        {
+          "name": "FreeMdict Forum - 自由 无门槛 免费",
+          "url": "https://forum.freemdict.com/",
+          "logo": "",
+          "desc": "媒体 · forum.freemdict.com"
+        },
+        {
+          "name": "iSharkFly - 飞鲨",
+          "url": "https://www.isharkfly.com/",
+          "logo": "",
+          "desc": "媒体 · www.isharkfly.com"
+        },
+        {
+          "name": "Discourse Discover",
+          "url": "https://discover.discourse.com/",
+          "logo": "",
+          "desc": "媒体 · discover.discourse.com"
+        },
+        {
+          "name": "今日热榜",
+          "url": "https://tophub.today/c/tech",
+          "logo": "",
+          "desc": "媒体 · tophub.today"
+        },
+        {
+          "name": "AI今日热榜",
+          "url": "https://aihot.today/",
+          "logo": "",
+          "desc": "媒体 · aihot.today"
+        },
+        {
+          "name": "🔥 推特起爆帖热帖分析 | SoPilot",
+          "url": "https://sopilot.net/zh/hot-tweets",
+          "logo": "",
+          "desc": "媒体 · sopilot.net"
+        },
+        {
+          "name": "Buzzing - 用中文浏览国外社交媒体里的热门讨论，母语快速导读， 感兴趣再进原文深度阅读",
+          "url": "https://www.buzzing.cc/",
+          "logo": "",
+          "desc": "媒体 · www.buzzing.cc"
+        },
+        {
+          "name": "TechURLs – A neat technology news aggregator",
+          "url": "https://techurls.com/",
+          "logo": "",
+          "desc": "媒体 · techurls.com"
+        },
+        {
+          "name": "DevURLs – A neat developer news aggregator",
+          "url": "https://devurls.com/",
+          "logo": "",
+          "desc": "媒体 · devurls.com"
+        },
+        {
+          "name": "TikHub | 社交媒体 API 与数据基础设施",
+          "url": "https://tikhub.io/zh",
+          "logo": "",
+          "desc": "媒体 · tikhub.io"
+        },
+        {
+          "name": "(111) Discord | #💬｜general | AppSail",
+          "url": "https://discord.com/channels/1369133651891327110/1369133652352696332",
+          "logo": "",
+          "desc": "媒体 · discord.com"
+        },
+        {
+          "name": "今日热榜官网",
+          "url": "https://tophub.today/",
+          "logo": "",
+          "desc": "媒体 · tophub.today"
+        },
+        {
+          "name": "NodeLoc - 自由、平等、友好、开放、有趣的交流社区",
+          "url": "https://www.nodeloc.com/",
+          "logo": "",
+          "desc": "媒体 · www.nodeloc.com"
+        },
+        {
+          "name": "36氪_让一部分人先看到未来",
+          "url": "https://36kr.com/",
+          "logo": "",
+          "desc": "媒体 · 36kr.com"
+        },
+        {
+          "name": "V2EX",
+          "url": "https://www.v2ex.com/",
+          "logo": "",
+          "desc": "媒体 · www.v2ex.com"
+        },
+        {
+          "name": "女仆论坛 - 首页",
+          "url": "https://bt.sb/",
+          "logo": "",
+          "desc": "媒体 · bt.sb"
+        }
+      ]
+    },
+    {
+      "id": "media-cms",
+      "title": "Video & CMS",
+      "path": [
+        "Design & Media",
+        "Video & Media",
+        "Video & CMS"
+      ],
+      "items": [
+        {
+          "name": "4k影视-高清在线 - 4k影视",
+          "url": "https://www.4kvm.net/",
+          "logo": "",
+          "desc": "video · www.4kvm.net"
+        },
+        {
+          "name": "555电影_最新Netflix新剧_韩国电影免费在线观看",
+          "url": "https://55wuwu5.store/",
+          "logo": "",
+          "desc": "video · 55wuwu5.store"
+        },
+        {
+          "name": "555电影APP下载-555电影官网永久发布页",
+          "url": "https://55lm.wiki/",
+          "logo": "",
+          "desc": "video · 55lm.wiki"
+        },
+        {
+          "name": "网址发布页",
+          "url": "https://ddys.info/",
+          "logo": "",
+          "desc": "video · ddys.info"
+        },
+        {
+          "name": "低端影视 - 超清在线视频站",
+          "url": "https://ddys.pro/",
+          "logo": "",
+          "desc": "video · ddys.pro"
+        },
+        {
+          "name": "纪录天堂 纪录片下载专业网站",
+          "url": "https://www.ummu.net/",
+          "logo": "",
+          "desc": "video · www.ummu.net"
+        },
+        {
+          "name": "硬核影视指南 - 够高清才是真硬核！",
+          "url": "https://yingheapp.com/",
+          "logo": "",
+          "desc": "video · yingheapp.com"
+        },
+        {
+          "name": "字幕库(zimuku) -- 字幕下载网站",
+          "url": "https://zimuku.org/",
+          "logo": "",
+          "desc": "video · zimuku.org"
+        },
+        {
+          "name": "哔哩哔哩",
+          "url": "https://www.bilibili.com/?spm_id_from=333.788.0.0",
+          "logo": "",
+          "desc": "video · www.bilibili.com"
+        },
+        {
+          "name": "苹果CMS爱好者 - 苹果CMS内容管理系统",
+          "url": "https://www.maccms.cn/",
+          "logo": "",
+          "desc": "developer · www.maccms.cn"
+        },
+        {
+          "name": "苹果CMS完全开发文档 - 苹果CMS手册 - 苹果CMS教程 - 苹果CMS帮助 - 苹果cmsV10",
+          "url": "https://www.maccms.plus/",
+          "logo": "",
+          "desc": "developer · www.maccms.plus"
+        }
+      ]
+    },
+    {
+      "id": "ebook-lib",
+      "title": "Ebooks & Library",
+      "path": [
+        "Design & Media",
+        "Books & Courses",
+        "Ebooks & Library"
+      ],
+      "items": [
+        {
+          "name": "书库 – Dharma Stream",
+          "url": "https://yangning.org/library/",
+          "logo": "",
+          "desc": "yangning.org"
+        },
+        {
+          "name": "超星汇雅电子书-成都中医药大学",
+          "url": "https://www.sslibrary.com/dzs",
+          "logo": "",
+          "desc": "电子书 · www.sslibrary.com"
+        },
+        {
+          "name": "Anna’s Archive",
+          "url": "https://annas-archive.org/",
+          "logo": "",
+          "desc": "电子书 · annas-archive.org"
+        },
+        {
+          "name": "微信读书",
+          "url": "https://weread.qq.com/web/shelf",
+          "logo": "",
+          "desc": "电子书 · weread.qq.com"
+        },
+        {
+          "name": "聚BT - 聚合最优质的BT、磁力资源 | BT搜索 磁力搜索 云盘搜索 影视APP 在线影视 磁力影视 种子搜索",
+          "url": "https://jubt12.xyz/cn/books.html#%E4%B8%AD%E6%96%87%E7%94%B5%E5%AD%90%E4%B9%A6",
+          "logo": "",
+          "desc": "电子书 · jubt12.xyz"
+        },
+        {
+          "name": "南怀瑾全集｜南怀瑾｜南怀瑾著作最全的网站",
+          "url": "https://www.quanxue.cn/ct_nanhuaijin/",
+          "logo": "",
+          "desc": "电子书 · www.quanxue.cn"
+        },
+        {
+          "name": "子归家官方网站",
+          "url": "https://www.ziguijia.com/",
+          "logo": "",
+          "desc": "电子书 · www.ziguijia.com"
+        },
+        {
+          "name": "维基文库，自由的图书馆",
+          "url": "https://zh.wikisource.org/wiki/Wikisource:%E9%A6%96%E9%A1%B5",
+          "logo": "",
+          "desc": "电子书 · zh.wikisource.org"
+        },
+        {
+          "name": "0.1   关于本书 - Hello 算法",
+          "url": "https://www.hello-algo.com/chapter_preface/about_the_book/",
+          "logo": "",
+          "desc": "电子书 · www.hello-algo.com"
+        },
+        {
+          "name": "[搬书匠] - 电子书(EBook)",
+          "url": "http://www.banshujiang.cn/",
+          "logo": "",
+          "desc": "电子书 · www.banshujiang.cn"
+        },
+        {
+          "name": "书栈网",
+          "url": "https://www.bookstack.cn/",
+          "logo": "",
+          "desc": "电子书 · www.bookstack.cn"
+        },
+        {
+          "name": "微信读书",
+          "url": "https://mimiprogram.notion.site/10886019c92c8148ab02d2dfd46606b8",
+          "logo": "",
+          "desc": "电子书 · mimiprogram.notion.site"
+        },
+        {
+          "name": "宁路",
+          "url": "https://www.ningway.com/",
+          "logo": "",
+          "desc": "电子书 · www.ningway.com"
+        },
+        {
+          "name": "黑客书架 — Hacker News 评论中被提及最多的书",
+          "url": "https://hackerbooks.qiaomu.ai/",
+          "logo": "",
+          "desc": "电子书 · hackerbooks.qiaomu.ai"
+        },
+        {
+          "name": "峴山 (胡曾) - 维基文库，自由的图书馆",
+          "url": "https://zh.wikisource.org/wiki/%E5%B3%B4%E5%B1%B1_(%E8%83%A1%E6%9B%BE)",
+          "logo": "",
+          "desc": "developer · zh.wikisource.org"
+        },
+        {
+          "name": "佛教导航-佛教综合信息门户,佛教新闻_佛教论坛_佛教音乐_佛教电影_佛教讲经,网络学佛,从佛教导航开始",
+          "url": "https://www.fjdh.cn/",
+          "logo": "",
+          "desc": "www.fjdh.cn"
+        },
+        {
+          "name": "台灣學佛網，華人學佛網，台灣佛教網站，念佛，淨土，往生西方極樂世界，學佛修行，阿彌陀佛",
+          "url": "http://www.xuefo.tw/",
+          "logo": "",
+          "desc": "www.xuefo.tw"
+        }
+      ]
+    },
+    {
+      "id": "ebook-edu",
+      "title": "Courses & Learning",
+      "path": [
+        "Design & Media",
+        "Books & Courses",
+        "Courses & Learning"
+      ],
+      "items": [
+        {
+          "name": "程序员英语词汇宝典",
+          "url": "https://learn-english.dev/",
+          "logo": "",
+          "desc": "IT · learn-english.dev"
+        },
+        {
+          "name": "Vocabulary.com - Learn Words - English Dictionary",
+          "url": "https://www.vocabulary.com/",
+          "logo": "",
+          "desc": "在线工具 · www.vocabulary.com"
+        },
+        {
+          "name": "霍特科姆社区学院| 家",
+          "url": "https://www.whatcom.edu/home",
+          "logo": "",
+          "desc": "community college · www.whatcom.edu"
+        },
+        {
+          "name": "SBCTC - OAA - Submitted Applications",
+          "url": "https://apply.ctc.edu/auth/submitted_apps",
+          "logo": "",
+          "desc": "community college · apply.ctc.edu"
+        },
+        {
+          "name": "Office 365 教育版",
+          "url": "https://signup.microsoft.com/signup?sku=Education",
+          "logo": "",
+          "desc": "community college · signup.microsoft.com"
+        },
+        {
+          "name": "学校和学生免费使用 Microsoft Office 365 | Microsoft 教育",
+          "url": "https://www.microsoft.com/zh-cn/education/products/office",
+          "logo": "",
+          "desc": "community college · www.microsoft.com"
+        },
+        {
+          "name": "用美国edu邮箱认证Azure服务器 – 青云博客",
+          "url": "https://blog.qinglin.co/3105.html",
+          "logo": "",
+          "desc": "community college · blog.qinglin.co"
+        },
+        {
+          "name": "短信激活 | 使用虚拟号码在线接收短信",
+          "url": "https://5sim.net/zh",
+          "logo": "",
+          "desc": "community college · 5sim.net"
+        },
+        {
+          "name": "CMU Chippewas | Mount Pleasant, MI | Central Michigan University",
+          "url": "https://www.cmich.edu/",
+          "logo": "",
+          "desc": "community college · www.cmich.edu"
+        },
+        {
+          "name": "Ogden's Basic English · 850 词学习手册",
+          "url": "https://ogden.munch.love/",
+          "logo": "",
+          "desc": "ogden.munch.love"
+        },
+        {
+          "name": "自学编程 CS自学社区 | CS自学社区",
+          "url": "https://www.learncs.site/",
+          "logo": "",
+          "desc": "www.learncs.site"
+        }
+      ]
+    },
+    {
+      "id": "net-ip",
+      "title": "IP & DNS Check",
+      "path": [
+        "Network & Community",
+        "Network & Proxy",
+        "IP & DNS Check"
+      ],
+      "items": [
+        {
+          "name": "ip检测",
+          "url": "https://ping0.cc/",
+          "logo": "",
+          "desc": "ping0.cc"
+        },
+        {
+          "name": "DNS leak test",
+          "url": "https://dnsleaktest.com/",
+          "logo": "",
+          "desc": "dnsleaktest.com"
+        },
+        {
+          "name": "查看我的 IP 地址 | 查询本机 IP 地址及归属地 | ip.skk.moe | Sukka",
+          "url": "https://ip.skk.moe/",
+          "logo": "",
+          "desc": "ip.skk.moe"
+        },
+        {
+          "name": "检查您自己的IP地址和DNS地址",
+          "url": "https://whoer.net/zh",
+          "logo": "",
+          "desc": "whoer.net"
+        },
+        {
+          "name": "IPCheck.ing - 查看我的 IP 地址及归属地 - IP 泄露检测 - DNS 泄露检测 - IP 质量检查 - 网速测试 - 多合一 IP 工具箱",
+          "url": "https://ipcheck.ing/?hl=zh",
+          "logo": "",
+          "desc": "ipcheck.ing"
+        },
+        {
+          "name": "IP地址信息和纯净度检测 | IPPure",
+          "url": "https://ippure.com/",
+          "logo": "",
+          "desc": "ippure.com"
+        },
+        {
+          "name": "IP纯净度检测 - IP查询·信誉·欺诈分·VPN代理数据中心识别",
+          "url": "https://cleanip.io/",
+          "logo": "",
+          "desc": "cleanip.io"
+        },
+        {
+          "name": "IP查询 - 评分/地理/ASN/运营商/风险检测 - Net.Coffee",
+          "url": "https://ip.net.coffee/ip/",
+          "logo": "",
+          "desc": "ip.net.coffee"
+        },
+        {
+          "name": "IPLark - 查看本机IP地址 - IP查询",
+          "url": "https://iplark.com/",
+          "logo": "",
+          "desc": "iplark.com"
+        },
+        {
+          "name": "IP风控值查询",
+          "url": "http://ping0.cc/",
+          "logo": "",
+          "desc": "ping0.cc"
+        },
+        {
+          "name": "Proxy checker with the cleanest rating",
+          "url": "https://checkerproxy.net/zh",
+          "logo": "",
+          "desc": "proxy · checkerproxy.net"
+        },
+        {
+          "name": "CleanResolver DNS",
+          "url": "https://cleanresolver.com/",
+          "logo": "",
+          "desc": "cleanresolver.com"
+        }
+      ]
+    },
+    {
+      "id": "net-proxy",
+      "title": "Proxy & Nodes",
+      "path": [
+        "Network & Community",
+        "Network & Proxy",
+        "Proxy & Nodes"
+      ],
+      "items": [
+        {
+          "name": "CF EDT 导航 | EDT AIO NAV - BestCF.pages.dev | Cloudflare EdgeTunnel",
+          "url": "https://bestcf.pages.dev/",
+          "logo": "",
+          "desc": "bestcf.pages.dev"
+        },
+        {
+          "name": "GitHub - cmliu/edgetunnel: edgetunnel2 VLESS/Trojan/SS 多功能面板 · GitHub",
+          "url": "https://github.com/cmliu/edgetunnel",
+          "logo": "",
+          "desc": "github.com"
+        },
+        {
+          "name": "中国国际机场",
+          "url": "https://nmsl.cool/public/?cckey=4b737e00",
+          "logo": "",
+          "desc": "nmsl.cool"
+        },
+        {
+          "name": "中国国际机场",
+          "url": "https://nmsl.cool/public/#/dashboard",
+          "logo": "",
+          "desc": "nmsl.cool"
+        },
+        {
+          "name": "GitHub加速下载代理 - 快速访问 GitHub 文件",
+          "url": "https://gh-proxy.com/",
+          "logo": "",
+          "desc": "gh-proxy.com"
+        },
+        {
+          "name": "大机场 Big Airport",
+          "url": "https://xn--mesr8b36x.net/#/dashboard",
+          "logo": "",
+          "desc": "机场 · xn--mesr8b36x.net"
+        },
+        {
+          "name": "SakuraCat",
+          "url": "https://sakura-cat1.com/dashboard",
+          "logo": "",
+          "desc": "机场 · sakura-cat1.com"
+        },
+        {
+          "name": "老猫云",
+          "url": "https://22.22laomao.com/#/register?path=register&code=E4k3C6P4",
+          "logo": "",
+          "desc": "机场 · 22.22laomao.com"
+        },
+        {
+          "name": "挂梯子 | 挂上梯子，扬帆出海。",
+          "url": "https://guatizi.com/",
+          "logo": "",
+          "desc": "机场 · guatizi.com"
+        },
+        {
+          "name": "2025老牌翻墙机场推荐 - 节点猫",
+          "url": "https://nodecats.com/established-node/",
+          "logo": "",
+          "desc": "机场 · nodecats.com"
+        },
+        {
+          "name": "雪山机场",
+          "url": "https://xueshan.shop/#/plan",
+          "logo": "",
+          "desc": "机场 · xueshan.shop"
+        },
+        {
+          "name": "一个朋友 | 免费机场推荐",
+          "url": "https://ygpy.net/",
+          "logo": "",
+          "desc": "机场 · ygpy.net"
+        },
+        {
+          "name": "中国国际机场",
+          "url": "https://nmsl.cool/public/?cckey=ebf4b7d7#/dashboard",
+          "logo": "",
+          "desc": "nmsl.cool"
+        },
+        {
+          "name": "Browse 650+ Tools by Category | Indie Tools",
+          "url": "https://www.indietools.work/categories",
+          "logo": "",
+          "desc": "跨境 · www.indietools.work"
+        },
+        {
+          "name": "出海指南 - 出海就上出海指南, 最懂出海人的工具导航栏",
+          "url": "https://chuhaizhinan.com/",
+          "logo": "",
+          "desc": "跨境 · chuhaizhinan.com"
+        },
+        {
+          "name": "信风AI｜外贸获客AI智能体、海关数据、WhatsApp与API自动拓客平台",
+          "url": "https://www.trade-wind.co/",
+          "logo": "",
+          "desc": "跨境 · www.trade-wind.co"
+        },
+        {
+          "name": "List of free proxy Asia. Chinese proxy.",
+          "url": "https://spys.one/asia-proxy/",
+          "logo": "",
+          "desc": "proxy · spys.one"
+        },
+        {
+          "name": "新标签页",
+          "url": "https://www.google.com/search?q=%E5%89%AA%E6%98%A0%E5%AD%97%E5%B9%95%E9%80%9A%E8%BF%87%E6%90%9C%E7%B4%A2%E5%AD%97%E5%B9%95%E5%AE%9A%E4%BD%8D%E5%88%B0%E8%A7%86%E9%A2%91&oq=&gs_lcrp=EgZjaHJvbWUqCQgBEEUYOxjCAzIJCAAQRRg7GMIDMgkIARBFGDsYwgMyCQgCEEUYOxjCAzIJCAMQRRg7GMIDMgkIBBBFGDsYwgMyCQgFEEUYOxjCAzIJCAYQRRg7GMIDMgkIBxBFGDsYwgPSAQwyNDEyODg0OGowajeoAgiwAgE&sourceid=chrome&ie=UTF-8",
+          "logo": "",
+          "desc": "proxy · www.google.com"
+        },
+        {
+          "name": "德宝法师 - 显密文库 佛教文集",
+          "url": "http://read.goodweb.net.cn/news/news_more.asp?lm2=2014",
+          "logo": "",
+          "desc": "proxy · read.goodweb.net.cn"
+        },
+        {
+          "name": "sing-box 控制面板",
+          "url": "http://82.156.209.118:18081/",
+          "logo": "",
+          "desc": "82.156.209.118:18081"
+        }
+      ]
+    },
+    {
+      "id": "blog-comm",
+      "title": "Communities & Social",
+      "path": [
+        "Network & Community",
+        "Blogs & Forums",
+        "Communities & Social"
+      ],
+      "items": [
+        {
+          "name": "2025 年英国 Giffgaff 手机号免费申请保号全攻略 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1911196049386763592",
+          "logo": "",
+          "desc": "zhuanlan.zhihu.com"
+        },
+        {
+          "name": "基于 Termux 在移动端配置 Ubuntu 系统并搭建工作环境 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1894448292324147599",
+          "logo": "",
+          "desc": "zhuanlan.zhihu.com"
+        }
+      ]
+    },
+    {
+      "id": "blog-personal",
+      "title": "Blogs & Articles",
+      "path": [
+        "Network & Community",
+        "Blogs & Forums",
+        "Blogs & Articles"
+      ],
+      "items": [
+        {
+          "name": "MisakaNo の 小破站 - 这只是一个小破站而已！",
+          "url": "https://blog.misaka.rest/",
+          "logo": "",
+          "desc": "博客 · blog.misaka.rest"
+        },
+        {
+          "name": "出家如初,成佛有余-",
+          "url": "https://www.yeeach.com/",
+          "logo": "",
+          "desc": "博客 · www.yeeach.com"
+        },
+        {
+          "name": "Java程序员进阶之路",
+          "url": "https://tobebetterjavaer.com/",
+          "logo": "",
+          "desc": "博客 · tobebetterjavaer.com"
+        },
+        {
+          "name": "阮一峰的网络日志",
+          "url": "http://www.ruanyifeng.com/blog/",
+          "logo": "",
+          "desc": "博客 · www.ruanyifeng.com"
+        },
+        {
+          "name": "Images' Blog",
+          "url": "https://imageslr.com/",
+          "logo": "",
+          "desc": "博客 · imageslr.com"
+        },
+        {
+          "name": "Tangly Blog | 精确定位，持续输出；停下思考，认真调研",
+          "url": "https://blog.tangly1024.com/",
+          "logo": "",
+          "desc": "博客 · blog.tangly1024.com"
+        },
+        {
+          "name": "CF workers blog",
+          "url": "https://blog.gezhong.vip/",
+          "logo": "",
+          "desc": "博客 · blog.gezhong.vip"
+        },
+        {
+          "name": "大鸟博客 - 专注于国外VPS，独立服务器，主机测评和优惠信息分享",
+          "url": "https://www.daniao.org/",
+          "logo": "",
+          "desc": "博客 · www.daniao.org"
+        },
+        {
+          "name": "栗子博客",
+          "url": "https://blog.xsz.tw/",
+          "logo": "",
+          "desc": "博客 · blog.xsz.tw"
+        },
+        {
+          "name": "NotionNext-快速免费建站 | NotionNext文档",
+          "url": "https://docs.tangly1024.com/about",
+          "logo": "",
+          "desc": "博客 · docs.tangly1024.com"
+        },
+        {
+          "name": "极客笔记™ - 深入浅出打磨IT笔记",
+          "url": "https://deepinout.com/",
+          "logo": "",
+          "desc": "博客 · deepinout.com"
+        },
+        {
+          "name": "NotionNext博客定制历程 | Anjhon’s Blog",
+          "url": "https://www.anjhon.top/article/4466137a-3ca4-4a40-b92b-97d464196db7",
+          "logo": "",
+          "desc": "博客 · www.anjhon.top"
+        },
+        {
+          "name": "杜老师说",
+          "url": "https://dusays.com/",
+          "logo": "",
+          "desc": "博客 · dusays.com"
+        },
+        {
+          "name": "奶爸建站笔记 – 2023年外贸建站教程，专注WordPress外贸建站。",
+          "url": "https://blog.naibabiji.com/",
+          "logo": "",
+          "desc": "博客 · blog.naibabiji.com"
+        },
+        {
+          "name": "折腾 – 在网络的世界中一起折腾",
+          "url": "https://7zht.com/",
+          "logo": "",
+          "desc": "博客 · 7zht.com"
+        },
+        {
+          "name": "酷少少",
+          "url": "https://www.chensh888.com/",
+          "logo": "",
+          "desc": "博客 · www.chensh888.com"
+        },
+        {
+          "name": "一个分享编程干货的网站",
+          "url": "http://www.ttcoder.cn/",
+          "logo": "",
+          "desc": "博客 · www.ttcoder.cn"
+        },
+        {
+          "name": "Hack Inn",
+          "url": "https://www.hackinn.com/",
+          "logo": "",
+          "desc": "博客 · www.hackinn.com"
+        },
+        {
+          "name": "姿势论坛—姿势小王子",
+          "url": "https://bbs.zsxwz.com/",
+          "logo": "",
+          "desc": "博客 · bbs.zsxwz.com"
+        },
+        {
+          "name": "最好用的国内免费接码平台大全 | 免费临时手机号 | 免费手机号 - 一灯不是和尚",
+          "url": "https://iyideng.fun/welfare/best-domestic-platform-for-receiving-captcha-free-of-charge.html",
+          "logo": "",
+          "desc": "博客 · iyideng.fun"
+        },
+        {
+          "name": "代码猫-优质代码分享学习平台",
+          "url": "https://daimamao.com/",
+          "logo": "",
+          "desc": "博客 · daimamao.com"
+        },
+        {
+          "name": "人在旅途的博客 - Truman Blog",
+          "url": "https://trumanwl.com/",
+          "logo": "",
+          "desc": "博客 · trumanwl.com"
+        },
+        {
+          "name": "合集网 | 信息资源大全",
+          "url": "https://233heji.com/",
+          "logo": "",
+          "desc": "博客 · 233heji.com"
+        },
+        {
+          "name": "luoboQAQ",
+          "url": "https://lbqaq.top/",
+          "logo": "",
+          "desc": "博客 · lbqaq.top"
+        },
+        {
+          "name": "法海之路",
+          "url": "https://fahai.org/",
+          "logo": "",
+          "desc": "博客 · fahai.org"
+        },
+        {
+          "name": "酷壳",
+          "url": "https://coolshell.cn/",
+          "logo": "",
+          "desc": "博客 · coolshell.cn"
+        },
+        {
+          "name": "主页 | 二哥的Java进阶之路",
+          "url": "https://javabetter.cn/",
+          "logo": "",
+          "desc": "博客 · javabetter.cn"
+        },
+        {
+          "name": "tanglu's blog",
+          "url": "https://blog.tanglu.me/",
+          "logo": "",
+          "desc": "博客 · blog.tanglu.me"
+        },
+        {
+          "name": "推荐文章 | 酷 壳 - CoolShell",
+          "url": "https://coolshell.cn/featured",
+          "logo": "",
+          "desc": "博客 · coolshell.cn"
+        },
+        {
+          "name": "IT 技术博客",
+          "url": "https://www.itqaq.com/",
+          "logo": "",
+          "desc": "博客 · www.itqaq.com"
+        },
+        {
+          "name": "叁心笔记",
+          "url": "https://www.5aivip.com/",
+          "logo": "",
+          "desc": "博客 · www.5aivip.com"
+        },
+        {
+          "name": "小王爷",
+          "url": "https://xiaowangye.org/",
+          "logo": "",
+          "desc": "博客 · xiaowangye.org"
+        },
+        {
+          "name": "自由码农",
+          "url": "https://blog.fxcxy.com/",
+          "logo": "",
+          "desc": "博客 · blog.fxcxy.com"
+        },
+        {
+          "name": "面包板社区-中国电子工程师的专业互动平台",
+          "url": "https://mbb.eet-china.com/",
+          "logo": "",
+          "desc": "博客 · mbb.eet-china.com"
+        },
+        {
+          "name": "小涂博客",
+          "url": "https://blog.mcecy.com/",
+          "logo": "",
+          "desc": "博客 · blog.mcecy.com"
+        },
+        {
+          "name": "老苏的blog - 聚沙成塔，集腋成裘",
+          "url": "https://laosu.tech/",
+          "logo": "",
+          "desc": "博客 · laosu.tech"
+        },
+        {
+          "name": "小威博客 – 记录生活点滴记忆！",
+          "url": "https://www.xiaoweio.com/",
+          "logo": "",
+          "desc": "博客 · www.xiaoweio.com"
+        },
+        {
+          "name": "教程资源 归档 - kukaylib",
+          "url": "https://kukaylib.com/category/tutorial-resources",
+          "logo": "",
+          "desc": "博客 · kukaylib.com"
+        },
+        {
+          "name": "公众号",
+          "url": "https://mp.weixin.qq.com/cgi-bin/appmsg?t=media/appmsg_edit_v2&action=edit&isNew=1&type=77&createType=0&token=575179891&lang=zh_CN×tamp=1724949136972",
+          "logo": "",
+          "desc": "博客 · mp.weixin.qq.com"
+        },
+        {
+          "name": "主页 | 顶尖架构师栈",
+          "url": "https://arcstack.top/",
+          "logo": "",
+          "desc": "博客 · arcstack.top"
+        },
+        {
+          "name": "个人笔记 - 精选优质软件下载，免费绿色软件推荐",
+          "url": "https://www.8uid.com/",
+          "logo": "",
+          "desc": "博客 · www.8uid.com"
+        },
+        {
+          "name": "曾静的博客",
+          "url": "https://blog.devzeng.com/#blog",
+          "logo": "",
+          "desc": "博客 · blog.devzeng.com"
+        },
+        {
+          "name": "微信读书",
+          "url": "https://book.malinkang.com/",
+          "logo": "",
+          "desc": "博客 · book.malinkang.com"
+        },
+        {
+          "name": "Malinkang's Blog",
+          "url": "https://malinkang.com/",
+          "logo": "",
+          "desc": "博客 · malinkang.com"
+        },
+        {
+          "name": "阅千帆 | 阅尽千帆终执手，此心安处是吾乡",
+          "url": "https://www.musingpages.com/",
+          "logo": "",
+          "desc": "博客 · www.musingpages.com"
+        },
+        {
+          "name": "Ygria's Blog",
+          "url": "https://ygria.site/",
+          "logo": "",
+          "desc": "博客 · ygria.site"
+        },
+        {
+          "name": "博客 | Mingo的博客",
+          "url": "https://blog.mingo99.top/",
+          "logo": "",
+          "desc": "博客 · blog.mingo99.top"
+        },
+        {
+          "name": "泉哥博客-爱编程-爱代码-记录-分享知道的一切_",
+          "url": "https://www.quange.cc/",
+          "logo": "",
+          "desc": "博客 · www.quange.cc"
+        },
+        {
+          "name": "HackPro",
+          "url": "https://hackpro.tech/",
+          "logo": "",
+          "desc": "博客 · hackpro.tech"
+        },
+        {
+          "name": "Tian_Feng 人工智能博客 | 青春须早为 岂能长少年",
+          "url": "https://tianfeng.space/",
+          "logo": "",
+          "desc": "博客 · tianfeng.space"
+        },
+        {
+          "name": "乐软博客",
+          "url": "https://www.isharepc.com/",
+          "logo": "",
+          "desc": "博客 · www.isharepc.com"
+        },
+        {
+          "name": "菜饼同学",
+          "url": "https://szufrank.top/",
+          "logo": "",
+          "desc": "博客 · szufrank.top"
+        },
+        {
+          "name": "杨奇的博客",
+          "url": "https://www.yangqi.show/",
+          "logo": "",
+          "desc": "博客 · www.yangqi.show"
+        },
+        {
+          "name": "叶赛文 – —公众号:叶赛文，探索这个有趣的世界",
+          "url": "https://yesaiwen.com/",
+          "logo": "",
+          "desc": "博客 · yesaiwen.com"
+        },
+        {
+          "name": "十千牛 - 桥梁与隧道工程领域的科研日志，关注学术前沿与工程教育",
+          "url": "https://www.10kn.com/",
+          "logo": "",
+          "desc": "博客 · www.10kn.com"
+        },
+        {
+          "name": "网旭哈瑞.AI",
+          "url": "https://harryai.cc/",
+          "logo": "",
+          "desc": "博客 · harryai.cc"
+        },
+        {
+          "name": "阿蛮君博客 - 分享开发和运维技术教程、办公和学习的效率工具以及生活中的一些碎片化知识",
+          "url": "https://www.amjun.com/",
+          "logo": "",
+          "desc": "博客 · www.amjun.com"
+        },
+        {
+          "name": "致以无暇之人 - 爱莉希雅永远爱你～",
+          "url": "https://blog.elykia.cn/",
+          "logo": "",
+          "desc": "博客 · blog.elykia.cn"
+        },
+        {
+          "name": "菲兹克斯喵",
+          "url": "https://physnya.top/",
+          "logo": "",
+          "desc": "博客 · physnya.top"
+        },
+        {
+          "name": "极客指北 - 探索科技之路，分享美好生活！",
+          "url": "https://www.90svip.cn/",
+          "logo": "",
+          "desc": "博客 · www.90svip.cn"
+        },
+        {
+          "name": "初念瑾 - 分享站",
+          "url": "https://cnj.vin/",
+          "logo": "",
+          "desc": "博客 · cnj.vin"
+        },
+        {
+          "name": "资源熊 - 专注互联网免费优质资源分享！",
+          "url": "https://ziyuanxiong.cn/",
+          "logo": "",
+          "desc": "博客 · ziyuanxiong.cn"
+        },
+        {
+          "name": "Codeun | Swift语言代码分享和SwiftUI示例Demo分享下载",
+          "url": "https://www.codeun.com/",
+          "logo": "",
+          "desc": "博客 · www.codeun.com"
+        },
+        {
+          "name": "Justin3go",
+          "url": "https://justin3go.com/",
+          "logo": "",
+          "desc": "博客 · justin3go.com"
+        },
+        {
+          "name": "KnightLi的博客",
+          "url": "https://www.knightli.com/",
+          "logo": "",
+          "desc": "博客 · www.knightli.com"
+        },
+        {
+          "name": "LittleJake's Blog",
+          "url": "https://blog.littlejake.net/",
+          "logo": "",
+          "desc": "博客 · blog.littlejake.net"
+        },
+        {
+          "name": "泠泫凝的异次元空间",
+          "url": "https://lxnchan.cn/",
+          "logo": "",
+          "desc": "博客 · lxnchan.cn"
+        },
+        {
+          "name": "博客园 - 开发者的网上家园",
+          "url": "https://www.cnblogs.com/",
+          "logo": "",
+          "desc": "博客 · www.cnblogs.com"
+        },
+        {
+          "name": "首页 - Weblog",
+          "url": "http://116.62.199.48/#/",
+          "logo": "",
+          "desc": "博客 · 116.62.199.48"
+        },
+        {
+          "name": "首页 - 廖雪峰的官方网站",
+          "url": "https://liaoxuefeng.com/",
+          "logo": "",
+          "desc": "博客 · liaoxuefeng.com"
+        },
+        {
+          "name": "半撇的博客 | 做是最好的学。",
+          "url": "https://www.banpie.info/",
+          "logo": "",
+          "desc": "博客 · www.banpie.info"
+        },
+        {
+          "name": "雲風Blog | 行道修心 | kang.ink",
+          "url": "https://kang.ink/?",
+          "logo": "",
+          "desc": "博客 · kang.ink"
+        },
+        {
+          "name": "精华区 - 博客园",
+          "url": "https://www.cnblogs.com/pick/",
+          "logo": "",
+          "desc": "博客 · www.cnblogs.com"
+        },
+        {
+          "name": "mymuwu",
+          "url": "https://mymuwu.net/",
+          "logo": "",
+          "desc": "博客 · mymuwu.net"
+        },
+        {
+          "name": "时光小铺 · TIMESUGAR",
+          "url": "https://timesugar.com/",
+          "logo": "",
+          "desc": "博客 · timesugar.com"
+        },
+        {
+          "name": "素颜-温馨的技术博客",
+          "url": "https://blog.qqdsw8.cn/",
+          "logo": "",
+          "desc": "博客 · blog.qqdsw8.cn"
+        },
+        {
+          "name": "蜡笔傻新 - 免费PHP源码_网站模板_软件资源分享社区。",
+          "url": "https://labishaxin.com/",
+          "logo": "",
+          "desc": "博客 · labishaxin.com"
+        },
+        {
+          "name": "素颜 - 温馨的技术博客",
+          "url": "https://www.suyanw.cn/",
+          "logo": "",
+          "desc": "博客 · www.suyanw.cn"
+        },
+        {
+          "name": "昆仑神功资料",
+          "url": "https://jamechen1112000.blogspot.com/",
+          "logo": "",
+          "desc": "jamechen1112000.blogspot.com"
+        }
+      ]
+    },
+    {
+      "id": "other-misc",
+      "title": "General Bookmarks",
+      "path": [
+        "Other",
+        "General",
+        "General Bookmarks"
+      ],
+      "items": [
+        {
+          "name": "公益拍打档案管理",
+          "url": "https://rg.hackpro.tech/",
+          "logo": "",
+          "desc": "rg.hackpro.tech"
+        },
+        {
+          "name": "双色球选号助手 · 联网版",
+          "url": "https://liming.spade.eu.org/",
+          "logo": "",
+          "desc": "liming.spade.eu.org"
+        },
+        {
+          "name": "涵芬樓 正統道藏 - 白雲深處人家海外站",
+          "url": "https://homeinmists.ilotus.org/%E9%81%93%E8%97%8F%E5%8C%AF%E7%B7%A8/%E6%B6%B5%E8%8A%AC%E6%A8%93-%E6%AD%A3%E7%B5%B1%E9%81%93%E8%97%8F/",
+          "logo": "",
+          "desc": "homeinmists.ilotus.org"
+        },
+        {
+          "name": "三隐博客",
+          "url": "https://blog.hackpro.tech/",
+          "logo": "",
+          "desc": "blog.hackpro.tech"
+        },
+        {
+          "name": "机窝安全--50个远程控制工具集合（建议收藏）",
+          "url": "https://jiwo.org/ken/detail.php?id=3498",
+          "logo": "",
+          "desc": "jiwo.org"
+        },
+        {
+          "name": "机窝安全——全姿势|一站式|业界最全的安全分析防护平台!安全窝!",
+          "url": "https://jiwo.org/",
+          "logo": "",
+          "desc": "jiwo.org"
+        },
+        {
+          "name": "恶意软件研究 - Remove Spyware & Malware with SpyHunter - EnigmaSoft Ltd",
+          "url": "https://www.enigmasoftware.com/zh-hans/malware-research/",
+          "logo": "",
+          "desc": "www.enigmasoftware.com"
+        },
+        {
+          "name": "AES 加密/解密 - 锤子在线工具",
+          "url": "https://www.toolhelper.cn/SymmetricEncryption/AES",
+          "logo": "",
+          "desc": "www.toolhelper.cn"
+        },
+        {
+          "name": "产品术语有哪些｜Vibe Coding 可视化图解 · VibeHub",
+          "url": "https://vibe-hub.org/topics/product",
+          "logo": "",
+          "desc": "vibe-hub.org"
+        },
+        {
+          "name": "小米 HyperOS 优化 | Haven200",
+          "url": "https://www.shixuen.com/zh-CN/android/mi15.html",
+          "logo": "",
+          "desc": "www.shixuen.com"
+        },
+        {
+          "name": "上清太极真人神仙经 在线阅读",
+          "url": "https://a.daorenjia.com/daozang8-195",
+          "logo": "",
+          "desc": "a.daorenjia.com"
+        },
+        {
+          "name": "道藏 中华道藏 道家经典 在线阅读 下载 -道人家",
+          "url": "https://a.daorenjia.com/",
+          "logo": "",
+          "desc": "a.daorenjia.com"
+        },
+        {
+          "name": "Aynakeya",
+          "url": "https://www.aynakeya.com/",
+          "logo": "",
+          "desc": "www.aynakeya.com"
+        },
+        {
+          "name": "首页 | 把抽象变具象",
+          "url": "https://www.qingweijing.top/",
+          "logo": "",
+          "desc": "www.qingweijing.top"
+        },
+        {
+          "name": "雪漠文化网",
+          "url": "http://xuemo.cn/",
+          "logo": "",
+          "desc": "xuemo.cn"
+        },
+        {
+          "name": "Perf Monitor",
+          "url": "http://100.110.51.14:18921/",
+          "logo": "",
+          "desc": "100.110.51.14:18921"
+        },
+        {
+          "name": "我的互传空间 · 轻松传局域网版",
+          "url": "http://192.168.25.244:8787/myspace",
+          "logo": "",
+          "desc": "192.168.25.244:8787"
+        },
+        {
+          "name": "局域网小助手",
+          "url": "http://192.168.25.196:8787/",
+          "logo": "",
+          "desc": "192.168.25.196:8787"
+        },
+        {
+          "name": "Untitled",
+          "url": "http://100.110.51.14:8787/",
+          "logo": "",
+          "desc": "100.110.51.14:8787"
+        },
+        {
+          "name": "无弦青音",
+          "url": "https://sur.hackpro.tech/music/",
+          "logo": "",
+          "desc": "sur.hackpro.tech"
+        },
+        {
+          "name": "幸福里工作台",
+          "url": "https://rg.hackpro.tech/admin",
+          "logo": "",
+          "desc": "rg.hackpro.tech"
+        },
+        {
+          "name": "管理后台 · 无弦青音",
+          "url": "https://sur.hackpro.tech/music/admin",
+          "logo": "",
+          "desc": "sur.hackpro.tech"
+        },
+        {
+          "name": "地址转经纬度 | 在线免费工具 | Elysia Tools",
+          "url": "https://elysiatools.com/zh/tools/address-to-lat-lon",
+          "logo": "",
+          "desc": "elysiatools.com"
+        },
+        {
+          "name": "分享迷 - 痴迷分享！",
+          "url": "https://www.fenxm.com/",
+          "logo": "",
+          "desc": "www.fenxm.com"
+        },
+        {
+          "name": "局域网小助手",
+          "url": "http://192.168.25.12:8787/",
+          "logo": "",
+          "desc": "192.168.25.12:8787"
+        },
+        {
+          "name": "check.hackpro.tech",
+          "url": "https://check.hackpro.tech/",
+          "logo": "",
+          "desc": "check.hackpro.tech"
+        },
+        {
+          "name": "GemDesign - AI时代的高保真原型设计工具",
+          "url": "https://design.gemcoder.com/#/login?ci=bot",
+          "logo": "",
+          "desc": "design.gemcoder.com"
+        },
+        {
+          "name": "Uiverse | The Largest Library of Open-Source UI elements",
+          "url": "https://uiverse.io/",
+          "logo": "",
+          "desc": "uiverse.io"
+        },
+        {
+          "name": "ITDOG - 在线ping_在线tcping_网站测速_HTTP测速_API测速_路由追踪_在线MTR_DNS查询_ITDOG-云邦畅想",
+          "url": "https://www.itdog.cn/",
+          "logo": "",
+          "desc": "www.itdog.cn"
+        },
+        {
+          "name": "Create Next App",
+          "url": "https://excel.hackpro.tech/",
+          "logo": "",
+          "desc": "excel.hackpro.tech"
+        },
+        {
+          "name": "小白互联",
+          "url": "https://idc.xbyidc.com/",
+          "logo": "",
+          "desc": "idc.xbyidc.com"
+        },
+        {
+          "name": "无标题",
+          "url": "http://inoui.cc/db",
+          "logo": "",
+          "desc": "inoui.cc"
+        },
+        {
+          "name": "查询Q绑-HeikeBook",
+          "url": "https://qb.heikebook.com/",
+          "logo": "",
+          "desc": "qb.heikebook.com"
+        },
+        {
+          "name": "Dark Web Informer",
+          "url": "https://darkwebinformer.com/",
+          "logo": "",
+          "desc": "darkwebinformer.com"
+        },
+        {
+          "name": "CDK兑换 - 我爱api用户控制台",
+          "url": "https://www.52api.cn/user/cdk",
+          "logo": "",
+          "desc": "www.52api.cn"
+        },
+        {
+          "name": "管理控制台 - Sub2API",
+          "url": "http://sub.hackpro.tech/admin/dashboard",
+          "logo": "",
+          "desc": "sub.hackpro.tech"
+        },
+        {
+          "name": "(2) Roundcube Webmail :: 收件箱",
+          "url": "http://521qf.com/?_task=mail&_mbox=INBOX",
+          "logo": "",
+          "desc": "521qf.com"
+        },
+        {
+          "name": "仪表盘 - HackStart",
+          "url": "http://hackstart.org/dashboard",
+          "logo": "",
+          "desc": "hackstart.org"
+        },
+        {
+          "name": "GV铺子-优质Google Voice账号购买,谷歌语音出售,GV靓号销售,Gmail邮箱自助购买平台",
+          "url": "https://gvstore.org/detail-order-sn/M0MY907LP3NUCG7L",
+          "logo": "",
+          "desc": "gvstore.org"
+        },
+        {
+          "name": "三千计使用说明书",
+          "url": "https://www.3000uni.com/conuter.html",
+          "logo": "",
+          "desc": "www.3000uni.com"
+        },
+        {
+          "name": "AI图文编辑器-图改改",
+          "url": "https://tugaigai.com/m/editor/?id=QKrqeIza9Q",
+          "logo": "",
+          "desc": "tugaigai.com"
+        },
+        {
+          "name": "Q绑查询、qq查绑定手机号、q绑泄露查询",
+          "url": "https://avsov.com/qq_tel.html",
+          "logo": "",
+          "desc": "avsov.com"
+        },
+        {
+          "name": "local",
+          "url": "http://192.168.21.160:3000/frontend/index.html",
+          "logo": "",
+          "desc": "192.168.21.160:3000"
+        },
+        {
+          "name": "大厂项目复盘知识库 · 语雀",
+          "url": "https://www.yuque.com/suoyibo/lk20w0",
+          "logo": "",
+          "desc": "www.yuque.com"
+        },
+        {
+          "name": "ninway",
+          "url": "https://m.ningway.com/step/3",
+          "logo": "",
+          "desc": "m.ningway.com"
+        },
+        {
+          "name": "Swagger UI",
+          "url": "http://62.234.24.48:9020/mpss/swagger-ui.html#/%E4%BE%9B%E5%BA%94%E5%95%86%E7%AE%A1%E7%90%86",
+          "logo": "",
+          "desc": "62.234.24.48:9020"
+        },
+        {
+          "name": "Gmail邮箱-稳定可用（手工） - 谷歌邮箱购买 - 很多号邮箱平台",
+          "url": "https://www.henduohao.com/product/1006.html",
+          "logo": "",
+          "desc": "www.henduohao.com"
+        },
+        {
+          "name": "医采云 - 移动端首页",
+          "url": "http://yicaiyun.hackpro.tech/index.html",
+          "logo": "",
+          "desc": "yicaiyun.hackpro.tech"
+        },
+        {
+          "name": "Untitled",
+          "url": "http://excel.hackpro.tech/",
+          "logo": "",
+          "desc": "excel.hackpro.tech"
+        },
+        {
+          "name": "DrawStamp - 在线电子印章制作工具",
+          "url": "https://drawstamp.com/",
+          "logo": "",
+          "desc": "drawstamp.com"
+        },
+        {
+          "name": "苹ID专卖店",
+          "url": "https://xintaikeji.eu.org/",
+          "logo": "",
+          "desc": "xintaikeji.eu.org"
+        },
+        {
+          "name": "免費資源網路社群 – 免費資源指南，每日網路資訊與科技新知",
+          "url": "https://free.com.tw/",
+          "logo": "",
+          "desc": "free.com.tw"
+        },
+        {
+          "name": "滌慮学院",
+          "url": "https://m.dilvxueyuan.cn/",
+          "logo": "",
+          "desc": "m.dilvxueyuan.cn"
+        },
+        {
+          "name": "小刀娱乐网-真牛辅助网 - 优质互联网资源分享与交流-全网精品免费资源平台",
+          "url": "https://www.zn50.cc/",
+          "logo": "",
+          "desc": "www.zn50.cc"
+        },
+        {
+          "name": "广告联盟 - 接码平台、TRX兑换、手机卡及社交账号购买",
+          "url": "https://gm.g208.com/",
+          "logo": "",
+          "desc": "gm.g208.com"
+        },
+        {
+          "name": "陈功富 - 海搜",
+          "url": "https://haisou.cc/",
+          "logo": "",
+          "desc": "haisou.cc"
+        },
+        {
+          "name": "UHD",
+          "url": "https://www.uhdnow.com/",
+          "logo": "",
+          "desc": "www.uhdnow.com"
+        },
+        {
+          "name": "GlobalSMS Pro - 发短信 / 打电话",
+          "url": "https://2024sms.com/sms/service.html",
+          "logo": "",
+          "desc": "2024sms.com"
+        },
+        {
+          "name": "程序员三隐",
+          "url": "https://www.hackpro.tech/",
+          "logo": "",
+          "desc": "www.hackpro.tech"
+        },
+        {
+          "name": "入站列表",
+          "url": "http://82.156.209.118:54321/xui/inbounds",
+          "logo": "",
+          "desc": "82.156.209.118:54321"
+        },
+        {
+          "name": "新手保姆级教程：OpenClaw 自动化操作浏览器！-腾讯云开发者社区-腾讯云",
+          "url": "https://cloud.tencent.com/developer/article/2634371",
+          "logo": "",
+          "desc": "cloud.tencent.com"
+        },
+        {
+          "name": "OpenClaw Control",
+          "url": "http://localhost:18789/chat?session=main",
+          "logo": "",
+          "desc": "localhost:18789"
+        },
+        {
+          "name": "测速网 - 专业测网速, 网速测试, 宽带提速, 游戏测速, 直播测速, 5G测速, 物联网监测, Wi-Fi 7,Wi-Fi 6,FTTR,全屋Wi-Fi - SpeedTest.cn",
+          "url": "https://plugin.speedtest.cn/#/",
+          "logo": "",
+          "desc": "plugin.speedtest.cn"
+        },
+        {
+          "name": "AI账号无忧店铺",
+          "url": "https://huangyun122.makerich.club/?cid=157",
+          "logo": "",
+          "desc": "huangyun122.makerich.club"
+        },
+        {
+          "name": "PC技术-小伟博客",
+          "url": "https://www.xiaoweigod.com/category/pc",
+          "logo": "",
+          "desc": "www.xiaoweigod.com"
+        },
+        {
+          "name": "微信更新历史 - 正式版与内测版下载 | 大巫先生",
+          "url": "https://update.wxredcover.cn/",
+          "logo": "",
+          "desc": "update.wxredcover.cn"
+        },
+        {
+          "name": "查询Q绑-HeikeBook",
+          "url": "https://qb.heikebook.com/index",
+          "logo": "",
+          "desc": "qb.heikebook.com"
+        },
+        {
+          "name": "社工库查询在线 - 社交数据挖掘查询工具 - 2025社工库数据在线查询网站",
+          "url": "https://kk1668.cc/sgk1.html",
+          "logo": "",
+          "desc": "kk1668.cc"
+        },
+        {
+          "name": "下载Android应用程序-下载，恢复，在Uptodown分享",
+          "url": "https://cn.uptodown.com/",
+          "logo": "",
+          "desc": "cn.uptodown.com"
+        },
+        {
+          "name": "积至公司与MESA实验室：防火长城史上最大规模文件外泄分析",
+          "url": "https://gfw.report/blog/geedge_and_mesa_leak/zh/#2-%E4%B8%8B%E8%BD%BD%E9%93%BE%E6%8E%A5",
+          "logo": "",
+          "desc": "gfw.report"
+        },
+        {
+          "name": "积至公司与MESA实验室：防火长城史上最大规模文件外泄分析",
+          "url": "https://gfw.report/blog/geedge_and_mesa_leak/zh/",
+          "logo": "",
+          "desc": "gfw.report"
+        },
+        {
+          "name": "桶装水送水记录系统",
+          "url": "https://rd.hackpro.tech/",
+          "logo": "",
+          "desc": "rd.hackpro.tech"
+        },
+        {
+          "name": "WebNote云便签",
+          "url": "https://webnote.cc/hacckston",
+          "logo": "",
+          "desc": "webnote.cc"
+        },
+        {
+          "name": "资源整合链接",
+          "url": "https://docs.qq.com/aio/DTEt1YUhOb2ttRFJq?p=jlFWYUpCDbMyrAankZGk9r",
+          "logo": "",
+          "desc": "docs.qq.com"
+        },
+        {
+          "name": "™ T",
+          "url": "https://hsex.men/",
+          "logo": "",
+          "desc": "hsex.men"
+        },
+        {
+          "name": "1PORNY|",
+          "url": "https://91porny.com/",
+          "logo": "",
+          "desc": "91porny.com"
+        },
+        {
+          "name": "IPV6版_在线ping_多地ping_多线路ping_持续ping_网络延迟测试_服务器延迟测试",
+          "url": "https://www.itdog.cn/ping_ipv6/",
+          "logo": "",
+          "desc": "www.itdog.cn"
+        },
+        {
+          "name": "EMLOG",
+          "url": "https://em.hackpro.tech/",
+          "logo": "",
+          "desc": "em.hackpro.tech"
+        },
+        {
+          "name": "趣缘星球 · 首页",
+          "url": "http://mac.hackpro.tech:8000/index.html",
+          "logo": "",
+          "desc": "mac.hackpro.tech:8000"
+        },
+        {
+          "name": "趣缘星球 · 首页",
+          "url": "http://192.168.21.172:8000/",
+          "logo": "",
+          "desc": "192.168.21.172:8000"
+        },
+        {
+          "name": "随机密码生成工具_蛙蛙工具",
+          "url": "https://www.iamwawa.cn/randompassword.html",
+          "logo": "",
+          "desc": "www.iamwawa.cn"
+        },
+        {
+          "name": "192.168.21.172:3000",
+          "url": "http://192.168.21.172:3000/",
+          "logo": "",
+          "desc": "192.168.21.172:3000"
+        },
+        {
+          "name": "test.hackpro.tech",
+          "url": "http://test.hackpro.tech:3000/index.html",
+          "logo": "",
+          "desc": "test.hackpro.tech:3000"
+        },
+        {
+          "name": "趣缘星球 - 后台管理",
+          "url": "http://test.hackpro.tech:3000/admin.html",
+          "logo": "",
+          "desc": "test.hackpro.tech:3000"
+        },
+        {
+          "name": "首页 | 起风小店",
+          "url": "https://udddu.com/",
+          "logo": "",
+          "desc": "udddu.com"
+        },
+        {
+          "name": "会员中心 - 香草云",
+          "url": "https://www.xiangcaoyun.com/server/purchase",
+          "logo": "",
+          "desc": "www.xiangcaoyun.com"
+        },
+        {
+          "name": "无标题",
+          "url": "http://check.hackpro.tech:3000/index.html",
+          "logo": "",
+          "desc": "check.hackpro.tech:3000"
+        },
+        {
+          "name": "无标题",
+          "url": "http://check.hackpro.tech:3000/",
+          "logo": "",
+          "desc": "check.hackpro.tech:3000"
+        },
+        {
+          "name": "系统状态",
+          "url": "http://103.121.93.65:889/xui/",
+          "logo": "",
+          "desc": "103.121.93.65:889"
+        },
+        {
+          "name": "首页 - MT论坛",
+          "url": "https://bbs.binmt.cc/forum.php?mod=guide&view=hot&mobile=2",
+          "logo": "",
+          "desc": "bbs.binmt.cc"
+        },
+        {
+          "name": "医采云",
+          "url": "http://62.234.24.48/customer",
+          "logo": "",
+          "desc": "62.234.24.48"
+        },
+        {
+          "name": "Welcome • freemediaheckyeah",
+          "url": "https://fmhy.pages.dev/",
+          "logo": "",
+          "desc": "fmhy.pages.dev"
+        },
+        {
+          "name": "【5236】0刀 时效为1小时 - NoDeexs",
+          "url": "https://nodeexs.com/item/2",
+          "logo": "",
+          "desc": "nodeexs.com"
+        },
+        {
+          "name": "使用教程 | 秋风广告规则",
+          "url": "https://awavenue.top/Knowledge.html",
+          "logo": "",
+          "desc": "awavenue.top"
+        },
+        {
+          "name": "OpenClaw7天实战营-Windows本地部署",
+          "url": "https://my.feishu.cn/wiki/WTdXwK5KfiQ9Sfkb6LycCCYJnjb?from=from_parent_docx",
+          "logo": "",
+          "desc": "my.feishu.cn"
+        },
+        {
+          "name": "OpenClaw橙皮书：从入门到精通",
+          "url": "https://my.feishu.cn/wiki/H27Iw9ussiaYbokymhncExtjnAh?from=from_copylink",
+          "logo": "",
+          "desc": "my.feishu.cn"
+        },
+        {
+          "name": "7天掌握你的AI私人助理 | OpenClaw 101",
+          "url": "https://openclaw101.dev/zh",
+          "logo": "",
+          "desc": "openclaw101.dev"
+        },
+        {
+          "name": "U-Claw 虾盘 — OpenClaw 离线安装 U 盘",
+          "url": "https://www.u-claw.org/",
+          "logo": "",
+          "desc": "www.u-claw.org"
+        },
+        {
+          "name": "🦞 龙虾卸载指南",
+          "url": "https://mp.weixin.qq.com/s/WLgbbLsyR8FZaVXNI0ROyQ",
+          "logo": "",
+          "desc": "mp.weixin.qq.com"
+        },
+        {
+          "name": "NewsNow | 最热",
+          "url": "https://newsnow.busiyi.world/",
+          "logo": "",
+          "desc": "newsnow.busiyi.world"
+        },
+        {
+          "name": "奶昔论坛",
+          "url": "https://forum.naixi.net/forum.php",
+          "logo": "",
+          "desc": "forum.naixi.net"
+        }
+      ]
+    },
+    {
+      "id": "other-life",
+      "title": "Life & Services",
+      "path": [
+        "Other",
+        "General",
+        "Life & Services"
+      ],
+      "items": [
+        {
+          "name": "免费EDU邮箱-Joey Blog",
+          "url": "https://jhb.edu.kg/email",
+          "logo": "",
+          "desc": "jhb.edu.kg"
+        },
+        {
+          "name": "康康的订阅天地",
+          "url": "https://zmkk.edu.kg/email",
+          "logo": "",
+          "desc": "zmkk.edu.kg"
+        },
+        {
+          "name": "购物 - 异次元店铺",
+          "url": "https://newshop.xychatai.com/",
+          "logo": "",
+          "desc": "newshop.xychatai.com"
+        }
+      ]
+    }
+  ]
+}

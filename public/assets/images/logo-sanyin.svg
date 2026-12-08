@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sy-g1" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="sy-g2" x1="16" y1="20" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#sy-g1)" fill-opacity="0.16" stroke="url(#sy-g1)" stroke-width="2.5"/>
+  <!-- 三重隐峰 / 三道导引折线 -->
+  <path d="M16 40 L26 24 L34 34 L48 18" stroke="url(#sy-g1)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 47 L28 33 L36 41 L48 28" stroke="url(#sy-g2)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="48" cy="18" r="3.5" fill="#38BDF8"/>
+</svg>
