@@ -27,15 +27,45 @@
             <el-icon style="margin-right: 4px"><Download /></el-icon>
             {{ t.exportShort }}
           </el-button>
+          <el-button type="danger" plain @click="handleClearAll">
+            <el-icon style="margin-right: 4px"><Delete /></el-icon>
+            {{ t.clearAll }}
+          </el-button>
         </div>
         <el-table
+          ref="catTableRef"
           :data="categoryTree"
           row-key="id"
           default-expand-all
           border
           style="width: 100%"
         >
-          <el-table-column prop="title" :label="t.colCatName" min-width="260">
+          <el-table-column prop="title" min-width="260">
+            <template #header>
+              <div style="display: inline-flex; align-items: center; gap: 8px">
+                <span>{{ t.colCatName }}</span>
+                <span
+                  :title="lang === 'cn' ? '展开全部' : 'Expand All'"
+                  style="display: inline-flex; cursor: pointer; color: var(--el-text-color-regular)"
+                  @click="toggleTreeExpand(true)"
+                >
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 9l5-5 5 5" />
+                    <path d="M7 15l5 5 5-5" />
+                  </svg>
+                </span>
+                <span
+                  :title="lang === 'cn' ? '折叠全部' : 'Collapse All'"
+                  style="display: inline-flex; cursor: pointer; color: var(--el-text-color-regular)"
+                  @click="toggleTreeExpand(false)"
+                >
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 5l5 5 5-5" />
+                    <path d="M7 19l5-5 5 5" />
+                  </svg>
+                </span>
+              </div>
+            </template>
             <template #default="{ row }">
               <el-tag
                 :type="row.level === 1 ? 'primary' : row.level === 2 ? 'success' : 'info'"
@@ -666,6 +696,21 @@ const emit = defineEmits([
 ])
 
 const activeTab = ref('categories')
+const catTableRef = ref(null)
+
+const toggleTreeExpand = (expand) => {
+  const table = catTableRef.value
+  if (!table) return
+  const walk = (rows) => {
+    for (const r of rows) {
+      if (r.children && r.children.length > 0) {
+        table.toggleRowExpansion(r, expand)
+        walk(r.children)
+      }
+    }
+  }
+  walk(categoryTree.value)
+}
 const filterCatPath = ref('')
 const siteKeyword = ref('')
 const currentPage = ref(1)
@@ -688,6 +733,8 @@ const i18n = {
     exportJson: '导出 JSON',
     importJson: '导入',
     exportShort: '导出',
+    clearAll: '清空',
+    clearConfirm: '确定清空当前所有分类和书签吗？建议先导出备份。',
     resetDefault: '恢复默认数据',
     tabCategories: '分类管理',
     tabSites: '书签管理',
@@ -775,6 +822,8 @@ const i18n = {
     exportJson: 'Export JSON',
     importJson: 'Import',
     exportShort: 'Export',
+    clearAll: 'Clear',
+    clearConfirm: 'Clear all categories and bookmarks? Export a backup first if needed.',
     resetDefault: 'Reset Default',
     tabCategories: 'Categories',
     tabSites: 'Bookmarks',
@@ -1181,6 +1230,15 @@ const handleReset = () => {
   ElMessageBox.confirm(t.value.resetConfirm, t.value.resetDefault, { type: 'warning' })
     .then(() => {
       emit('reset')
+    })
+    .catch(() => {})
+}
+
+const handleClearAll = () => {
+  ElMessageBox.confirm(t.value.clearConfirm, t.value.clearAll, { type: 'warning' })
+    .then(() => {
+      emit('update:data', { menu: [], sections: [] })
+      ElMessage.success(props.lang === 'cn' ? '已清空' : 'Cleared')
     })
     .catch(() => {})
 }
